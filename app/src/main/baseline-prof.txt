@@ -1,0 +1,12 @@
+# Compiled ahead of time when the phone next charges (bg-dexopt), and at once by install.sh. Without a profile a fresh
+# install runs interpreted, and every screen is about five times slower on the Kompakt until Android gets round to it.
+# The whole app and what a tap runs through; R8 has already removed what isn't used.
+HSPLapp/clearcast/android/**->**(**)**
+HSPLandroidx/compose/**->**(**)**
+HSPLandroidx/activity/**->**(**)**
+HSPLandroidx/lifecycle/**->**(**)**
+HSPLandroidx/core/**->**(**)**
+HSPLandroidx/media3/**->**(**)**
+HSPLcom/mudita/**->**(**)**
+HSPLkotlin/**->**(**)**
+HSPLkotlinx/**->**(**)**

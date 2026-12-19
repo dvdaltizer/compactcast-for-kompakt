@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The app's banners (the white message at the bottom of the screen after a tap) and Report a problem.
+  Banners: one or two short sentences, which can wrap to a second line. A banner with a single short sentence is shown
+  without its full stop, so keep the full stop where the English has one.
+  %1$s, %2$s are filled in by the app; another language may put them in another order but must keep them all.
+-->
+<resources>
+    <!-- Banners after asking for an episode (its round button in a list): what happens to it now. Sentence. -->
+    <string name="app_downloading">Downloading.</string>
+    <string name="app_adding_chapters">Adding chapters.</string>
+    <string name="app_transcribing">Transcribing.</string>
+    <!-- The AI is cutting it and adding chapters. -->
+    <string name="app_editing">Editing.</string>
+    <!-- When other episodes are waiting before it. %1$s: its place in the line, as the app writes it ("2nd", "3rd").
+         Sentence. -->
+    <string name="app_queued_place">Queued · %1$s in line.</string>
+    <!-- Banner after stopping a download or edit in progress. Sentence. -->
+    <string name="app_stopped">Stopped.</string>
+    <!-- Banner after removing an episode's download (it's done with). Sentence. -->
+    <string name="app_download_removed">Download removed.</string>
+    <!-- Banner after Undo puts deleted episodes back. Sentence. -->
+    <string name="app_restored">Restored.</string>
+    <!-- Banner after unsubscribing from a show (with Undo), and after Undo keeps the show after all. Sentence. -->
+    <string name="app_unsubscribed">Unsubscribed.</string>
+    <string name="app_kept">Kept.</string>
+
+    <!-- Banners after marking one episode as played or not played. Sentence. -->
+    <string name="app_marked_played">Marked played.</string>
+    <string name="app_marked_unplayed">Marked unplayed.</string>
+    <!-- The same for several episodes chosen at once (never one). %1$s: how many. Sentence. -->
+    <plurals name="app_marked_n_played">
+        <item quantity="one">Marked %1$s played.</item>
+        <item quantity="other">Marked %1$s played.</item>
+    </plurals>
+    <plurals name="app_marked_n_unplayed">
+        <item quantity="one">Marked %1$s unplayed.</item>
+        <item quantity="other">Marked %1$s unplayed.</item>
+    </plurals>
+
+    <!-- Banner while a show's link (from another app) is read. Sentence. -->
+    <string name="app_opening">Opening…</string>
+    <!-- Banner when that link isn't a podcast feed. Sentence. -->
+    <string name="app_couldnt_open_feed">Couldn\'t open that feed.</string>
+    <!-- Banners when taking one episode from a show's details page fails. Sentence. -->
+    <string name="app_couldnt_load_feed">Couldn\'t load the feed.</string>
+    <string name="app_couldnt_get_episode">Couldn\'t get that episode.</string>
+    <!-- Banners after taking one episode from a show's details page without following the show. "My Feed" is the
+         name of the app's first tab. Sentence. -->
+    <string name="app_one_downloading">Downloading it for My Feed.</string>
+    <string name="app_one_adding_chapters">Adding chapters for My Feed.</string>
+    <string name="app_one_editing">Editing it for My Feed.</string>
+
+    <!-- Banner while a show is being followed. Sentence. -->
+    <string name="app_adding">Adding…</string>
+    <!-- Banner, and a line on the Add screen, when following a show failed. %1$s: why (from the system, often in
+         English). Sentence. -->
+    <string name="app_couldnt_subscribe">Couldn\'t subscribe: %1$s</string>
+    <!-- Banner, and a line on the Add screen, after following a show. %1$s: the show's name. The second sentence says
+         what happens to its newest episode: downloaded, given chapters, transcribed, or edited by the AI. Sentence. -->
+    <string name="app_following_downloading">Following %1$s. Downloading the newest.</string>
+    <string name="app_following_adding_chapters">Following %1$s. Adding chapters to the newest.</string>
+    <string name="app_following_transcribing">Following %1$s. Transcribing the newest.</string>
+    <string name="app_following_editing">Following %1$s. Editing the newest.</string>
+
+    <!-- Banner while following the shows in a list read from a file (OPML). %1$s: the one being added now, %2$s: how
+         many in all. Sentence. -->
+    <string name="app_importing">Importing %1$s of %2$s…</string>
+    <!-- Banner when that's done. %1$s: how many were followed, %2$s: how many shows the file had (the count the form
+         goes with). Sentence. -->
+    <plurals name="app_imported">
+        <item quantity="one">Imported %1$s of %2$s show.</item>
+        <item quantity="other">Imported %1$s of %2$s shows.</item>
+    </plurals>
+
+    <!-- Banner as an episode starts for the first time, when its transcript was checked and nothing was found.
+         Sentence. -->
+    <string name="app_clean_episode">Clean episode: no swearing or sexual content found.</string>
+    <!-- The same when only swearing was checked for. Sentence. -->
+    <string name="app_no_swearing">No swearing found.</string>
+    <!-- Banners after switching Clean listening (muting swear words) on or off. Sentence. -->
+    <string name="app_clean_listening_on">Clean listening on.</string>
+    <string name="app_clean_listening_off">Clean listening off.</string>
+
+    <!-- Banner when a cut (a stretch the AI skips) can't be turned off by itself. Sentence. -->
+    <string name="app_cut_cant_remove">This one can\'t be removed on its own.</string>
+    <!-- Banner after turning a cut off, so it plays after all (with Undo). %1$s: the cut's name, such as "NetSuite
+         sponsor". Sentence. -->
+    <string name="app_wont_cut">Won\'t cut “%1$s”.</string>
+    <!-- Banner after Undo, when that cut is skipped again. Sentence. -->
+    <string name="app_cut_again">Cut again.</string>
+
+    <!-- Settings › About › Report a problem. The screen's title, in the header. Row title. -->
+    <string name="app_report_title">Report a problem</string>
+    <!-- Placeholder in the box where the listener writes what went wrong. Button. -->
+    <string name="app_report_placeholder">What happened?</string>
+    <!-- The button beside the box that sends the report. Button: one short word. -->
+    <string name="app_report_send">Send</string>
+    <!-- Heading above what's sent along with the listener's words (versions and recent problems, which stay in
+         English). Row title. -->
+    <string name="app_report_sent_with_it">Sent with it</string>
+    <!-- Lines under the box. Sentence. -->
+    <string name="app_report_cant_send">This version can\'t send reports yet.</string>
+    <string name="app_report_sending">Sending…</string>
+    <string name="app_report_failed">Couldn\'t send. Check the connection and try again.</string>
+    <!-- Banner after the report went. Sentence. -->
+    <string name="app_report_sent">Report sent. Thank you.</string>
+</resources>

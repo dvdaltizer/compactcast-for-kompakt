@@ -1,0 +1,504 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The home screen and its tabs (My Feed, New, Shows, Downloads, Playlists), a show's page and its settings, an episode's
+  page, a row's statuses, selecting and deleting, the white banner, playlists, the Welcome page, the mini player, and the
+  one-time move of the library to the new app. See Words.kt and docs/translating.md.
+  In the words: %1$s, %2$s are filled in by the app, in that order in English; another language may put them in
+  another order but must keep them all. %1$d is a whole number. %% is a percent sign.
+  Fits: "tab" is one short word; "header button" or "row value" one short word; "button" a few words on one line;
+  "row title" a few words on one line; "sentence" can wrap.
+-->
+<resources>
+
+    <!-- ===== Home screen ===== -->
+
+    <!-- Button on the Welcome page, and what a screen reader says for the black + square in the home screen's header
+         (it opens the search for podcasts). Button. -->
+    <string name="home_add_podcast">Add a podcast</string>
+    <!-- A list with nothing in it because no show is followed yet; "+" is the black + square in the header. Sentence. -->
+    <string name="home_empty_add">Add a podcast with +.</string>
+    <!-- My Feed with nothing in it: everything edited has been played. Sentence. -->
+    <string name="home_feed_caught_up">All caught up.</string>
+    <!-- My Feed with nothing in it: shows are followed, but no episode has been edited yet. Sentence. -->
+    <string name="home_feed_nothing_edited">Nothing edited yet.</string>
+    <!-- My Feed's group headings, small and bold above their episodes. Row title.
+         Ready: edited and ready to play. Editing: being edited now, or waiting to be. In progress: started but not
+         edited. Not edited: new episodes waiting for the listener to choose Edit. -->
+    <string name="home_group_ready">Ready</string>
+    <string name="home_group_editing">Editing</string>
+    <string name="home_group_in_progress">In progress</string>
+    <string name="home_group_not_edited">Not edited</string>
+    <!-- The New tab with nothing in it: no episode came out in the last 2 weeks. Sentence. -->
+    <string name="home_new_empty">Nothing new in 2 weeks.</string>
+    <!-- The Downloads tab with nothing in it. Sentence. -->
+    <string name="home_downloads_empty">Nothing downloaded.</string>
+    <!-- Read aloud by a screen reader for the refresh icon in the header; never drawn. The second while it's checking. -->
+    <string name="home_check_new">Check for new episodes</string>
+    <string name="home_checking_new">Checking for new episodes</string>
+    <!-- How many episodes of a show may wait in My Feed: no limit. Row value, one short word. -->
+    <string name="home_limit_all">All</string>
+    <!-- What happens when a show puts out a new episode, on its row in Shows, at the top of its page and in its settings.
+         Row value. Automatic: downloaded (and edited) by itself. Ask me: waits for the listener. Ignore: only on the
+         show's own page. -->
+    <string name="home_policy_automatic">Automatic</string>
+    <string name="home_policy_ask">Ask me</string>
+    <string name="home_policy_ignore">Ignore</string>
+    <!-- On a show's row in Shows: how many of its episodes came out lately and haven't been played. %1$s is the
+         number. Row value. -->
+    <plurals name="home_show_new_count">
+        <item quantity="one">%1$s new</item>
+        <item quantity="other">%1$s new</item>
+    </plurals>
+    <!-- A count of episodes: under a playlist's name, on the Downloads tab ("3 episodes · 120 MB"), and under a show's
+         name before it's added. %1$s is the number. Row value. -->
+    <plurals name="home_episodes">
+        <item quantity="one">%1$s episode</item>
+        <item quantity="other">%1$s episodes</item>
+    </plurals>
+
+    <!-- ===== A show's page, and a show found by search ===== -->
+
+    <!-- The short header title of a show's details page (before it's added), and of a show's page once it's gone from
+         the library. Header, one short word. -->
+    <string name="home_show_title">Show</string>
+    <!-- The header of a show's settings, and what a screen reader says for the sliders icon that opens them (also on a
+         press and hold of a show's picture in Shows). Header. -->
+    <string name="home_show_settings">Show settings</string>
+    <!-- Under a show's name while its feed is being read. Row value. -->
+    <string name="home_loading">Loading…</string>
+    <!-- Under a show's name when its feed couldn't be read. Sentence. -->
+    <string name="home_feed_load_failed">Couldn\'t load the feed.</string>
+    <!-- Heading above a show's newest episodes, on its details page before it's added. Row title. -->
+    <string name="home_latest_episodes">Latest episodes</string>
+    <!-- A row at the top of a show's episodes while Settings › Clean listening hides explicit ones; tapping it opens
+         that setting. %1$s is the number. Sentence. -->
+    <plurals name="home_explicit_hidden">
+        <item quantity="one">%1$s explicit episode hidden</item>
+        <item quantity="other">%1$s explicit episodes hidden</item>
+    </plurals>
+    <!-- The most episodes of a show that wait in My Feed, in a show's facts ("AI edits · Ask me · up to 3 in My
+         Feed"). "My Feed" is the name of the first tab. Row value. -->
+    <string name="home_feed_no_limit">no limit in My Feed</string>
+    <string name="home_feed_all">all in My Feed</string>
+    <!-- %1$s is the number of episodes. -->
+    <plurals name="home_feed_up_to">
+        <item quantity="one">up to %1$s in My Feed</item>
+        <item quantity="other">up to %1$s in My Feed</item>
+    </plurals>
+
+    <!-- What's done to a show's episodes: on its row, at the top of its page, and as the choices in its Editing
+         settings. Row title. AI edits: the AI cuts sponsors and adds chapters. Chapters only: the AI adds chapters and
+         cuts nothing. Transcript only: a transcript is made, nothing cut. As is: played as the show published it. -->
+    <string name="home_mode_ai">AI edits</string>
+    <string name="home_mode_chapters">Chapters only</string>
+    <string name="home_mode_transcript">Transcript only</string>
+    <string name="home_mode_as_is">As is</string>
+    <!-- The line under each of those choices. Sentence (short). "Sponsors" are paid ad reads; never say "ads". -->
+    <string name="home_mode_ai_detail">Cuts sponsors and the like, adds chapters</string>
+    <string name="home_mode_chapters_detail">Adds chapters, cuts nothing</string>
+    <string name="home_mode_transcript_detail">Adds a transcript, cuts nothing</string>
+    <string name="home_mode_as_is_detail">Plays as published</string>
+
+    <!-- ===== A show's settings ===== -->
+
+    <!-- The rows of a show's settings, each opening its own screen with that title. Row title. Editing: what's done to
+         its episodes (AI edits, As is…). New episodes: what happens when one comes out. What to cut: the kinds of
+         section the AI cuts. Listening: speed, skipping, clean listening. -->
+    <string name="home_show_editing">Editing</string>
+    <string name="home_show_new_episodes">New episodes</string>
+    <string name="home_show_what_to_cut">What to cut</string>
+    <string name="home_show_listening">Listening</string>
+    <!-- The value of What to cut: how many kinds of section are cut, out of all of them. %1$s is how many are cut, %2$s
+         how many kinds there are (the form follows %2$s). Row value. -->
+    <plurals name="home_cut_kinds">
+        <item quantity="one">%1$s of %2$s kind</item>
+        <item quantity="other">%1$s of %2$s kinds</item>
+    </plurals>
+    <!-- Added after other facts with " · ": the listener has written instructions of their own for the AI (on What to
+         cut's value, and on a cut the AI made because of them). Row value, lower case in English. -->
+    <string name="home_your_instructions">your instructions</string>
+    <!-- Speed, on the value of Listening and in its Speed choices: the show's speed is 1×. Row value. -->
+    <string name="home_speed_normal">Normal</string>
+    <!-- Listening's value when the show has no speed of its own and plays at the app's usual one. Row value. -->
+    <string name="home_speed_usual">Usual speed</string>
+    <!-- Listening's value: whether swearing is muted in this show. Row value. -->
+    <string name="home_clean">Clean</string>
+    <string name="home_not_clean">Not clean</string>
+    <!-- The last row of a show's settings: stop following it. The second after one tap, for 4 seconds, asking for
+         another. Row title. -->
+    <string name="home_unsubscribe">Unsubscribe</string>
+    <string name="home_unsubscribe_confirm">Tap again to unsubscribe</string>
+    <!-- Heading above the choices on a show's Editing screen. Row title. -->
+    <string name="home_editing_this_show">This show</string>
+    <!-- Heading: a show's chapters (the Chapters choices in its Editing settings, and the chapters on an episode's
+         page). Row title. -->
+    <string name="home_chapters_title">Chapters</string>
+    <!-- Where an AI-edited show's chapters come from. Row title. The show's own: the chapters the show publishes. -->
+    <string name="home_chapters_when_missing">The show\'s own, or AI\'s if none</string>
+    <string name="home_chapters_always">Always AI\'s</string>
+    <string name="home_chapters_never">Only the show\'s own</string>
+    <!-- Heading above the choices on a show's New episodes screen: when a new episode comes out… Row title. -->
+    <string name="home_when_one_comes_out">When one comes out</string>
+    <!-- The line under Automatic, by what's done to the show's episodes. Sentence (short). -->
+    <string name="home_new_auto_as_is">Downloaded into My Feed</string>
+    <string name="home_new_auto_chapters">Downloaded, chapters added</string>
+    <string name="home_new_auto_transcript">Downloaded, transcript added</string>
+    <string name="home_new_auto_edit">Downloaded and edited</string>
+    <!-- The line under Ask me. Sentence (short). -->
+    <string name="home_new_ask_detail">Waits in My Feed for you to choose</string>
+    <!-- The line under Ignore. Sentence (short). -->
+    <string name="home_new_ignore_detail">Only on the show\'s page</string>
+    <!-- Heading above the choices of how many of a show's episodes may wait in My Feed. Row title. -->
+    <string name="home_most_in_feed">Most in My Feed</string>
+    <!-- A choice that follows the app's own setting, with that setting's value in brackets: "Usual (3)", "Usual
+         (Normal)". %1$s is the value. Row title. -->
+    <string name="home_usual_value">Usual (%1$s)</string>
+    <!-- Heading: new episodes of this show also go into a playlist. Row title. -->
+    <string name="home_also_playlist">Also add to a playlist</string>
+    <!-- Under that heading when there's no playlist yet: how to make one ("Playlist" is the button at the bottom while
+         episodes are selected). Sentence. -->
+    <string name="home_also_playlist_none">Make one first: select episodes, then Playlist.</string>
+    <!-- The choice of no playlist. Row title. -->
+    <string name="home_playlist_none">None</string>
+    <!-- Adds the show's episodes already in My Feed to the chosen playlist. Row title. -->
+    <string name="home_add_existing">Add the episodes already in My Feed</string>
+    <!-- The white banner after episodes are added to a playlist. %1$s is the playlist's name. Sentence. -->
+    <string name="home_added_to">Added to %1$s.</string>
+    <!-- The same, for a new playlist given no name. Sentence. -->
+    <string name="home_added_to_new">Added to a new playlist.</string>
+    <!-- A row on a show's What to cut screen: the listener's own instructions to the AI for this show. Row title. -->
+    <string name="home_show_instructions">Instructions for this show</string>
+    <!-- Its value when there are none. Row value. -->
+    <string name="home_none_yet">None yet</string>
+    <!-- Its value: how long the instructions are. %1$s is the number of characters. Row value. -->
+    <plurals name="home_characters">
+        <item quantity="one">%1$s character</item>
+        <item quantity="other">%1$s characters</item>
+    </plurals>
+    <!-- Heading above what the AI learned from the listener's changes to its cuts in this show. Row title. -->
+    <string name="home_learned">Learned from you</string>
+    <!-- A row that forgets all of it, and the white banner after. Row title; sentence. -->
+    <string name="home_forget">Forget what it learned</string>
+    <string name="home_forgotten">Forgotten.</string>
+    <!-- Heading above a show's speed choices. Row title. -->
+    <string name="home_speed">Speed</string>
+    <!-- Heading above two rows that always skip the first and the last seconds of this show's episodes ("The first ·
+         − 15 s +"). Row title. -->
+    <string name="home_always_skip">Always skip</string>
+    <string name="home_skip_first">The first</string>
+    <string name="home_skip_last">The last</string>
+    <!-- How many seconds: "15 s", between − and +. %1$s is the number; "s" is the short for seconds. Row value. -->
+    <plurals name="home_seconds_short">
+        <item quantity="one">%1$s s</item>
+        <item quantity="other">%1$s s</item>
+    </plurals>
+    <!-- Read aloud by a screen reader for the − and + keys beside it; never drawn. -->
+    <string name="home_five_seconds_less">5 seconds less</string>
+    <string name="home_five_seconds_more">5 seconds more</string>
+    <!-- A switch in a show's Listening settings, and the line under it. Row title; sentence (short). -->
+    <string name="home_clean_listening">Clean listening</string>
+    <string name="home_clean_listening_detail">Mutes swearing in this show</string>
+    <!-- A switch for a Christian show: the Bible passages read in it are shown in place of the artwork. Row title;
+         sentence (short). -->
+    <string name="home_christian">Christian podcast</string>
+    <string name="home_christian_detail">Bible readings replace the artwork</string>
+    <!-- A switch: while a passage is read, the player shows it like a page of the Bible. Row title; sentence (short). -->
+    <string name="home_scripture_mode">Scripture mode</string>
+    <string name="home_scripture_mode_detail">The player becomes a Bible page while it\'s read</string>
+
+    <!-- ===== An episode's page ===== -->
+
+    <!-- The short header title of an episode's page. Header, one short word. -->
+    <string name="home_episode_title">Episode</string>
+    <!-- What an episode's edit saves, big, near the top of its page. %1$s is a length of time like "8 min" or
+         "1 h 10 min". Row title. -->
+    <string name="home_time_saved">%1$s saved</string>
+    <!-- The same under a minute. %1$s is the number of seconds; "sec" is the short for seconds. Row title. -->
+    <plurals name="home_sec_saved">
+        <item quantity="one">%1$s sec saved</item>
+        <item quantity="other">%1$s sec saved</item>
+    </plurals>
+    <!-- Under it: how many swear words Clean listening mutes in the episode. %1$s is the number. Row title. -->
+    <plurals name="home_swear_words_muted">
+        <item quantity="one">%1$s swear word muted</item>
+        <item quantity="other">%1$s swear words muted</item>
+    </plurals>
+    <!-- Where there are none to mute. Row title. -->
+    <string name="home_no_swear_words">No swear words</string>
+    <!-- Rows on an episode's page, each one thing to do. Row title. Stop…: stops what's being done to it now. -->
+    <string name="home_stop_transcribing">Stop transcribing</string>
+    <string name="home_stop_download">Stop download</string>
+    <string name="home_stop_editing">Stop editing</string>
+    <!-- Asks the AI for the chapters again. -->
+    <string name="home_redo_chapters">Redo chapters</string>
+    <!-- Asks the AI to edit the episode again, or for the first time. -->
+    <string name="home_edit_again">Edit again</string>
+    <string name="home_edit_with_ai">Edit with AI</string>
+    <string name="home_download">Download</string>
+    <!-- Deletes the episode's audio file from the phone; the episode stays listed. -->
+    <string name="home_remove_download">Remove download</string>
+    <string name="home_mark_played">Mark played</string>
+    <string name="home_mark_unplayed">Mark unplayed</string>
+    <!-- Heading above what the episode contains (swearing, sexual content…). Row title. -->
+    <string name="home_in_this_episode">In this episode</string>
+    <!-- Heading above the sections the AI cut, each with a switch, and the line under it explaining the switches.
+         Row title; sentence. -->
+    <string name="home_cuts">Cuts</string>
+    <string name="home_cuts_note">On = cut, off = keep.</string>
+    <!-- Heading above the Bible passages read in the episode (Christian shows). Row title. -->
+    <string name="home_scripture_title">Scripture</string>
+    <!-- Heading above the show's own notes for the episode. Row title. -->
+    <string name="home_show_notes">Show notes</string>
+    <!-- The name given to a link copied from the show notes, as the phone's clipboard may show it. One word. -->
+    <string name="home_link_clip">Link</string>
+    <!-- The white banner when no app on the phone opens web links, so the link was copied instead. Sentence. -->
+    <string name="home_no_app_links">No app opens links. Copied.</string>
+
+    <!-- ===== Shared pieces: headers, tabs, rows ===== -->
+
+    <!-- Read aloud by a screen reader for the ← at the top left of Chapters and Transcript; never drawn. -->
+    <string name="home_back_to_player">Back to player</string>
+    <!-- Read aloud by a screen reader for the › and ‹ at the right of the tabs, which show the next or first set of
+         tabs; never drawn. -->
+    <string name="home_more_tabs">More tabs</string>
+    <string name="home_previous_tabs">Previous tabs</string>
+    <!-- A show's or episode's page after it was deleted. Sentence. -->
+    <string name="home_gone">No longer in your library.</string>
+    <!-- The day an episode came out, on its row and page, for the last two days (the days before are the weekday or
+         the date). Row value. -->
+    <string name="home_today">Today</string>
+    <string name="home_yesterday">Yesterday</string>
+
+    <!-- ===== An episode's status, on its row and page ===== -->
+
+    <!-- An edit waiting until Gemini's free allowance for the day starts again, at midnight Pacific time (California).
+         Row value, one line with the rest. -->
+    <string name="home_wait_daily_limit">Free daily limit · resets midnight Pacific</string>
+    <!-- An edit that failed for a moment and will be tried again by itself. Row value. -->
+    <string name="home_trying_again_soon">Trying again soon</string>
+    <!-- Time left to listen to. %1$s is a length like "39 min" or "1 h 10 min". Row value. -->
+    <string name="home_time_left">%1$s left</string>
+    <!-- Downloading is set to Wi-Fi only and the phone is on mobile data: it starts by itself on Wi-Fi. Row value. -->
+    <string name="home_waiting_wifi">Waiting for Wi-Fi</string>
+    <!-- On an episode's page: waiting its turn to be edited. %1$s is its place, like "3rd" (home_ordinal_*). Row value. -->
+    <string name="home_waiting_next">Waiting to edit (next)</string>
+    <string name="home_waiting_in_line">Waiting · %1$s in line</string>
+    <!-- The same on its row, shorter. -->
+    <string name="home_up_next">Up next</string>
+    <string name="home_in_line">%1$s in line</string>
+    <!-- A place in a line: 1st, 2nd, 3rd, 4th… %1$d is the number. Which one is used follows English: _st for 1, 21,
+         31…; _nd for 2, 22…; _rd for 3, 23…; _th for the rest, 11, 12 and 13 included. In a language with one way of
+         writing them ("3.") write the same in all four. Row value. -->
+    <string name="home_ordinal_st">%1$dst</string>
+    <string name="home_ordinal_nd">%1$dnd</string>
+    <string name="home_ordinal_rd">%1$drd</string>
+    <string name="home_ordinal_th">%1$dth</string>
+    <!-- What's being done to the episode now and how far along: %1$s is the step as the app names it (in English),
+         %2$d the percentage. Row value. -->
+    <string name="home_step_percent">%1$s %2$d%%</string>
+    <!-- How long the edit has left. %1$s is a length like "3 min". Row value. -->
+    <string name="home_about_left">about %1$s left</string>
+    <!-- Facts about an edited episode, joined with " · ": "2 cuts · 12 chapters · 1 h 10 min". %1$s is the number.
+         Row value. -->
+    <plurals name="home_cuts_count">
+        <item quantity="one">%1$s cut</item>
+        <item quantity="other">%1$s cuts</item>
+    </plurals>
+    <plurals name="home_chapters_count">
+        <item quantity="one">%1$s chapter</item>
+        <item quantity="other">%1$s chapters</item>
+    </plurals>
+    <!-- Edited, and the AI cut nothing. Row value. -->
+    <string name="home_no_cuts">No cuts</string>
+    <!-- The episode's audio is on the phone. Row value, lower case in English. -->
+    <string name="home_downloaded">downloaded</string>
+    <!-- On a row: what's being done to the episode and how far along. %1$d is the percentage. Row value.
+         Getting: downloading an episode that's played as published. -->
+    <string name="home_downloading_percent">Downloading %1$d%%</string>
+    <string name="home_getting_percent">Getting %1$d%%</string>
+    <string name="home_adding_chapters_percent">Adding chapters %1$d%%</string>
+    <string name="home_transcribing_percent">Transcribing %1$d%%</string>
+    <string name="home_editing_percent">Editing %1$d%%</string>
+    <!-- The edit failed (the reason is on the episode's page). Row value. -->
+    <string name="home_couldnt_finish">Couldn\'t finish</string>
+    <!-- How much listening time the edit saves. %1$s is a length like "8 min". Row value. -->
+    <string name="home_saves">Saves %1$s</string>
+    <!-- The same under a minute. %1$s is the number of seconds; "s" is the short for seconds. Row value. -->
+    <plurals name="home_saves_seconds">
+        <item quantity="one">Saves %1$s s</item>
+        <item quantity="other">Saves %1$s s</item>
+    </plurals>
+
+    <!-- ===== Rows: swiping, the round button ===== -->
+
+    <!-- Over a row swiped far to the left, in white on black, beside its title: letting go deletes it. Button. -->
+    <string name="home_release_to_delete">Release to delete</string>
+    <!-- Under a round button shown by a short swipe left on a row (beside Delete), and at the bottom while episodes
+         are selected: marks them played. One short word. -->
+    <string name="home_played">Played</string>
+    <!-- What a row's round button does, read aloud by a screen reader; never drawn. Get: download an episode played as
+         published. Add chapters: ask the AI for chapters. Edit: ask the AI to edit it. Stop: stop what's being done. -->
+    <string name="home_row_get">Get</string>
+    <string name="home_row_add_chapters">Add chapters</string>
+    <string name="home_row_edit">Edit</string>
+    <string name="home_row_stop">Stop</string>
+    <!-- Read aloud by a screen reader for the small E in a black square before an explicit episode's or show's line;
+         never drawn. -->
+    <string name="home_explicit">Explicit</string>
+    <!-- Read aloud by a screen reader for a show's picture in Shows when the show is marked explicit. %1$s is the
+         show's name. -->
+    <string name="home_title_explicit">%1$s, explicit</string>
+
+    <!-- ===== Chapters and Transcript not there yet ===== -->
+
+    <!-- In place of an episode's chapters or transcript while it's being worked on. Row title. -->
+    <string name="home_processing">Processing…</string>
+    <!-- Under it: the step the app is on (%1$s, as the app names it, in English) and how far along (%2$d percent). -->
+    <string name="home_step_dot_percent">%1$s · %2$d%%</string>
+    <string name="home_downloading">Downloading</string>
+    <string name="home_waiting_to_start">Waiting to start</string>
+    <!-- Under that, for chapters and for the transcript. Sentence. -->
+    <string name="home_processing_chapters">Keep listening. Chapters will appear here when it\'s done.</string>
+    <string name="home_processing_transcript">Keep listening. The transcript will appear here when it\'s done.</string>
+    <!-- The work failed; the reason follows, then Try again. Sentence. -->
+    <string name="home_couldnt_process">Couldn\'t process this episode.</string>
+    <!-- There are none, and none will come. Sentence. -->
+    <string name="home_no_chapters">This episode has no chapters.</string>
+    <string name="home_no_transcript">There\'s no transcript for this episode.</string>
+    <!-- Not worked on yet: what processing brings, and a button to start it. Row title; sentence; button. -->
+    <string name="home_not_processed">Not processed yet.</string>
+    <string name="home_not_processed_chapters">Chapters appear once the episode is processed.</string>
+    <string name="home_not_processed_transcript">The transcript appears once the episode is processed.</string>
+    <string name="home_process_episode">Process this episode</string>
+
+    <!-- ===== Selecting episodes (press and hold a row) ===== -->
+
+    <!-- The header's title while selecting, as in Mudita's SMS app. Header, one short word. -->
+    <string name="home_pick_title">Edit</string>
+    <!-- The button at the right of that header once something's selected: "Delete 3". %1$s is the action (Delete,
+         Remove), %2$s how many are selected. Header button, short. -->
+    <string name="home_pick_action_count">%1$s %2$s</string>
+    <!-- Buttons at the bottom while selecting, three side by side. One short word each. All / None: select all or
+         none. Playlist: add the selected ones to a playlist. -->
+    <string name="home_pick_all">All</string>
+    <string name="home_pick_none">None</string>
+    <string name="home_pick_playlist">Playlist</string>
+    <!-- The sheet that asks before deleting: its question, and the line under it. %1$s is the number. The "one" form may
+         leave the number out, as English does; keep it in a language whose "one" also covers 21, 31… Sentence. -->
+    <plurals name="home_delete_question">
+        <item quantity="one">Delete this episode?</item>
+        <item quantity="other">Delete %1$s episodes?</item>
+    </plurals>
+    <plurals name="home_delete_sheet_detail">
+        <item quantity="one">Its download and edit are removed</item>
+        <item quantity="other">Their downloads and edits are removed</item>
+    </plurals>
+
+    <!-- ===== The white banner at the bottom ===== -->
+
+    <!-- Read aloud by a screen reader for the ✕ on the banner, and for a tap on the banner itself: closes it. -->
+    <string name="home_dismiss">Dismiss</string>
+    <!-- The banner after deleting (with Undo). %1$s is the number. The "one" form may leave the number out, as above.
+         Sentence. -->
+    <plurals name="home_episodes_deleted">
+        <item quantity="one">Episode deleted</item>
+        <item quantity="other">%1$s episodes deleted</item>
+    </plurals>
+    <!-- The banner after checking for new episodes. Sentence. -->
+    <string name="home_no_new_episodes">No new episodes</string>
+    <!-- %1$s is the number. -->
+    <plurals name="home_new_episodes">
+        <item quantity="one">%1$s new episode</item>
+        <item quantity="other">%1$s new episodes</item>
+    </plurals>
+    <!-- No show could be read: the phone is online, or it isn't. Sentence. -->
+    <string name="home_check_failed">Couldn\'t check for new episodes</string>
+    <string name="home_no_connection">No connection</string>
+    <!-- A number of shows, in Settings (Export shows' value, and the banner after saving them: "17 shows saved").
+         %1$s is the number. Row value. -->
+    <plurals name="home_shows">
+        <item quantity="one">%1$s show</item>
+        <item quantity="other">%1$s shows</item>
+    </plurals>
+
+    <!-- ===== Playlists ===== -->
+
+    <!-- The banner after taking episodes off a playlist. %1$s is its name. Sentence. -->
+    <string name="home_removed_from">Removed from %1$s.</string>
+    <!-- A playlist with nothing in it: how to add episodes ("Playlist" is the button at the bottom while selecting).
+         Sentence. -->
+    <string name="home_playlist_empty">Empty. Press and hold episodes in My Feed or Downloads, then Playlist.</string>
+    <!-- A button at the bottom while a playlist's episodes are selected: moves them to the top. One short word. -->
+    <string name="home_to_top">To top</string>
+    <!-- The header of the screen that adds selected episodes to a playlist. %1$s is how many. Header. -->
+    <plurals name="home_add_to_playlist">
+        <item quantity="one">Add %1$s to playlist</item>
+        <item quantity="other">Add %1$s to playlist</item>
+    </plurals>
+    <!-- On that screen: a heading, the box for the new playlist's name (shown in it while it's empty), and the button
+         that makes it. Row title; one word; button. -->
+    <string name="home_new_playlist">New playlist</string>
+    <string name="home_playlist_name">Name</string>
+    <string name="home_create_playlist">Create playlist</string>
+
+    <!-- ===== Welcome (first start) ===== -->
+
+    <!-- The Welcome page's big title. Row title, can wrap. -->
+    <string name="home_welcome_title">A calm podcast player</string>
+    <!-- Under it. "My Feed" is the name of the first tab. Sentence. -->
+    <string name="home_welcome_intro">Follow your shows. New episodes download and wait in My Feed, with each show\'s own chapters and transcript.</string>
+    <!-- A heading: AI editing is optional. Row title. -->
+    <string name="home_welcome_ai_title">AI editing, if you want it</string>
+    <!-- Under it, once AI editing is set up. Sentence. -->
+    <string name="home_welcome_ai_ready">Set up: new episodes skip the bits you\'d skip anyway, with chapters added.</string>
+    <!-- Under it, before AI editing is set up. Groq, Gemini and ChatGPT are names. Sentence. -->
+    <string name="home_welcome_ai_needs">Skips the bits you\'d skip anyway and adds chapters. Needs a free Groq key, and a free Gemini key or a paid ChatGPT plan.</string>
+    <!-- A button that opens Settings › AI editing. Button. -->
+    <string name="home_welcome_set_up_ai">Set up AI editing</string>
+
+    <!-- ===== The mini player at the bottom ===== -->
+
+    <!-- Above the episode's title in the mini player while it's paused (while it plays, the show's name is there). Row
+         value. -->
+    <string name="home_paused">Paused</string>
+
+    <!-- ===== Moving the library to the new app (once, after an update) ===== -->
+
+    <!-- The new app, while it copies everything from the old copy of CompactCast. CompactCast is a name. Row title;
+         sentence. -->
+    <string name="home_move_title">Moving your library</string>
+    <string name="home_move_intro">From the old CompactCast: your shows, downloads, edits and settings. Keep this open; it\'s done once.</string>
+    <!-- How much has been copied: "105 MB of 4.9 GB". %1$s and %2$s are amounts. Then, before the amounts are known,
+         Getting ready. Row value. -->
+    <string name="home_move_progress">%1$s of %2$s</string>
+    <string name="home_move_getting_ready">Getting ready</string>
+    <!-- When the move fails: the title, the reason (below), and two buttons. Start without it: the new app starts
+         empty and doesn't ask again. Row title; button. -->
+    <string name="home_move_failed_title">Couldn\'t move your library</string>
+    <string name="home_move_start_without">Start without it</string>
+    <!-- The reasons a move fails, shown under that title. The old CompactCast: the old copy of the app. %1$s is a file's
+         name. Sentence. -->
+    <string name="home_move_err_no_answer">The old CompactCast didn\'t answer.</string>
+    <string name="home_move_err_couldnt_stop">The old CompactCast couldn\'t stop.</string>
+    <string name="home_move_err_settings">Couldn\'t save the settings.</string>
+    <string name="home_move_err_stopped">The old CompactCast stopped answering.</string>
+    <string name="home_move_err_no_room">There isn\'t enough room on the phone. Free some space and try again.</string>
+    <string name="home_move_err_copy">Couldn\'t copy %1$s from the old CompactCast. Try again.</string>
+    <string name="home_move_something_wrong">Something went wrong.</string>
+    <!-- The old copy of the app, opened after the move: where the library went, and two buttons. "Podcasts" is the name
+         under the new app's icon: use the same word as app_label. Row title; sentence; button. -->
+    <string name="home_moved_title">CompactCast has moved</string>
+    <string name="home_moved_text">Your library is in the new Podcasts app now. This old copy can be removed.</string>
+    <string name="home_moved_open">Open the new one</string>
+    <string name="home_moved_remove">Remove this one</string>
+    <!-- ============ Search your shows (the magnifier on the home screen) ============ -->
+    <!-- The search box's hint, and what a screen reader says for the magnifier that opens it. It searches the episodes
+         of the shows the listener follows, by title, show name and show notes. Short: it sits in a box beside ←. -->
+    <string name="home_search_hint">Search your shows</string>
+    <!-- Shown under the search box only once in the app's life, for a few seconds: just after the update that brought
+         search, while the show notes of every episode already on the phone are read through. Titles can be searched
+         meanwhile. "Show notes" as on an episode's page. Two short sentences. -->
+    <string name="home_search_reading">Reading show notes for the first time. This takes a few seconds.</string>
+    <!-- Nothing matched what was typed. Sentence. -->
+    <string name="home_search_none">No episodes found</string>
+</resources>

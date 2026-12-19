@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="home_add_podcast">Añadir un podcast</string>
+    <string name="home_empty_add">Añade un podcast con +.</string>
+    <string name="home_feed_caught_up">Estás al día.</string>
+    <string name="home_feed_nothing_edited">Aún no hay nada editado.</string>
+    <string name="home_group_ready">Listos</string>
+    <string name="home_group_editing">En edición</string>
+    <string name="home_group_in_progress">En curso</string>
+    <string name="home_group_not_edited">Sin editar</string>
+    <string name="home_new_empty">Nada nuevo en 2 semanas.</string>
+    <string name="home_downloads_empty">No hay nada descargado.</string>
+    <string name="home_check_new">Buscar episodios nuevos</string>
+    <string name="home_checking_new">Buscando episodios nuevos</string>
+    <string name="home_limit_all">Todos</string>
+    <string name="home_policy_automatic">Automático</string>
+    <string name="home_policy_ask">Preguntarme</string>
+    <string name="home_policy_ignore">Ignorar</string>
+    <plurals name="home_show_new_count">
+        <item quantity="one">%1$s nuevo</item>
+        <item quantity="many">%1$s nuevos</item>
+        <item quantity="other">%1$s nuevos</item>
+    </plurals>
+    <plurals name="home_episodes">
+        <item quantity="one">%1$s episodio</item>
+        <item quantity="many">%1$s episodios</item>
+        <item quantity="other">%1$s episodios</item>
+    </plurals>
+
+    <string name="home_show_title">Programa</string>
+    <string name="home_show_settings">Ajustes del programa</string>
+    <string name="home_loading">Cargando…</string>
+    <string name="home_feed_load_failed">No se pudo cargar el feed.</string>
+    <string name="home_latest_episodes">Últimos episodios</string>
+    <plurals name="home_explicit_hidden">
+        <item quantity="one">%1$s episodio explícito oculto</item>
+        <item quantity="many">%1$s episodios explícitos ocultos</item>
+        <item quantity="other">%1$s episodios explícitos ocultos</item>
+    </plurals>
+    <string name="home_feed_no_limit">sin límite en Mi lista</string>
+    <string name="home_feed_all">todos en Mi lista</string>
+    <plurals name="home_feed_up_to">
+        <item quantity="one">hasta %1$s en Mi lista</item>
+        <item quantity="many">hasta %1$s en Mi lista</item>
+        <item quantity="other">hasta %1$s en Mi lista</item>
+    </plurals>
+
+    <string name="home_mode_ai">Edición con IA</string>
+    <string name="home_mode_chapters">Solo capítulos</string>
+    <string name="home_mode_transcript">Solo transcripción</string>
+    <string name="home_mode_as_is">Tal cual</string>
+    <string name="home_mode_ai_detail">Corta patrocinios y similares, añade capítulos</string>
+    <string name="home_mode_chapters_detail">Añade capítulos, no corta nada</string>
+    <string name="home_mode_transcript_detail">Añade una transcripción, no corta nada</string>
+    <string name="home_mode_as_is_detail">Se reproduce tal como se publicó</string>
+
+    <string name="home_show_editing">Edición</string>
+    <string name="home_show_new_episodes">Episodios nuevos</string>
+    <string name="home_show_what_to_cut">Qué cortar</string>
+    <string name="home_show_listening">Escucha</string>
+    <plurals name="home_cut_kinds">
+        <item quantity="one">%1$s de %2$s tipo</item>
+        <item quantity="many">%1$s de %2$s tipos</item>
+        <item quantity="other">%1$s de %2$s tipos</item>
+    </plurals>
+    <string name="home_your_instructions">tus instrucciones</string>
+    <string name="home_speed_normal">Normal</string>
+    <string name="home_speed_usual">Velocidad habitual</string>
+    <string name="home_clean">Limpia</string>
+    <string name="home_not_clean">Sin silenciar</string>
+    <string name="home_unsubscribe">Dejar de seguir</string>
+    <string name="home_unsubscribe_confirm">Toca otra vez para confirmar</string>
+    <string name="home_editing_this_show">Este programa</string>
+    <string name="home_chapters_title">Capítulos</string>
+    <string name="home_chapters_when_missing">Del programa, o de IA si no hay</string>
+    <string name="home_chapters_always">Siempre de IA</string>
+    <string name="home_chapters_never">Solo los del programa</string>
+    <string name="home_when_one_comes_out">Cuando sale uno</string>
+    <string name="home_new_auto_as_is">Se descarga en Mi lista</string>
+    <string name="home_new_auto_chapters">Se descarga con capítulos</string>
+    <string name="home_new_auto_transcript">Se descarga con transcripción</string>
+    <string name="home_new_auto_edit">Se descarga y se edita</string>
+    <string name="home_new_ask_detail">Espera en Mi lista a que elijas</string>
+    <string name="home_new_ignore_detail">Solo en la página del programa</string>
+    <string name="home_most_in_feed">Máximo en Mi lista</string>
+    <string name="home_usual_value">Habitual (%1$s)</string>
+    <string name="home_also_playlist">Añadir también a una playlist</string>
+    <string name="home_also_playlist_none">Primero crea una: selecciona episodios y luego toca Playlist.</string>
+    <string name="home_playlist_none">Ninguna</string>
+    <string name="home_add_existing">Añadir los que ya están en Mi lista</string>
+    <string name="home_added_to">Añadido a %1$s.</string>
+    <string name="home_added_to_new">Añadido a una playlist nueva.</string>
+    <string name="home_show_instructions">Instrucciones del programa</string>
+    <string name="home_none_yet">Ninguna aún</string>
+    <plurals name="home_characters">
+        <item quantity="one">%1$s carácter</item>
+        <item quantity="many">%1$s caracteres</item>
+        <item quantity="other">%1$s caracteres</item>
+    </plurals>
+    <string name="home_learned">Aprendido de ti</string>
+    <string name="home_forget">Olvidar lo aprendido</string>
+    <string name="home_forgotten">Olvidado.</string>
+    <string name="home_speed">Velocidad</string>
+    <string name="home_always_skip">Saltar siempre</string>
+    <string name="home_skip_first">Los primeros</string>
+    <string name="home_skip_last">Los últimos</string>
+    <plurals name="home_seconds_short">
+        <item quantity="one">%1$s s</item>
+        <item quantity="many">%1$s s</item>
+        <item quantity="other">%1$s s</item>
+    </plurals>
+    <string name="home_five_seconds_less">5 segundos menos</string>
+    <string name="home_five_seconds_more">5 segundos más</string>
+    <string name="home_clean_listening">Escucha limpia</string>
+    <string name="home_clean_listening_detail">Silencia las palabrotas en este programa</string>
+    <string name="home_christian">Podcast cristiano</string>
+    <string name="home_christian_detail">Las lecturas bíblicas sustituyen a la portada</string>
+    <string name="home_scripture_mode">Modo Biblia</string>
+    <string name="home_scripture_mode_detail">Muestra el pasaje como una página de la Biblia</string>
+
+    <string name="home_episode_title">Episodio</string>
+    <string name="home_time_saved">Ahorras %1$s</string>
+    <plurals name="home_sec_saved">
+        <item quantity="one">Ahorras %1$s s</item>
+        <item quantity="many">Ahorras %1$s s</item>
+        <item quantity="other">Ahorras %1$s s</item>
+    </plurals>
+    <plurals name="home_swear_words_muted">
+        <item quantity="one">%1$s palabrota silenciada</item>
+        <item quantity="many">%1$s palabrotas silenciadas</item>
+        <item quantity="other">%1$s palabrotas silenciadas</item>
+    </plurals>
+    <string name="home_no_swear_words">Sin palabrotas</string>
+    <string name="home_stop_transcribing">Detener transcripción</string>
+    <string name="home_stop_download">Detener descarga</string>
+    <string name="home_stop_editing">Detener edición</string>
+    <string name="home_redo_chapters">Rehacer capítulos</string>
+    <string name="home_edit_again">Editar de nuevo</string>
+    <string name="home_edit_with_ai">Editar con IA</string>
+    <string name="home_download">Descargar</string>
+    <string name="home_remove_download">Quitar descarga</string>
+    <string name="home_mark_played">Marcar como reproducido</string>
+    <string name="home_mark_unplayed">Marcar como no reproducido</string>
+    <string name="home_in_this_episode">En este episodio</string>
+    <string name="home_cuts">Cortes</string>
+    <string name="home_cuts_note">Activado: se corta. Desactivado: se conserva.</string>
+    <string name="home_scripture_title">Pasajes bíblicos</string>
+    <string name="home_show_notes">Notas del episodio</string>
+    <string name="home_link_clip">Enlace</string>
+    <string name="home_no_app_links">Ninguna aplicación abre enlaces. Copiado.</string>
+
+    <string name="home_back_to_player">Volver al reproductor</string>
+    <string name="home_more_tabs">Más pestañas</string>
+    <string name="home_previous_tabs">Pestañas anteriores</string>
+    <string name="home_gone">Ya no está en tu biblioteca.</string>
+    <string name="home_today">Hoy</string>
+    <string name="home_yesterday">Ayer</string>
+
+    <string name="home_wait_daily_limit">Límite diario · hasta medianoche del Pacífico</string>
+    <string name="home_trying_again_soon">Se reintentará pronto</string>
+    <string name="home_time_left">Quedan %1$s</string>
+    <string name="home_waiting_wifi">Esperando Wi-Fi</string>
+    <string name="home_waiting_next">Esperando edición (el siguiente)</string>
+    <string name="home_waiting_in_line">En espera · %1$s en la cola</string>
+    <string name="home_up_next">A continuación</string>
+    <string name="home_in_line">%1$s en la cola</string>
+    <string name="home_ordinal_st">%1$d.º</string>
+    <string name="home_ordinal_nd">%1$d.º</string>
+    <string name="home_ordinal_rd">%1$d.º</string>
+    <string name="home_ordinal_th">%1$d.º</string>
+    <string name="home_step_percent">%1$s %2$d%%</string>
+    <string name="home_about_left">quedan unos %1$s</string>
+    <plurals name="home_cuts_count">
+        <item quantity="one">%1$s corte</item>
+        <item quantity="many">%1$s cortes</item>
+        <item quantity="other">%1$s cortes</item>
+    </plurals>
+    <plurals name="home_chapters_count">
+        <item quantity="one">%1$s capítulo</item>
+        <item quantity="many">%1$s capítulos</item>
+        <item quantity="other">%1$s capítulos</item>
+    </plurals>
+    <string name="home_no_cuts">Sin cortes</string>
+    <string name="home_downloaded">descargado</string>
+    <string name="home_downloading_percent">Descargando %1$d%%</string>
+    <string name="home_getting_percent">Obteniendo %1$d%%</string>
+    <string name="home_adding_chapters_percent">Añadiendo capítulos %1$d%%</string>
+    <string name="home_transcribing_percent">Transcribiendo %1$d%%</string>
+    <string name="home_editing_percent">Editando %1$d%%</string>
+    <string name="home_couldnt_finish">No se pudo terminar</string>
+    <string name="home_saves">Ahorra %1$s</string>
+    <plurals name="home_saves_seconds">
+        <item quantity="one">Ahorra %1$s s</item>
+        <item quantity="many">Ahorra %1$s s</item>
+        <item quantity="other">Ahorra %1$s s</item>
+    </plurals>
+
+    <string name="home_release_to_delete">Suelta para eliminar</string>
+    <string name="home_played">Reproducido</string>
+    <string name="home_row_get">Obtener</string>
+    <string name="home_row_add_chapters">Añadir capítulos</string>
+    <string name="home_row_edit">Editar</string>
+    <string name="home_row_stop">Detener</string>
+    <string name="home_explicit">Explícito</string>
+    <string name="home_title_explicit">%1$s, explícito</string>
+
+    <string name="home_processing">Procesando…</string>
+    <string name="home_step_dot_percent">%1$s · %2$d%%</string>
+    <string name="home_downloading">Descargando</string>
+    <string name="home_waiting_to_start">Esperando para empezar</string>
+    <string name="home_processing_chapters">Sigue escuchando. Los capítulos aparecerán aquí cuando termine.</string>
+    <string name="home_processing_transcript">Sigue escuchando. La transcripción aparecerá aquí cuando termine.</string>
+    <string name="home_couldnt_process">No se pudo procesar este episodio.</string>
+    <string name="home_no_chapters">Este episodio no tiene capítulos.</string>
+    <string name="home_no_transcript">No hay transcripción para este episodio.</string>
+    <string name="home_not_processed">Aún sin procesar.</string>
+    <string name="home_not_processed_chapters">Los capítulos aparecen cuando se procesa el episodio.</string>
+    <string name="home_not_processed_transcript">La transcripción aparece cuando se procesa el episodio.</string>
+    <string name="home_process_episode">Procesar este episodio</string>
+
+    <string name="home_pick_title">Editar</string>
+    <string name="home_pick_action_count">%1$s %2$s</string>
+    <string name="home_pick_all">Todos</string>
+    <string name="home_pick_none">Ninguno</string>
+    <string name="home_pick_playlist">Playlist</string>
+    <plurals name="home_delete_question">
+        <item quantity="one">¿Eliminar este episodio?</item>
+        <item quantity="many">¿Eliminar %1$s episodios?</item>
+        <item quantity="other">¿Eliminar %1$s episodios?</item>
+    </plurals>
+    <plurals name="home_delete_sheet_detail">
+        <item quantity="one">Se quitan su descarga y su edición</item>
+        <item quantity="many">Se quitan sus descargas y ediciones</item>
+        <item quantity="other">Se quitan sus descargas y ediciones</item>
+    </plurals>
+
+    <string name="home_dismiss">Descartar</string>
+    <plurals name="home_episodes_deleted">
+        <item quantity="one">Episodio eliminado</item>
+        <item quantity="many">%1$s episodios eliminados</item>
+        <item quantity="other">%1$s episodios eliminados</item>
+    </plurals>
+    <string name="home_no_new_episodes">No hay episodios nuevos</string>
+    <plurals name="home_new_episodes">
+        <item quantity="one">%1$s episodio nuevo</item>
+        <item quantity="many">%1$s episodios nuevos</item>
+        <item quantity="other">%1$s episodios nuevos</item>
+    </plurals>
+    <string name="home_check_failed">No se pudo buscar episodios nuevos</string>
+    <string name="home_no_connection">Sin conexión</string>
+    <plurals name="home_shows">
+        <item quantity="one">%1$s programa</item>
+        <item quantity="many">%1$s programas</item>
+        <item quantity="other">%1$s programas</item>
+    </plurals>
+
+    <string name="home_removed_from">Quitado de %1$s.</string>
+    <string name="home_playlist_empty">Vacía. Mantén el dedo sobre un episodio en Mi lista o Descargas y luego toca Playlist.</string>
+    <string name="home_to_top">Arriba</string>
+    <plurals name="home_add_to_playlist">
+        <item quantity="one">Añadir %1$s a una playlist</item>
+        <item quantity="many">Añadir %1$s a una playlist</item>
+        <item quantity="other">Añadir %1$s a una playlist</item>
+    </plurals>
+    <string name="home_new_playlist">Nueva playlist</string>
+    <string name="home_playlist_name">Nombre</string>
+    <string name="home_create_playlist">Crear playlist</string>
+
+    <string name="home_welcome_title">Un reproductor de podcasts tranquilo</string>
+    <string name="home_welcome_intro">Sigue los programas que te gusten. Los episodios nuevos se descargan y esperan en Mi lista, con los capítulos y la transcripción de cada programa.</string>
+    <string name="home_welcome_ai_title">Edición con IA, si la quieres</string>
+    <string name="home_welcome_ai_ready">Configurada: los episodios nuevos llegan sin las partes que saltarías de todos modos, y con capítulos.</string>
+    <string name="home_welcome_ai_needs">Quita las partes que saltarías de todos modos y añade capítulos. Necesita una clave gratuita de Groq, y una clave gratuita de Gemini o un plan de pago de ChatGPT.</string>
+    <string name="home_welcome_set_up_ai">Configurar edición con IA</string>
+
+    <string name="home_paused">En pausa</string>
+
+    <string name="home_move_title">Moviendo tu biblioteca</string>
+    <string name="home_move_intro">Desde el CompactCast antiguo: tus programas, descargas, ediciones y ajustes. Mantén esto abierto. Solo se hace una vez.</string>
+    <string name="home_move_progress">%1$s de %2$s</string>
+    <string name="home_move_getting_ready">Preparando</string>
+    <string name="home_move_failed_title">No se pudo mover tu biblioteca</string>
+    <string name="home_move_start_without">Empezar sin ella</string>
+    <string name="home_move_err_no_answer">El CompactCast antiguo no respondió.</string>
+    <string name="home_move_err_couldnt_stop">El CompactCast antiguo no pudo detenerse.</string>
+    <string name="home_move_err_settings">No se pudieron guardar los ajustes.</string>
+    <string name="home_move_err_stopped">El CompactCast antiguo dejó de responder.</string>
+    <string name="home_move_err_no_room">No hay espacio suficiente en el teléfono. Libera espacio e inténtalo de nuevo.</string>
+    <string name="home_move_err_copy">No se pudo copiar %1$s del CompactCast antiguo. Inténtalo de nuevo.</string>
+    <string name="home_move_something_wrong">Algo salió mal.</string>
+    <string name="home_moved_title">CompactCast se ha mudado</string>
+    <string name="home_moved_text">Tu biblioteca ya está en la nueva aplicación Podcasts. Puedes quitar esta copia antigua.</string>
+    <string name="home_moved_open">Abrir la nueva</string>
+    <string name="home_moved_remove">Quitar esta</string>
+    <string name="home_search_hint">Buscar en tus programas</string>
+    <string name="home_search_reading">Leyendo las notas de los episodios por primera vez. Tarda unos segundos.</string>
+    <string name="home_search_none">No se encontraron episodios</string>
+</resources>

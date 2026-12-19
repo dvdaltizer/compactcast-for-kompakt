@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="settings_tab_my_feed">Můj kanál</string>
+    <string name="settings_tab_shows">Pořady</string>
+    <string name="settings_tab_downloads">Stažené</string>
+    <string name="settings_tab_playlists">Playlisty</string>
+    <string name="settings_tab_snips">Úryvky</string>
+    <string name="settings_tab_new">Nové</string>
+
+    <string name="settings_search">Hledat v nastavení</string>
+    <string name="settings_playback">Přehrávání</string>
+    <string name="settings_display">Zobrazení</string>
+    <string name="settings_clean_listening">Čistý poslech</string>
+    <string name="settings_ai_editing">Úpravy AI</string>
+    <string name="settings_hidden_tabs">Skryté karty</string>
+    <string name="settings_about">O aplikaci</string>
+    <string name="settings_playback_blocked">Přehrávání na pozadí blokováno</string>
+    <string name="settings_playback_back_value">Zpět %1$s s</string>
+    <string name="settings_playback_ahead_value">Vpřed %1$s s</string>
+    <string name="settings_clean_explicit_hidden">Explicitní skryté</string>
+    <string name="settings_ai_not_set_up">Nenastaveno</string>
+    <string name="settings_ai_paused">Pozastaveno</string>
+    <string name="settings_not_connected">Nepřipojeno</string>
+    <string name="settings_connected">Připojeno</string>
+
+    <string name="settings_scan_setup_qr">Naskenovat QR nastavení</string>
+    <string name="settings_scan_setup_qr_value">Ze slowpixels.com/setup</string>
+    <string name="settings_ai_editor">Editor AI</string>
+    <string name="settings_transcription">Přepis řeči</string>
+    <string name="settings_no_key_yet">Zatím bez klíče</string>
+    <string name="settings_needs_paid_plan">Potřebuje placený plán</string>
+    <string name="settings_not_signed_in">Nepřihlášeno</string>
+    <string name="settings_skip_cuts">Přeskakovat střihy</string>
+    <string name="settings_skip_cuts_detail">Přeskakuje označené úseky</string>
+    <string name="settings_new_shows">Nové pořady</string>
+    <string name="settings_your_instructions">Vaše pokyny</string>
+    <string name="settings_none_yet">Zatím žádné</string>
+    <plurals name="settings_characters">
+        <item quantity="one">%1$s znak</item>
+        <item quantity="few">%1$s znaky</item>
+        <item quantity="many">%1$s znaku</item>
+        <item quantity="other">%1$s znaků</item>
+    </plurals>
+
+    <string name="settings_mode_ai_edits">Úpravy AI</string>
+    <string name="settings_mode_chapters_only">Jen kapitoly</string>
+    <string name="settings_mode_transcript_only">Jen přepis</string>
+    <string name="settings_mode_as_is">Beze změn</string>
+
+    <string name="settings_transcription_device">V tomto telefonu</string>
+
+    <string name="settings_speed">Rychlost</string>
+    <string name="settings_speed_normal">Normální</string>
+    <string name="settings_skip_back">Skok zpět</string>
+    <string name="settings_skip_ahead">Skok vpřed</string>
+    <plurals name="settings_seconds">
+        <item quantity="one">%1$s sekunda</item>
+        <item quantity="few">%1$s sekundy</item>
+        <item quantity="many">%1$s sekundy</item>
+        <item quantity="other">%1$s sekund</item>
+    </plurals>
+    <string name="settings_smart_speed">Chytrá rychlost</string>
+    <string name="settings_smart_speed_detail">Kratší pauzy</string>
+    <string name="settings_play_next">Přehrát další epizodu</string>
+    <string name="settings_full_time">Čas celé epizody</string>
+    <string name="settings_full_time_detail">Pod lištou kapitoly</string>
+    <string name="settings_background_play">Přehrávání na pozadí</string>
+    <string name="settings_background_blocked">Blokováno Androidem</string>
+
+    <string name="settings_background_status">Stav</string>
+    <string name="settings_background_in_battery_settings">V nastavení baterie</string>
+    <string name="settings_background_choose_unrestricted">Zvolte Neomezeno.</string>
+    <string name="settings_background_in_battery_optimization">V seznamu Optimalizace baterie</string>
+    <string name="settings_background_step1">1. Klepněte na Neoptimalizováno a pak na Všechny aplikace.</string>
+    <string name="settings_background_step2">2. Klepněte na %1$s.</string>
+    <string name="settings_background_step3">3. Zvolte Neoptimalizovat a pak Hotovo.</string>
+    <string name="settings_background_step2_again">2. Klepněte na %1$s, zvolte Optimalizovat a pak Hotovo.</string>
+    <string name="settings_background_step3_again">3. Klepněte na %1$s, zvolte Neoptimalizovat a pak Hotovo.</string>
+    <string name="settings_background_open_battery">Otevřít nastavení baterie</string>
+    <string name="settings_background_offer">Android zastavuje přehrávání na pozadí.</string>
+    <string name="settings_background_allow">Povolit</string>
+    <string name="settings_background_still_blocked">Stále blokováno.</string>
+    <string name="settings_background_now_on">Přehrávání na pozadí zapnuto.</string>
+
+    <string name="settings_order">Pořadí</string>
+    <string name="settings_order_newest">Nejnovější první</string>
+    <string name="settings_order_oldest">Nejstarší první</string>
+    <string name="settings_order_shortest">Nejkratší první</string>
+    <string name="settings_order_show">Podle pořadu</string>
+    <string name="settings_per_show">Počet epizod na pořad</string>
+    <string name="settings_per_show_all">Všechny</string>
+    <string name="settings_new_episodes_note">Platí pro všechny sledované pořady, i pro nové.</string>
+    <string name="settings_new_episodes_mixed">Podle pořadu</string>
+    <string name="settings_check_new">Kontrola nových epizod</string>
+    <plurals name="settings_every_hours">
+        <item quantity="one">Každou hodinu</item>
+        <item quantity="few">Každé %1$s hodiny</item>
+        <item quantity="many">Každých %1$s hodiny</item>
+        <item quantity="other">Každých %1$s hodin</item>
+    </plurals>
+
+    <string name="settings_hide_explicit">Skrýt explicitní epizody</string>
+    <string name="settings_hide_explicit_detail">Podle označení pořadu</string>
+    <string name="settings_clean_detail">Ztlumí sprostá slova</string>
+    <string name="settings_gods_name">Boží jméno nadarmo</string>
+    <string name="settings_gods_name_detail">Ztlumí i „proboha“ a podobné výrazy</string>
+    <string name="settings_skip_sexual">Přeskočit sexuální obsah</string>
+    <string name="settings_skip_sexual_detail">Přesto si ho můžete přehrát</string>
+    <string name="settings_content_summary">Přehled obsahu</string>
+    <string name="settings_content_summary_detail">Zobrazí se před prvním přehráním</string>
+    <string name="settings_notice_autoplay">Přehrát po 5 sekundách</string>
+    <string name="settings_notice_autoplay_detail">Spustí se samo</string>
+
+    <string name="settings_editor_gemini_detail">Klíč zdarma</string>
+    <string name="settings_editor_chatgpt_detail">Placený plán: Go, Plus nebo Pro</string>
+    <string name="settings_gemini_key">Klíč Gemini</string>
+    <string name="settings_key_ends">Končí …%1$s</string>
+    <string name="settings_sign_in">Přihlásit se</string>
+    <string name="settings_signed_in">Přihlášeno</string>
+    <string name="settings_plan_not_allowed">Tento plán tu nelze použít. Přihlaste se s plánem Go, Plus nebo Pro, nebo zvolte Gemini.</string>
+    <string name="settings_sign_out">Odhlásit se</string>
+    <string name="settings_model">Model</string>
+    <string name="settings_model_change">Změnit</string>
+    <string name="settings_model_close">Zavřít</string>
+
+    <string name="settings_transcription_groq_detail">Online zdarma, rychlejší</string>
+    <string name="settings_transcription_device_detail">Offline, pomalejší, jen angličtina</string>
+    <string name="settings_groq_key">Klíč Groq</string>
+    <string name="settings_turbo">Turbo</string>
+    <string name="settings_turbo_detail">Rychlejší, o něco méně přesné</string>
+
+    <string name="settings_group_feed">Seskupit podle stavu</string>
+    <string name="settings_group_feed_detail">Připravené, rozposlouchané a další</string>
+    <string name="settings_wifi_only">Stahovat jen přes Wi-Fi</string>
+    <string name="settings_wifi_only_detail">Šetří mobilní data</string>
+    <string name="settings_feed_per_show">%1$s na pořad</string>
+    <string name="settings_feed_all_episodes">Všechny epizody</string>
+
+    <string name="settings_tabs">Karty</string>
+    <string name="settings_art_feed">Obrázky v Mém kanálu a Nových</string>
+    <string name="settings_art_feed_detail">Vedle každé epizody</string>
+    <string name="settings_art_shows">Obrázky v Pořadech</string>
+    <string name="settings_art_shows_detail">Mřížka obrázků</string>
+    <string name="settings_art_player">Obrázky v přehrávači</string>
+    <string name="settings_art_player_detail">Jinak se zobrazí název</string>
+    <string name="settings_notes_links">Odkazy v poznámkách k epizodě</string>
+    <string name="settings_notes_links_detail">Jinak jen prostý text</string>
+    <string name="settings_display_art_everywhere">Obrázky všude</string>
+    <string name="settings_display_art_feed">Obrázky v Mém kanálu</string>
+    <string name="settings_display_art_shows">Obrázky v Pořadech</string>
+    <string name="settings_display_no_art">Bez obrázků</string>
+    <string name="settings_display_some_art">Obrázky jen někde</string>
+    <plurals name="settings_display_tabs_off">
+        <item quantity="one">%1$s karta vypnuta</item>
+        <item quantity="few">%1$s karty vypnuty</item>
+        <item quantity="many">%1$s karty vypnuto</item>
+        <item quantity="other">%1$s karet vypnuto</item>
+    </plurals>
+    <string name="settings_tabs_first">První: %1$s</string>
+    <plurals name="settings_tabs_off">
+        <item quantity="one">%1$s vypnutá</item>
+        <item quantity="few">%1$s vypnuté</item>
+        <item quantity="many">%1$s vypnuté</item>
+        <item quantity="other">%1$s vypnutých</item>
+    </plurals>
+    <string name="settings_tab_description">Karta %1$s</string>
+    <string name="settings_tab_move_up">Posunout %1$s nahoru</string>
+    <string name="settings_tab_move_down">Posunout %1$s dolů</string>
+    <string name="settings_hidden_none">Žádné. Karty vypnete v nabídce Zobrazení › Karty.</string>
+
+    <string name="settings_snips_note">Úryvek uložíte v přehrávači přes Další možnosti › Uložit úryvek.</string>
+    <string name="settings_snips_auto_send">Odesílat úryvky automaticky</string>
+
+    <string name="settings_version">Verze</string>
+    <string name="settings_export_shows">Exportovat pořady</string>
+    <string name="settings_no_shows">Žádné pořady</string>
+    <string name="settings_export_file">Pořady CompactCast.opml</string>
+    <plurals name="settings_shows_saved">
+        <item quantity="one">%1$s pořad uložen</item>
+        <item quantity="few">%1$s pořady uloženy</item>
+        <item quantity="many">%1$s pořadu uloženo</item>
+        <item quantity="other">%1$s pořadů uloženo</item>
+    </plurals>
+    <string name="settings_export_failed">Soubor se nepodařilo uložit</string>
+    <string name="settings_time_saved">Ušetřený čas</string>
+    <plurals name="settings_swears_muted">
+        <item quantity="one">%1$s sprosté slovo ztlumeno</item>
+        <item quantity="few">%1$s sprostá slova ztlumena</item>
+        <item quantity="many">%1$s sprostého slova ztlumeno</item>
+        <item quantity="other">%1$s sprostých slov ztlumeno</item>
+    </plurals>
+    <string name="settings_report_problem">Nahlásit problém</string>
+    <plurals name="settings_problems_noted">
+        <item quantity="one">%1$s zaznamenaný problém</item>
+        <item quantity="few">%1$s zaznamenané problémy</item>
+        <item quantity="many">%1$s zaznamenaného problému</item>
+        <item quantity="other">%1$s zaznamenaných problémů</item>
+    </plurals>
+    <string name="settings_welcome">Vítejte</string>
+    <string name="settings_legal">Soukromí a podmínky</string>
+    <string name="settings_legal_title">Soukromí a podmínky</string>
+    <string name="settings_doc_privacy">Zásady ochrany soukromí</string>
+    <string name="settings_doc_privacy_title">Soukromí</string>
+    <string name="settings_doc_terms">Podmínky použití</string>
+    <string name="settings_doc_terms_title">Podmínky použití</string>
+    <string name="settings_doc_licences">Licence open source</string>
+    <string name="settings_doc_licences_title">Licence</string>
+    <string name="settings_doc_in_english">Tento dokument je v angličtině.</string>
+    <string name="settings_made_by">Autor</string>
+    <string name="settings_questions">Dotazy</string>
+    <string name="settings_credits_made_with_love">S láskou pro Mudita Kompakt</string>
+    <string name="settings_credits_by">vytvořil David Altizer</string>
+    <string name="settings_buy_coffee">Kupte mi kávu</string>
+    <string name="settings_credits_verse">„Hledejte, a naleznete,\ntlucte, a budeť vám otevříno.“</string>
+    <string name="settings_credits_verse_ref">Lukáš 11,9</string>
+
+    <string name="settings_coffee_note">CompactCast je zdarma a nic se v něm neprodává. Pokud vám zpříjemnil poslech, drobný příspěvek pomůže, aby mohl pokračovat.</string>
+    <string name="settings_coffee_scan">Naskenujte jiným telefonem</string>
+    <string name="settings_qr_description">QR kód pro %1$s</string>
+
+    <string name="settings_key_checking">Kontroluje se klíč…</string>
+    <string name="settings_key_saved">Klíč %1$s uložen.</string>
+    <string name="settings_gemini_key_refused">Google tento klíč nepřijal.</string>
+    <string name="settings_key_paste">Vložte klíč</string>
+    <string name="settings_groq_key_paste">Vložte klíč (gsk_…)</string>
+    <string name="settings_key_saved_ends">Uložený klíč končí …%1$s. Nahradíte ho vložením nového.</string>
+    <string name="settings_key_getting">Jak získat klíč zdarma</string>
+    <string name="settings_key_steps_online">Tento postup najdete i na slowpixels.com/setup, s kódem k naskenování.</string>
+    <string name="settings_key_message_yourself">Pošlete si klíč zprávou a zkopírujte ho do tohoto telefonu.</string>
+    <string name="settings_key_paste_step">4. Vložte ho do pole výše a klepněte na Uložit.</string>
+    <string name="settings_gemini_steps_intro">Gemini píše kapitoly a rozhoduje o střizích.</string>
+    <string name="settings_gemini_steps_free">Stačí bezplatný klíč z Google AI Studio.</string>
+    <string name="settings_gemini_step1">1. Otevřete aistudio.google.com a přihlaste se.</string>
+    <string name="settings_gemini_step2">2. Zvolte Get API key a pak Create API key.</string>
+    <string name="settings_gemini_no_card">Bezplatná úroveň nevyžaduje platební kartu.</string>
+    <string name="settings_gemini_step3">3. Zkopírujte klíč tlačítkem pro kopírování vedle něj.</string>
+    <string name="settings_gemini_daily_limit">Bezplatná úroveň má denní limit.</string>
+    <string name="settings_gemini_limit_reached">Když ho vyčerpáte, úpravy počkají do půlnoci kalifornského času. Epizody se dál přehrávají.</string>
+    <string name="settings_gemini_privacy">Google může data odeslaná na bezplatnou úroveň, například přepisy epizod, použít ke zlepšení svých služeb.</string>
+    <string name="settings_gemini_privacy_only">Odesílá se jen to, co je potřeba k úpravě epizody, nikdy vaše knihovna.</string>
+    <string name="settings_groq_steps_intro">Groq převádí řeč na text.</string>
+    <string name="settings_groq_no_card">Bezplatný plán nevyžaduje platební kartu.</string>
+    <string name="settings_groq_step1">1. Otevřete console.groq.com a zaregistrujte se.</string>
+    <string name="settings_groq_step2">2. Otevřete API Keys a vytvořte klíč s názvem CompactCast.</string>
+    <string name="settings_groq_step3">3. Zkopírujte klíč. Začíná na gsk_ a zobrazí se jen jednou.</string>
+    <string name="settings_groq_daily">Bezplatný plán zvládne asi 8 hodin zvuku denně.</string>
+    <string name="settings_groq_waits">Když ho vyčerpáte, CompactCast počká.</string>
+    <string name="settings_key_remove">Odebrat uložený klíč</string>
+
+    <string name="settings_signin_title">Přihlásit se přes ChatGPT</string>
+    <string name="settings_signin_intro">Přihlaste se e-mailem. Přihlášení přes Google tu nefunguje. Pak povolte aplikaci CompactCast používat váš plán.</string>
+    <string name="settings_signin_finishing">Dokončuje se přihlášení…</string>
+    <string name="settings_signin_failed">Přihlášení se nezdařilo.</string>
+    <string name="settings_signin_phone_full">Telefon je plný. Uvolněte místo a zkuste to znovu.</string>
+
+    <string name="settings_add_title">Přidat podcast</string>
+    <string name="settings_add_hint">Hledat podcasty nebo vložit URL</string>
+    <string name="settings_add_searching">Hledá se…</string>
+    <string name="settings_add_none_found">Žádné podcasty nenalezeny.</string>
+    <plurals name="settings_add_results">
+        <item quantity="one">%1$s výsledek</item>
+        <item quantity="few">%1$s výsledky</item>
+        <item quantity="many">%1$s výsledku</item>
+        <item quantity="other">%1$s výsledků</item>
+    </plurals>
+    <string name="settings_add_import_prompt">Nebo si přeneste pořady z jiné aplikace:</string>
+    <string name="settings_add_import">Importovat OPML</string>
+    <string name="settings_add_not_opml">Tento soubor není export OPML.</string>
+
+    <string name="settings_scan_aim">Namiřte fotoaparát na kód na obrazovce počítače.</string>
+    <string name="settings_scan_camera_needed">Ke čtení kódu je potřeba fotoaparát. Klíče můžete také vložit ručně.</string>
+    <string name="settings_scan_not_ours">Toto není kód nastavení CompactCast.</string>
+    <string name="settings_scan_checking">Kontrolují se klíče…</string>
+    <string name="settings_scan_both_saved">Klíče Groq a Gemini uloženy.</string>
+    <string name="settings_scan_keys_saved">Klíče uloženy</string>
+    <string name="settings_scan_no_connection">Se službou %1$s se nepodařilo spojit. Zkontrolujte připojení.</string>
+    <string name="settings_scan_refused">Služba %1$s nepřijala svůj klíč.</string>
+    <string name="settings_scan_camera_unavailable">Fotoaparát není k dispozici.</string>
+    <string name="settings_scan_camera_failed">Fotoaparát se nepodařilo spustit.</string>
+    <string name="settings_scan_camera_description">Fotoaparát. Namiřte ho na kód nastavení.</string>
+    <string name="settings_scan_where">Kód si vytvořte na počítači na slowpixels.com/setup.</string>
+
+    <string name="settings_instructions_this_show">Tento pořad</string>
+    <string name="settings_instructions_saved">Uloženo</string>
+    <string name="settings_instructions_saving">Ukládá se…</string>
+    <string name="settings_instructions_clear">Vymazat</string>
+    <string name="settings_instructions_hint">např. „Vystřihnout rubriku s dopisy posluchačů“</string>
+    <string name="settings_instructions_all_note">Platí pro všechny pořady. Napište, co přeskakovat.</string>
+    <string name="settings_instructions_show_note">Přidají se k pokynům pro všechny pořady. Mají přednost před přepínači v Co vystřihnout.</string>
+    <string name="settings_instructions_none">Zatím žádné.</string>
+    <string name="settings_instructions_add">Přidat pokyny</string>
+    <string name="settings_instructions_edit">Upravit pokyny</string>
+
+    <string name="settings_search_none">Žádná nastavení nenalezena</string>
+</resources>

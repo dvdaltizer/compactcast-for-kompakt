@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_words_playback">riproduci riproduzione ascolto play</string>
+    <string name="search_words_speed">normale veloce lenta lento rapida accelera 1.2 1.5 2x</string>
+    <string name="search_words_skip_back">indietro riavvolgi secondi salto salta</string>
+    <string name="search_words_skip_ahead">avanti secondi salto salta</string>
+    <string name="search_words_smart_speed">accorcia silenzi pause smart speed</string>
+    <string name="search_words_play_next">autoplay automatica continua successivo prossimo coda</string>
+    <string name="search_words_full_time">barra capitoli tempo rimanente durata orologio totale</string>
+    <string name="search_words_background_play">batteria ottimizzazione si ferma blocca bloccato schermo spento sottofondo background</string>
+
+    <string name="search_words_my_feed">feed mio tuo</string>
+    <string name="search_words_order">ordina ordinamento recenti nuovi vecchi brevi programma</string>
+    <string name="search_words_per_show">limite quanti numero massimo</string>
+    <string name="search_words_group_feed">pronti in corso gruppi raggruppa</string>
+    <string name="search_words_check_new">aggiorna aggiornamento ogni ora ore controlla nuovi</string>
+    <string name="search_words_wifi_only">wifi dati mobili cellulare rete download scarica</string>
+
+    <string name="search_words_display">aspetto vista look schermo</string>
+    <string name="search_words_tabs">schede tab barra ordine nascondi mostra novità programmi scaricati playlist ritagli feed</string>
+    <string name="search_words_look_feed">copertine immagini artwork elenco lista aspetto</string>
+    <string name="search_words_look_shows">copertine immagini artwork griglia elenco lista aspetto</string>
+    <string name="search_words_player_art">copertina copertine immagine artwork lettore riproduzione in corso calma</string>
+    <string name="search_words_notes_links">link collegamenti web browser note url indirizzi</string>
+    <string name="search_words_new_episodes">automatico download scarica auto chiedi ignora tutti programmi</string>
+
+    <string name="search_words_clean_listening">silenzia muto parolacce volgarità imprecazioni bestemmie linguaggio volgare</string>
+    <string name="search_words_hide_explicit">espliciti esplicito e filtro</string>
+    <string name="search_words_gods_name">oh mio dio oddio silenzia bestemmie</string>
+    <string name="search_words_skip_sexual">sesso sessuale</string>
+    <string name="search_words_content_summary">cosa contiene avviso avvertenza primo ascolto contenuti</string>
+    <string name="search_words_notice_autoplay">conto alla rovescia autoplay automatico cinque</string>
+
+    <string name="search_words_ai_editing">ia ai intelligenza artificiale modifiche</string>
+    <string name="search_words_scan_setup">fotocamera camera codice qr chiavi configurazione setup slowpixels</string>
+    <string name="search_words_ai_editor">gemini chatgpt openai google accedi accesso piano modello</string>
+    <string name="search_words_gemini_key">google api</string>
+    <string name="search_words_transcription">groq su questo telefono offline parlato voce testo trascrivi</string>
+    <string name="search_words_groq_key">api</string>
+    <string name="search_words_turbo">veloce rapida</string>
+    <string name="search_words_skip_cuts">parti segnate sponsor autopromozioni promo pubblicità spot intro sigla</string>
+    <string name="search_words_new_shows">inizia come modifica ia solo capitoli solo trascrizione così com’è</string>
+    <string name="search_words_your_instructions">prompt regole personalizzate</string>
+
+    <string name="search_words_snips">ritaglio salva momento citazioni frasi evidenziazioni snip</string>
+    <string name="search_words_snip_tool">collega connetti invia esporta</string>
+    <string name="search_words_snips_auto_send">automatico auto</string>
+
+    <string name="search_words_hidden_tabs">schede disattivate</string>
+    <string name="search_words_about">info</string>
+    <string name="search_words_version">aggiornamento compactcast</string>
+    <string name="search_words_buy_coffee">mancia dona donazione sostieni supporto kofi ko-fi grazie caffè</string>
+    <string name="search_words_export_shows">opml backup copia salva iscrizioni abbonamenti</string>
+    <string name="search_words_time_saved">minuti parolacce silenziate</string>
+    <string name="search_words_report_problem">bug errore feedback aiuto supporto crash</string>
+    <string name="search_words_welcome">intro inizio guida tour</string>
+    <string name="search_words_legal">legale note legali informativa condizioni licenza licenze gdpr dati contatto contatti email e-mail mail autore sviluppatore chi</string>
+    <string name="search_words_legal_doc">legale documento leggere condizioni</string>
+</resources>

@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="settings_tab_my_feed">Mijn feed</string>
+    <string name="settings_tab_shows">Shows</string>
+    <string name="settings_tab_downloads">Downloads</string>
+    <string name="settings_tab_playlists">Playlists</string>
+    <string name="settings_tab_snips">Fragmenten</string>
+    <string name="settings_tab_new">Nieuw</string>
+
+    <string name="settings_search">Instellingen doorzoeken</string>
+    <string name="settings_playback">Afspelen</string>
+    <string name="settings_display">Weergave</string>
+    <string name="settings_clean_listening">Nette taal</string>
+    <string name="settings_ai_editing">AI-bewerking</string>
+    <string name="settings_hidden_tabs">Verborgen tabbladen</string>
+    <string name="settings_about">Over de app</string>
+    <string name="settings_playback_blocked">Op achtergrond geblokkeerd</string>
+    <string name="settings_playback_back_value">Terug %1$s s</string>
+    <string name="settings_playback_ahead_value">Vooruit %1$s s</string>
+    <string name="settings_clean_explicit_hidden">Expliciet verborgen</string>
+    <string name="settings_ai_not_set_up">Niet ingesteld</string>
+    <string name="settings_ai_paused">Gepauzeerd</string>
+    <string name="settings_not_connected">Niet verbonden</string>
+    <string name="settings_connected">Verbonden</string>
+
+    <string name="settings_scan_setup_qr">QR-code scannen</string>
+    <string name="settings_scan_setup_qr_value">Van slowpixels.com/setup</string>
+    <string name="settings_ai_editor">AI-dienst</string>
+    <string name="settings_transcription">Transcriptie</string>
+    <string name="settings_no_key_yet">Nog geen sleutel</string>
+    <string name="settings_needs_paid_plan">Betaald abonnement nodig</string>
+    <string name="settings_not_signed_in">Niet ingelogd</string>
+    <string name="settings_skip_cuts">Stukken overslaan</string>
+    <string name="settings_skip_cuts_detail">Slaat gemarkeerde stukken over</string>
+    <string name="settings_new_shows">Nieuwe shows</string>
+    <string name="settings_your_instructions">Jouw instructies</string>
+    <string name="settings_none_yet">Nog geen</string>
+    <plurals name="settings_characters">
+        <item quantity="one">%1$s teken</item>
+        <item quantity="other">%1$s tekens</item>
+    </plurals>
+
+    <string name="settings_mode_ai_edits">AI-bewerkt</string>
+    <string name="settings_mode_chapters_only">Alleen hoofdstukken</string>
+    <string name="settings_mode_transcript_only">Alleen transcript</string>
+    <string name="settings_mode_as_is">Origineel</string>
+
+    <string name="settings_transcription_device">Op deze telefoon</string>
+
+    <string name="settings_speed">Snelheid</string>
+    <string name="settings_speed_normal">Normaal</string>
+    <string name="settings_skip_back">Terugspoelen</string>
+    <string name="settings_skip_ahead">Vooruitspoelen</string>
+    <plurals name="settings_seconds">
+        <item quantity="one">%1$s seconde</item>
+        <item quantity="other">%1$s seconden</item>
+    </plurals>
+    <string name="settings_smart_speed">Slimme snelheid</string>
+    <string name="settings_smart_speed_detail">Kortere stiltes</string>
+    <string name="settings_play_next">Volgende aflevering afspelen</string>
+    <string name="settings_full_time">Tijd van hele aflevering</string>
+    <string name="settings_full_time_detail">Onder de hoofdstukbalk</string>
+    <string name="settings_background_play">Afspelen op achtergrond</string>
+    <string name="settings_background_blocked">Geblokkeerd door Android</string>
+
+    <string name="settings_background_status">Status</string>
+    <string name="settings_background_in_battery_settings">In de batterij-instellingen</string>
+    <string name="settings_background_choose_unrestricted">Kies Onbeperkt.</string>
+    <string name="settings_background_in_battery_optimization">In Batterijoptimalisatie</string>
+    <string name="settings_background_step1">1. Tik op Niet geoptimaliseerd en daarna op Alle apps.</string>
+    <string name="settings_background_step2">2. Tik op %1$s.</string>
+    <string name="settings_background_step3">3. Kies Niet optimaliseren en daarna Klaar.</string>
+    <string name="settings_background_step2_again">2. Tik op %1$s, kies Optimaliseren en daarna Klaar.</string>
+    <string name="settings_background_step3_again">3. Tik op %1$s, kies Niet optimaliseren en daarna Klaar.</string>
+    <string name="settings_background_open_battery">Batterij-instellingen openen</string>
+    <string name="settings_background_offer">Android stopt het afspelen op de achtergrond.</string>
+    <string name="settings_background_allow">Toestaan</string>
+    <string name="settings_background_still_blocked">Nog steeds geblokkeerd.</string>
+    <string name="settings_background_now_on">Afspelen op achtergrond aan.</string>
+
+    <string name="settings_order">Volgorde</string>
+    <string name="settings_order_newest">Nieuwste eerst</string>
+    <string name="settings_order_oldest">Oudste eerst</string>
+    <string name="settings_order_shortest">Kortste eerst</string>
+    <string name="settings_order_show">Per show</string>
+    <string name="settings_per_show">Afleveringen per show</string>
+    <string name="settings_per_show_all">Alle</string>
+    <string name="settings_new_episodes_note">Geldt voor alle shows die je volgt, ook voor nieuwe.</string>
+    <string name="settings_new_episodes_mixed">Verschilt per show</string>
+    <string name="settings_check_new">Nieuwe afleveringen zoeken</string>
+    <plurals name="settings_every_hours">
+        <item quantity="one">Elk uur</item>
+        <item quantity="other">Elke %1$s uur</item>
+    </plurals>
+
+    <string name="settings_hide_explicit">Expliciet verbergen</string>
+    <string name="settings_hide_explicit_detail">Zoals elke show ze markeert</string>
+    <string name="settings_clean_detail">Dempt grove taal</string>
+    <string name="settings_gods_name">Misbruik van Gods naam</string>
+    <string name="settings_gods_name_detail">Dempt ook “o mijn God” en dergelijke</string>
+    <string name="settings_skip_sexual">Seksuele inhoud overslaan</string>
+    <string name="settings_skip_sexual_detail">Je kunt het toch nog afspelen</string>
+    <string name="settings_content_summary">Inhoudsoverzicht</string>
+    <string name="settings_content_summary_detail">Vóór het eerste afspelen</string>
+    <string name="settings_notice_autoplay">Afspelen na 5 seconden</string>
+    <string name="settings_notice_autoplay_detail">Begint vanzelf te spelen</string>
+
+    <string name="settings_editor_gemini_detail">Gratis sleutel</string>
+    <string name="settings_editor_chatgpt_detail">Betaald: Go, Plus of Pro</string>
+    <string name="settings_gemini_key">Gemini-sleutel</string>
+    <string name="settings_key_ends">Eindigt op …%1$s</string>
+    <string name="settings_sign_in">Inloggen</string>
+    <string name="settings_signed_in">Ingelogd</string>
+    <string name="settings_plan_not_allowed">Dit abonnement kan hier niet worden gebruikt. Log in met Go, Plus of Pro, of kies Gemini.</string>
+    <string name="settings_sign_out">Uitloggen</string>
+    <string name="settings_model">Model</string>
+    <string name="settings_model_change">Wijzigen</string>
+    <string name="settings_model_close">Sluiten</string>
+
+    <string name="settings_transcription_groq_detail">Gratis online, sneller</string>
+    <string name="settings_transcription_device_detail">Offline, trager, alleen Engels</string>
+    <string name="settings_groq_key">Groq-sleutel</string>
+    <string name="settings_turbo">Turbo</string>
+    <string name="settings_turbo_detail">Sneller, iets minder nauwkeurig</string>
+
+    <string name="settings_group_feed">Groeperen op status</string>
+    <string name="settings_group_feed_detail">Klaar, begonnen en meer</string>
+    <string name="settings_wifi_only">Alleen downloaden via Wi-Fi</string>
+    <string name="settings_wifi_only_detail">Bespaart mobiele data</string>
+    <string name="settings_feed_per_show">%1$s per show</string>
+    <string name="settings_feed_all_episodes">Alle afleveringen</string>
+
+    <string name="settings_tabs">Tabbladen</string>
+    <string name="settings_art_feed">Afbeeldingen in Mijn feed en Nieuw</string>
+    <string name="settings_art_feed_detail">Naast elke aflevering</string>
+    <string name="settings_art_shows">Afbeeldingen in Shows</string>
+    <string name="settings_art_shows_detail">Een raster van afbeeldingen</string>
+    <string name="settings_art_player">Afbeeldingen in de speler</string>
+    <string name="settings_art_player_detail">Anders zie je de titel</string>
+    <string name="settings_notes_links">Links in shownotes</string>
+    <string name="settings_notes_links_detail">Anders alleen gewone tekst</string>
+    <string name="settings_display_art_everywhere">Overal afbeeldingen</string>
+    <string name="settings_display_art_feed">Afbeeldingen in Mijn feed</string>
+    <string name="settings_display_art_shows">Afbeeldingen in Shows</string>
+    <string name="settings_display_no_art">Geen afbeeldingen</string>
+    <string name="settings_display_some_art">Deels afbeeldingen</string>
+    <plurals name="settings_display_tabs_off">
+        <item quantity="one">%1$s tabblad uit</item>
+        <item quantity="other">%1$s tabbladen uit</item>
+    </plurals>
+    <string name="settings_tabs_first">%1$s eerst</string>
+    <plurals name="settings_tabs_off">
+        <item quantity="one">%1$s uit</item>
+        <item quantity="other">%1$s uit</item>
+    </plurals>
+    <string name="settings_tab_description">Tabblad %1$s</string>
+    <string name="settings_tab_move_up">%1$s omhoog</string>
+    <string name="settings_tab_move_down">%1$s omlaag</string>
+    <string name="settings_hidden_none">Geen. Zet tabbladen uit bij Weergave › Tabbladen.</string>
+
+    <string name="settings_snips_note">Bewaar een moment: kies in de speler Meer › Fragment bewaren.</string>
+    <string name="settings_snips_auto_send">Automatisch versturen</string>
+
+    <string name="settings_version">Versie</string>
+    <string name="settings_export_shows">Shows exporteren</string>
+    <string name="settings_no_shows">Geen shows</string>
+    <string name="settings_export_file">CompactCast shows.opml</string>
+    <plurals name="settings_shows_saved">
+        <item quantity="one">%1$s show opgeslagen</item>
+        <item quantity="other">%1$s shows opgeslagen</item>
+    </plurals>
+    <string name="settings_export_failed">Het bestand kon niet worden opgeslagen</string>
+    <string name="settings_time_saved">Tijd bespaard</string>
+    <plurals name="settings_swears_muted">
+        <item quantity="one">%1$s scheldwoord gedempt</item>
+        <item quantity="other">%1$s scheldwoorden gedempt</item>
+    </plurals>
+    <string name="settings_report_problem">Probleem melden</string>
+    <plurals name="settings_problems_noted">
+        <item quantity="one">%1$s probleem genoteerd</item>
+        <item quantity="other">%1$s problemen genoteerd</item>
+    </plurals>
+    <string name="settings_welcome">Welkom</string>
+    <string name="settings_legal">Privacy en voorwaarden</string>
+    <string name="settings_legal_title">Privacy en voorwaarden</string>
+    <string name="settings_doc_privacy">Privacybeleid</string>
+    <string name="settings_doc_privacy_title">Privacybeleid</string>
+    <string name="settings_doc_terms">Gebruiksvoorwaarden</string>
+    <string name="settings_doc_terms_title">Voorwaarden</string>
+    <string name="settings_doc_licences">Opensourcelicenties</string>
+    <string name="settings_doc_licences_title">Licenties</string>
+    <string name="settings_doc_in_english">Dit document is in het Engels.</string>
+    <string name="settings_made_by">Gemaakt door</string>
+    <string name="settings_questions">Vragen</string>
+    <string name="settings_credits_made_with_love">Met liefde gemaakt voor de Mudita Kompakt</string>
+    <string name="settings_credits_by">door David Altizer</string>
+    <string name="settings_buy_coffee">Trakteer me op koffie</string>
+    <string name="settings_credits_verse">“Zoekt, en gij zult vinden;\nklopt, en u zal opengedaan worden.”</string>
+    <string name="settings_credits_verse_ref">Lukas 11:9</string>
+
+    <string name="settings_coffee_note">CompactCast is gratis, er valt niets te kopen. Luister je er fijner door, dan helpt een kleine bijdrage om het draaiende te houden.</string>
+    <string name="settings_coffee_scan">Scan met je telefoon</string>
+    <string name="settings_qr_description">QR-code voor %1$s</string>
+
+    <string name="settings_key_checking">De sleutel wordt gecontroleerd…</string>
+    <string name="settings_key_saved">%1$s-sleutel opgeslagen.</string>
+    <string name="settings_gemini_key_refused">Google heeft die sleutel niet geaccepteerd.</string>
+    <string name="settings_key_paste">Sleutel plakken</string>
+    <string name="settings_groq_key_paste">Sleutel plakken (gsk_…)</string>
+    <string name="settings_key_saved_ends">De opgeslagen sleutel eindigt op …%1$s. Plak een nieuwe om hem te vervangen.</string>
+    <string name="settings_key_getting">Een gratis sleutel krijgen</string>
+    <string name="settings_key_steps_online">Deze stappen staan ook op slowpixels.com/setup, met een code om te scannen.</string>
+    <string name="settings_key_message_yourself">Stuur de sleutel naar jezelf om hem op deze telefoon te kopiëren.</string>
+    <string name="settings_key_paste_step">4. Plak hem in het vak hierboven en tik op Opslaan.</string>
+    <string name="settings_gemini_steps_intro">Gemini maakt de hoofdstukken en bepaalt wat eruit gaat.</string>
+    <string name="settings_gemini_steps_free">Een gratis sleutel van Google AI Studio is genoeg.</string>
+    <string name="settings_gemini_step1">1. Ga naar aistudio.google.com en log in.</string>
+    <string name="settings_gemini_step2">2. Kies Get API key en daarna Create API key.</string>
+    <string name="settings_gemini_no_card">Voor de gratis versie heb je geen creditcard nodig.</string>
+    <string name="settings_gemini_step3">3. Kopieer de sleutel met de kopieerknop ernaast.</string>
+    <string name="settings_gemini_daily_limit">De gratis versie heeft een daglimiet.</string>
+    <string name="settings_gemini_limit_reached">Is die bereikt, dan wacht het bewerken tot middernacht Pacific-tijd. Afleveringen spelen gewoon af.</string>
+    <string name="settings_gemini_privacy">Google kan wat naar de gratis versie wordt gestuurd, zoals transcripten van afleveringen, gebruiken om zijn diensten te verbeteren.</string>
+    <string name="settings_gemini_privacy_only">Alleen wat nodig is om een aflevering te bewerken wordt verstuurd, nooit je bibliotheek.</string>
+    <string name="settings_groq_steps_intro">Groq zet spraak om in tekst.</string>
+    <string name="settings_groq_no_card">Voor het gratis abonnement heb je geen creditcard nodig.</string>
+    <string name="settings_groq_step1">1. Ga naar console.groq.com en maak een account aan.</string>
+    <string name="settings_groq_step2">2. Open API Keys en maak een sleutel met de naam CompactCast.</string>
+    <string name="settings_groq_step3">3. Kopieer de sleutel. Hij begint met gsk_ en wordt maar één keer getoond.</string>
+    <string name="settings_groq_daily">Het gratis abonnement is ongeveer 8 uur audio per dag.</string>
+    <string name="settings_groq_waits">CompactCast wacht als je dat bereikt.</string>
+    <string name="settings_key_remove">Sleutel verwijderen</string>
+
+    <string name="settings_signin_title">Inloggen met ChatGPT</string>
+    <string name="settings_signin_intro">Log in met je e-mailadres. Inloggen met Google werkt hier niet. Geef CompactCast daarna toegang tot je abonnement.</string>
+    <string name="settings_signin_finishing">Inloggen wordt afgerond…</string>
+    <string name="settings_signin_failed">Inloggen is niet gelukt.</string>
+    <string name="settings_signin_phone_full">De telefoon is vol. Maak wat ruimte vrij en probeer het opnieuw.</string>
+
+    <string name="settings_add_title">Podcast toevoegen</string>
+    <string name="settings_add_hint">Zoek podcasts of plak een URL</string>
+    <string name="settings_add_searching">Zoeken…</string>
+    <string name="settings_add_none_found">Geen podcasts gevonden.</string>
+    <plurals name="settings_add_results">
+        <item quantity="one">%1$s resultaat</item>
+        <item quantity="other">%1$s resultaten</item>
+    </plurals>
+    <string name="settings_add_import_prompt">Of haal je shows uit een andere app:</string>
+    <string name="settings_add_import">OPML importeren</string>
+    <string name="settings_add_not_opml">Dat bestand is geen OPML-export.</string>
+
+    <string name="settings_scan_aim">Richt de camera op de code op het scherm van je computer.</string>
+    <string name="settings_scan_camera_needed">De camera is nodig om de code te lezen. Je kunt de sleutels ook een voor een plakken.</string>
+    <string name="settings_scan_not_ours">Dat is geen code om CompactCast in te stellen.</string>
+    <string name="settings_scan_checking">De sleutels worden gecontroleerd…</string>
+    <string name="settings_scan_both_saved">Groq- en Gemini-sleutel opgeslagen.</string>
+    <string name="settings_scan_keys_saved">Sleutels opgeslagen</string>
+    <string name="settings_scan_no_connection">%1$s is niet bereikbaar. Controleer de verbinding.</string>
+    <string name="settings_scan_refused">%1$s heeft de sleutel niet geaccepteerd.</string>
+    <string name="settings_scan_camera_unavailable">De camera is niet beschikbaar.</string>
+    <string name="settings_scan_camera_failed">De camera kon niet starten.</string>
+    <string name="settings_scan_camera_description">Camera. Richt hem op de code van slowpixels.com/setup.</string>
+    <string name="settings_scan_where">Maak de code op een computer via slowpixels.com/setup.</string>
+
+    <string name="settings_instructions_this_show">Deze show</string>
+    <string name="settings_instructions_saved">Opgeslagen</string>
+    <string name="settings_instructions_saving">Opslaan…</string>
+    <string name="settings_instructions_clear">Leegmaken</string>
+    <string name="settings_instructions_hint">bijv. “Knip het stuk met luisterpost eruit”</string>
+    <string name="settings_instructions_all_note">Geldt voor alle shows. Zeg wat eruit mag.</string>
+    <string name="settings_instructions_show_note">Komt bij de instructies voor alle shows. Deze gaan voor de schakelaars bij Wat eruit mag.</string>
+    <string name="settings_instructions_none">Nog geen.</string>
+    <string name="settings_instructions_add">Instructies toevoegen</string>
+    <string name="settings_instructions_edit">Instructies bewerken</string>
+
+    <string name="settings_search_none">Geen instellingen gevonden</string>
+</resources>

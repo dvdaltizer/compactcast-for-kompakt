@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="snips_title">Cytaty</string>
+    <string name="snips_none">Brak cytatów. W odtwarzaczu wybierz Więcej › Zapisz ten moment.</string>
+    <string name="snips_copy">Kopiuj</string>
+    <string name="snips_edit">Edytuj</string>
+    <string name="snips_send">Wyślij</string>
+    <string name="snips_clip_label">Cytat</string>
+    <string name="snips_copied">Skopiowano. Wklej go w aplikacji Notatki.</string>
+
+    <string name="snips_changed">Cytat zmieniony.</string>
+    <string name="snips_snipped_tab">Zapisano. Jest na karcie Cytaty.</string>
+    <string name="snips_snipped_more">Zapisano. Jest w Więcej › Cytaty.</string>
+    <string name="snips_deleted">Cytat usunięty.</string>
+    <string name="snips_not_downloaded">Ten odcinek nie jest już pobrany.</string>
+    <string name="snips_untitled">Cytat</string>
+
+    <string name="snips_sent_to">Wysłano do: %1$s.</string>
+    <string name="snips_send_failed">Nie udało się wysłać do %1$s: %2$s</string>
+    <string name="snips_send_failed_unknown">błąd</string>
+    <string name="snips_connect_first">Połącz Notion, Readwise lub Obsidian w sekcji Ustawienia › Cytaty.</string>
+    <string name="snips_connect_notion">Połącz Notion w sekcji Ustawienia › Cytaty.</string>
+    <string name="snips_connect_readwise">Połącz Readwise w sekcji Ustawienia › Cytaty.</string>
+    <string name="snips_choose_obsidian_folder">Wybierz folder Obsidian w sekcji Ustawienia › Cytaty.</string>
+    <string name="snips_obsidian_couldnt_create">Nie udało się utworzyć notatki w folderze Obsidian.</string>
+    <string name="snips_obsidian_couldnt_write">Nie udało się zapisać notatki.</string>
+
+    <string name="snips_connected">Połączono</string>
+    <string name="snips_send_automatically">Wysyłaj cytaty automatycznie</string>
+
+    <string name="snips_paste_notion_secret">Wklej sekret (ntn_…)</string>
+    <string name="snips_paste_token">Wklej token dostępu</string>
+    <string name="snips_connect">Połącz</string>
+    <string name="snips_choose_folder">Wybierz folder</string>
+    <string name="snips_choose_other_folder">Wybierz inny folder</string>
+    <string name="snips_disconnect">Rozłącz</string>
+    <string name="snips_connecting">Łączenie…</string>
+    <string name="snips_connected_to">Połączono: %1$s.</string>
+    <string name="snips_connected_done">Połączono.</string>
+    <string name="snips_couldnt_connect">Nie udało się połączyć.</string>
+    <string name="snips_obsidian_saved_in">Cytaty będą zapisywane w: %1$s.</string>
+    <string name="snips_couldnt_use_folder">Nie można użyć tego folderu.</string>
+    <string name="snips_readwise_refused">Readwise nie przyjął tego tokenu.</string>
+    <string name="snips_notion_no_pages">Z tym połączeniem nie udostępniono jeszcze żadnej strony. W Notion otwórz stronę, wybierz ••• › Connections i dodaj połączenie, a potem spróbuj ponownie.</string>
+    <string name="snips_tool_connected">Połączono: %1$s.</string>
+    <string name="snips_tool_disconnected">Rozłączono: %1$s.</string>
+    <string name="snips_obsidian_folder_chosen">Wybrano folder Obsidian.</string>
+    <string name="snips_notion_database_in_page">%1$s w: %2$s</string>
+    <string name="snips_notion_your_page">Twoja strona</string>
+    <string name="snips_folder">Folder</string>
+
+    <string name="snips_how_to_connect">Jak połączyć</string>
+    <string name="snips_notion_step_1">1. Na komputerze wejdź na notion.so/profile/integrations i utwórz nową integrację wewnętrzną (internal integration) o nazwie CompactCast. Skopiuj jej sekret.</string>
+    <string name="snips_notion_step_2">2. W Notion otwórz stronę, na której mają być cytaty, wybierz ••• › Connections i dodaj CompactCast.</string>
+    <string name="snips_notion_step_3">3. Aby przenieść sekret na ten telefon, wyślij go sobie w wiadomości i skopiuj tutaj. Wklej go powyżej i dotknij Połącz. CompactCast utworzy na tej stronie bazę danych „CompactCast Snips”.</string>
+    <string name="snips_readwise_step_1">1. Zaloguj się do Readwise w przeglądarce i wejdź na readwise.io/access_token.</string>
+    <string name="snips_readwise_step_2">2. Skopiuj token dostępu. Aby przenieść go na ten telefon, wyślij go sobie w wiadomości i skopiuj tutaj.</string>
+    <string name="snips_readwise_step_3">3. Wklej go powyżej i dotknij Połącz. Cytaty trafią tam jako zakreślenia, pogrupowane według odcinków.</string>
+    <string name="snips_obsidian_step_1">1. Dotknij Wybierz folder i wskaż swój sejf (vault) albo folder w nim (na przykład „Podcasty”).</string>
+    <string name="snips_obsidian_step_2">2. Każdy odcinek dostaje jedną notatkę ze wszystkimi cytatami, uzupełnianą przy każdym nowym.</string>
+    <string name="snips_obsidian_step_3">Jeśli Twój sejf się synchronizuje (Obsidian Sync, Syncthing), notatki trafią też na Twoje inne urządzenia.</string>
+
+    <string name="snips_edit_title">Cytat</string>
+    <string name="snips_edit_no_transcript">Ten odcinek nie ma transkrypcji, z której można wybierać.</string>
+    <string name="snips_edit_choosing">Wybieranie fragmentu…</string>
+    <string name="snips_edit_help">Dotknij wiersza, aby wydłużyć lub skrócić cytat.</string>
+    <string name="snips_edit_pressed">W CHWILI ZAPISU</string>
+    <string name="snips_edit_play_chosen">Odtwórz wybrane wiersze</string>
+    <string name="snips_edit_length">Długość: %1$s</string>
+    <string name="snips_edit_save">Zapisz cytat</string>
+</resources>

@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="settings_tab_my_feed">Il tuo feed</string>
+    <string name="settings_tab_shows">Programmi</string>
+    <string name="settings_tab_downloads">Scaricati</string>
+    <string name="settings_tab_playlists">Playlist</string>
+    <string name="settings_tab_snips">Ritagli</string>
+    <string name="settings_tab_new">Novità</string>
+
+    <string name="settings_search">Cerca nelle impostazioni</string>
+    <string name="settings_playback">Riproduzione</string>
+    <string name="settings_display">Display</string>
+    <string name="settings_clean_listening">Ascolto pulito</string>
+    <string name="settings_ai_editing">Modifica con IA</string>
+    <string name="settings_hidden_tabs">Schede nascoste</string>
+    <string name="settings_about">Informazioni</string>
+    <string name="settings_playback_blocked">Ascolto in background bloccato</string>
+    <string name="settings_playback_back_value">Indietro %1$s s</string>
+    <string name="settings_playback_ahead_value">Avanti %1$s s</string>
+    <string name="settings_clean_explicit_hidden">Espliciti nascosti</string>
+    <string name="settings_ai_not_set_up">Non configurata</string>
+    <string name="settings_ai_paused">In pausa</string>
+    <string name="settings_not_connected">Non collegato</string>
+    <string name="settings_connected">Collegato</string>
+
+    <string name="settings_scan_setup_qr">Scansiona il QR</string>
+    <string name="settings_scan_setup_qr_value">Da slowpixels.com/setup</string>
+    <string name="settings_ai_editor">Editor IA</string>
+    <string name="settings_transcription">Trascrizione</string>
+    <string name="settings_no_key_yet">Nessuna chiave</string>
+    <string name="settings_needs_paid_plan">Solo piani a pagamento</string>
+    <string name="settings_not_signed_in">Accesso non effettuato</string>
+    <string name="settings_skip_cuts">Salta i tagli</string>
+    <string name="settings_skip_cuts_detail">Salta le parti segnate</string>
+    <string name="settings_new_shows">Nuovi programmi</string>
+    <string name="settings_your_instructions">Le tue istruzioni</string>
+    <string name="settings_none_yet">Ancora nessuna</string>
+    <plurals name="settings_characters">
+        <item quantity="one">%1$s carattere</item>
+        <item quantity="many">%1$s caratteri</item>
+        <item quantity="other">%1$s caratteri</item>
+    </plurals>
+
+    <string name="settings_mode_ai_edits">Modifica IA</string>
+    <string name="settings_mode_chapters_only">Solo capitoli</string>
+    <string name="settings_mode_transcript_only">Solo trascrizione</string>
+    <string name="settings_mode_as_is">Così com’è</string>
+
+    <string name="settings_transcription_device">Su questo telefono</string>
+
+    <string name="settings_speed">Velocità</string>
+    <string name="settings_speed_normal">Normale</string>
+    <string name="settings_skip_back">Salta indietro</string>
+    <string name="settings_skip_ahead">Salta avanti</string>
+    <plurals name="settings_seconds">
+        <item quantity="one">%1$s secondo</item>
+        <item quantity="many">%1$s secondi</item>
+        <item quantity="other">%1$s secondi</item>
+    </plurals>
+    <string name="settings_smart_speed">Velocità intelligente</string>
+    <string name="settings_smart_speed_detail">Accorcia i silenzi</string>
+    <string name="settings_play_next">Riproduci il successivo</string>
+    <string name="settings_full_time">Tempo dell’episodio</string>
+    <string name="settings_full_time_detail">Sotto la barra dei capitoli</string>
+    <string name="settings_background_play">Ascolto in background</string>
+    <string name="settings_background_blocked">Bloccato da Android</string>
+
+    <string name="settings_background_status">Stato</string>
+    <string name="settings_background_in_battery_settings">Nelle impostazioni batteria</string>
+    <string name="settings_background_choose_unrestricted">Scegli Senza limitazioni.</string>
+    <string name="settings_background_in_battery_optimization">In Ottimizzazione batteria</string>
+    <string name="settings_background_step1">1. Tocca Non ottimizzate, poi Tutte le app.</string>
+    <string name="settings_background_step2">2. Tocca %1$s.</string>
+    <string name="settings_background_step3">3. Scegli Non ottimizzare, poi Fine.</string>
+    <string name="settings_background_step2_again">2. Tocca %1$s, scegli Ottimizza, poi Fine.</string>
+    <string name="settings_background_step3_again">3. Tocca %1$s, scegli Non ottimizzare, poi Fine.</string>
+    <string name="settings_background_open_battery">Apri impostazioni batteria</string>
+    <string name="settings_background_offer">Android ferma la riproduzione in background.</string>
+    <string name="settings_background_allow">Consenti</string>
+    <string name="settings_background_still_blocked">Ancora bloccato.</string>
+    <string name="settings_background_now_on">Ascolto in background attivo.</string>
+
+    <string name="settings_order">Ordine</string>
+    <string name="settings_order_newest">Prima i più recenti</string>
+    <string name="settings_order_oldest">Prima i meno recenti</string>
+    <string name="settings_order_shortest">Prima i più brevi</string>
+    <string name="settings_order_show">Per programma</string>
+    <string name="settings_per_show">Episodi per programma</string>
+    <string name="settings_per_show_all">Tutti</string>
+    <string name="settings_new_episodes_note">Vale per tutti i programmi che segui, anche quelli nuovi.</string>
+    <string name="settings_new_episodes_mixed">Varia per programma</string>
+    <string name="settings_check_new">Cerca nuovi episodi</string>
+    <plurals name="settings_every_hours">
+        <item quantity="one">Ogni ora</item>
+        <item quantity="many">Ogni %1$s ore</item>
+        <item quantity="other">Ogni %1$s ore</item>
+    </plurals>
+
+    <string name="settings_hide_explicit">Nascondi episodi espliciti</string>
+    <string name="settings_hide_explicit_detail">Come li segna ogni programma</string>
+    <string name="settings_clean_detail">Silenzia le parolacce</string>
+    <string name="settings_gods_name">Nome di Dio invano</string>
+    <string name="settings_gods_name_detail">Silenzia anche «oh mio Dio» e simili</string>
+    <string name="settings_skip_sexual">Salta contenuti sessuali</string>
+    <string name="settings_skip_sexual_detail">Puoi comunque ascoltarli</string>
+    <string name="settings_content_summary">Riepilogo contenuti</string>
+    <string name="settings_content_summary_detail">Prima del primo ascolto</string>
+    <string name="settings_notice_autoplay">Riproduci dopo 5 secondi</string>
+    <string name="settings_notice_autoplay_detail">Parte da solo</string>
+
+    <string name="settings_editor_gemini_detail">Chiave gratuita</string>
+    <string name="settings_editor_chatgpt_detail">Piano a pagamento: Go, Plus o Pro</string>
+    <string name="settings_gemini_key">Chiave Gemini</string>
+    <string name="settings_key_ends">Termina con …%1$s</string>
+    <string name="settings_sign_in">Accedi</string>
+    <string name="settings_signed_in">Accesso effettuato</string>
+    <string name="settings_plan_not_allowed">Questo piano non si può usare qui. Accedi con Go, Plus o Pro, oppure scegli Gemini.</string>
+    <string name="settings_sign_out">Esci</string>
+    <string name="settings_model">Modello</string>
+    <string name="settings_model_change">Cambia</string>
+    <string name="settings_model_close">Chiudi</string>
+
+    <string name="settings_transcription_groq_detail">Gratis online, più veloce</string>
+    <string name="settings_transcription_device_detail">Offline, più lenta, solo inglese</string>
+    <string name="settings_groq_key">Chiave Groq</string>
+    <string name="settings_turbo">Turbo</string>
+    <string name="settings_turbo_detail">Più veloce, un po’ meno precisa</string>
+
+    <string name="settings_group_feed">Raggruppa per stato</string>
+    <string name="settings_group_feed_detail">Pronti, in corso e altro</string>
+    <string name="settings_wifi_only">Scarica solo con Wi-Fi</string>
+    <string name="settings_wifi_only_detail">Risparmia dati mobili</string>
+    <string name="settings_feed_per_show">%1$s per programma</string>
+    <string name="settings_feed_all_episodes">Tutti gli episodi</string>
+
+    <string name="settings_tabs">Schede</string>
+    <string name="settings_art_feed">Copertine nel tuo feed e in Novità</string>
+    <string name="settings_art_feed_detail">Accanto a ogni episodio</string>
+    <string name="settings_art_shows">Copertine in Programmi</string>
+    <string name="settings_art_shows_detail">Una griglia di copertine</string>
+    <string name="settings_art_player">Copertine nel lettore</string>
+    <string name="settings_art_player_detail">Altrimenti mostra il titolo</string>
+    <string name="settings_notes_links">Link nelle note dell’episodio</string>
+    <string name="settings_notes_links_detail">Altrimenti solo testo semplice</string>
+    <string name="settings_display_art_everywhere">Copertine ovunque</string>
+    <string name="settings_display_art_feed">Copertine nel tuo feed</string>
+    <string name="settings_display_art_shows">Copertine in Programmi</string>
+    <string name="settings_display_no_art">Nessuna copertina</string>
+    <string name="settings_display_some_art">Copertine in parte</string>
+    <plurals name="settings_display_tabs_off">
+        <item quantity="one">%1$s scheda disattivata</item>
+        <item quantity="many">%1$s schede disattivate</item>
+        <item quantity="other">%1$s schede disattivate</item>
+    </plurals>
+    <string name="settings_tabs_first">%1$s in testa</string>
+    <plurals name="settings_tabs_off">
+        <item quantity="one">%1$s disattivata</item>
+        <item quantity="many">%1$s disattivate</item>
+        <item quantity="other">%1$s disattivate</item>
+    </plurals>
+    <string name="settings_tab_description">Scheda %1$s</string>
+    <string name="settings_tab_move_up">Sposta %1$s in su</string>
+    <string name="settings_tab_move_down">Sposta %1$s in giù</string>
+    <string name="settings_hidden_none">Nessuna. Disattiva le schede in Display › Schede.</string>
+
+    <string name="settings_snips_note">Salva un momento nel lettore, da Altro › Ritaglia questo momento.</string>
+    <string name="settings_snips_auto_send">Invio automatico</string>
+
+    <string name="settings_version">Versione</string>
+    <string name="settings_export_shows">Esporta programmi</string>
+    <string name="settings_no_shows">Nessun programma</string>
+    <string name="settings_export_file">Programmi CompactCast.opml</string>
+    <plurals name="settings_shows_saved">
+        <item quantity="one">%1$s programma salvato</item>
+        <item quantity="many">%1$s programmi salvati</item>
+        <item quantity="other">%1$s programmi salvati</item>
+    </plurals>
+    <string name="settings_export_failed">Impossibile salvare il file</string>
+    <string name="settings_time_saved">Tempo risparmiato</string>
+    <plurals name="settings_swears_muted">
+        <item quantity="one">%1$s parolaccia silenziata</item>
+        <item quantity="many">%1$s parolacce silenziate</item>
+        <item quantity="other">%1$s parolacce silenziate</item>
+    </plurals>
+    <string name="settings_report_problem">Segnala un problema</string>
+    <plurals name="settings_problems_noted">
+        <item quantity="one">%1$s problema registrato</item>
+        <item quantity="many">%1$s problemi registrati</item>
+        <item quantity="other">%1$s problemi registrati</item>
+    </plurals>
+    <string name="settings_welcome">Benvenuto</string>
+    <string name="settings_legal">Privacy e termini</string>
+    <string name="settings_legal_title">Privacy e termini</string>
+    <string name="settings_doc_privacy">Informativa sulla privacy</string>
+    <string name="settings_doc_privacy_title">Privacy</string>
+    <string name="settings_doc_terms">Termini di utilizzo</string>
+    <string name="settings_doc_terms_title">Termini di utilizzo</string>
+    <string name="settings_doc_licences">Licenze open source</string>
+    <string name="settings_doc_licences_title">Licenze</string>
+    <string name="settings_doc_in_english">Questo documento è in inglese.</string>
+    <string name="settings_made_by">Creata da</string>
+    <string name="settings_questions">Domande</string>
+    <string name="settings_credits_made_with_love">Fatto con amore per il Mudita Kompakt</string>
+    <string name="settings_credits_by">da David Altizer</string>
+    <string name="settings_buy_coffee">Offrimi un caffè</string>
+    <string name="settings_credits_verse">«Cercate e troverete;\npicchiate, e vi sarà aperto.»</string>
+    <string name="settings_credits_verse_ref">Luca 11:9</string>
+
+    <string name="settings_coffee_note">CompactCast è gratuito e non c’è niente da comprare. Se ha reso migliori i tuoi ascolti, una mancia lo aiuta ad andare avanti.</string>
+    <string name="settings_coffee_scan">Scansiona con il tuo telefono</string>
+    <string name="settings_qr_description">Codice QR per %1$s</string>
+
+    <string name="settings_key_checking">Verifica della chiave…</string>
+    <string name="settings_key_saved">Chiave %1$s salvata.</string>
+    <string name="settings_gemini_key_refused">Google non ha accettato la chiave.</string>
+    <string name="settings_key_paste">Incolla la chiave</string>
+    <string name="settings_groq_key_paste">Incolla la chiave (gsk_…)</string>
+    <string name="settings_key_saved_ends">La chiave salvata termina con …%1$s. Incollane una nuova per sostituirla.</string>
+    <string name="settings_key_getting">Come avere una chiave gratuita</string>
+    <string name="settings_key_steps_online">Questi passaggi sono anche su slowpixels.com/setup, con un codice da scansionare.</string>
+    <string name="settings_key_message_yourself">Mandati la chiave in un messaggio per copiarla su questo telefono.</string>
+    <string name="settings_key_paste_step">4. Incollala nella casella qui sopra e tocca Salva.</string>
+    <string name="settings_gemini_steps_intro">Gemini scrive i capitoli e decide i tagli.</string>
+    <string name="settings_gemini_steps_free">Basta una chiave gratuita di Google AI Studio.</string>
+    <string name="settings_gemini_step1">1. Vai su aistudio.google.com e accedi.</string>
+    <string name="settings_gemini_step2">2. Scegli Get API key, poi Create API key.</string>
+    <string name="settings_gemini_no_card">Il livello gratuito non chiede una carta.</string>
+    <string name="settings_gemini_step3">3. Copia la chiave con il pulsante di copia accanto.</string>
+    <string name="settings_gemini_daily_limit">Il livello gratuito ha un limite giornaliero.</string>
+    <string name="settings_gemini_limit_reached">Quando lo raggiungi, le modifiche aspettano la mezzanotte (ora del Pacifico). Gli episodi si ascoltano comunque.</string>
+    <string name="settings_gemini_privacy">Il livello gratuito di Google può usare ciò che riceve, come le trascrizioni degli episodi, per migliorare i suoi servizi.</string>
+    <string name="settings_gemini_privacy_only">Si invia solo ciò che serve per modificare un episodio, mai la tua libreria.</string>
+    <string name="settings_groq_steps_intro">Groq trasforma il parlato in testo.</string>
+    <string name="settings_groq_no_card">Il piano gratuito non chiede una carta.</string>
+    <string name="settings_groq_step1">1. Vai su console.groq.com e registrati.</string>
+    <string name="settings_groq_step2">2. Apri API Keys e crea una chiave chiamata CompactCast.</string>
+    <string name="settings_groq_step3">3. Copia la chiave. Inizia con gsk_ e si vede una volta sola.</string>
+    <string name="settings_groq_daily">Il piano gratuito vale circa 8 ore di audio al giorno.</string>
+    <string name="settings_groq_waits">Se le raggiungi, CompactCast aspetta.</string>
+    <string name="settings_key_remove">Rimuovi la chiave salvata</string>
+
+    <string name="settings_signin_title">Accedi con ChatGPT</string>
+    <string name="settings_signin_intro">Accedi con la tua email, perché qui l’accesso con Google non funziona. Poi consenti a CompactCast di usare il tuo piano.</string>
+    <string name="settings_signin_finishing">Completamento dell’accesso…</string>
+    <string name="settings_signin_failed">Accesso non riuscito.</string>
+    <string name="settings_signin_phone_full">Il telefono è pieno. Libera un po’ di spazio, poi riprova.</string>
+
+    <string name="settings_add_title">Aggiungi un podcast</string>
+    <string name="settings_add_hint">Cerca podcast o incolla un URL</string>
+    <string name="settings_add_searching">Ricerca in corso…</string>
+    <string name="settings_add_none_found">Nessun podcast trovato.</string>
+    <plurals name="settings_add_results">
+        <item quantity="one">%1$s risultato</item>
+        <item quantity="many">%1$s risultati</item>
+        <item quantity="other">%1$s risultati</item>
+    </plurals>
+    <string name="settings_add_import_prompt">Oppure porta qui i programmi di un’altra app:</string>
+    <string name="settings_add_import">Importa OPML</string>
+    <string name="settings_add_not_opml">Quel file non è un’esportazione OPML.</string>
+
+    <string name="settings_scan_aim">Inquadra il codice sullo schermo del computer.</string>
+    <string name="settings_scan_camera_needed">Per leggere il codice serve la fotocamera. Puoi anche incollare ogni chiave.</string>
+    <string name="settings_scan_not_ours">Non è un codice di configurazione di CompactCast.</string>
+    <string name="settings_scan_checking">Verifica delle chiavi…</string>
+    <string name="settings_scan_both_saved">Chiavi Groq e Gemini salvate.</string>
+    <string name="settings_scan_keys_saved">Chiavi salvate</string>
+    <string name="settings_scan_no_connection">Impossibile raggiungere %1$s. Controlla la connessione.</string>
+    <string name="settings_scan_refused">%1$s non ha accettato la sua chiave.</string>
+    <string name="settings_scan_camera_unavailable">La fotocamera non è disponibile.</string>
+    <string name="settings_scan_camera_failed">Impossibile avviare la fotocamera.</string>
+    <string name="settings_scan_camera_description">Fotocamera. Inquadra il codice di configurazione.</string>
+    <string name="settings_scan_where">Crea il codice su slowpixels.com/setup da un computer.</string>
+
+    <string name="settings_instructions_this_show">Questo programma</string>
+    <string name="settings_instructions_saved">Salvate</string>
+    <string name="settings_instructions_saving">Salvataggio…</string>
+    <string name="settings_instructions_clear">Svuota</string>
+    <string name="settings_instructions_hint">es. «Taglia la posta degli ascoltatori»</string>
+    <string name="settings_instructions_all_note">Vale per tutti i programmi. Scrivi cosa saltare.</string>
+    <string name="settings_instructions_show_note">Si aggiungono alle istruzioni per tutti i programmi. Hanno la precedenza su Cosa tagliare.</string>
+    <string name="settings_instructions_none">Ancora nessuna.</string>
+    <string name="settings_instructions_add">Aggiungi istruzioni</string>
+    <string name="settings_instructions_edit">Modifica istruzioni</string>
+
+    <string name="settings_search_none">Nessuna impostazione trovata</string>
+</resources>

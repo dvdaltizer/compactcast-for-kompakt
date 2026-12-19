@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_words_playback">reproducir escuchar play</string>
+    <string name="search_words_speed">normal rápido lento acelerar 1.2 1.5 2x</string>
+    <string name="search_words_skip_back">rebobinar retroceder atrás segundos saltar</string>
+    <string name="search_words_skip_ahead">adelantar avanzar adelante segundos saltar</string>
+    <string name="search_words_smart_speed">acortar silencios pausas smart speed</string>
+    <string name="search_words_play_next">reproducción automática continua siguiente episodio cola autoplay</string>
+    <string name="search_words_full_time">barra capítulos restante duración tiempo reloj</string>
+    <string name="search_words_background_play">batería optimización se detiene para pantalla bloqueada apagada</string>
+
+    <string name="search_words_my_feed">feed inicio</string>
+    <string name="search_words_order">ordenar recientes nuevos antiguos viejos cortos programa</string>
+    <string name="search_words_per_show">límite cuántos</string>
+    <string name="search_words_group_feed">listos en curso grupos</string>
+    <string name="search_words_check_new">actualizar refrescar cada hora horas</string>
+    <string name="search_words_wifi_only">wifi datos móviles celular descargas</string>
+
+    <string name="search_words_display">aspecto apariencia vista pantalla</string>
+    <string name="search_words_tabs">barra pestañas orden ocultar mostrar novedades programas descargas playlists listas fragmentos</string>
+    <string name="search_words_look_feed">portadas imágenes fotos lista aspecto</string>
+    <string name="search_words_look_shows">portadas imágenes fotos cuadrícula lista aspecto</string>
+    <string name="search_words_player_art">portada portadas imagen foto reproductor reproduciendo ahora calma</string>
+    <string name="search_words_notes_links">enlaces links web navegador notas hipervínculos urls</string>
+    <string name="search_words_new_episodes">automático descarga auto preguntar ignorar todos programas</string>
+
+    <string name="search_words_clean_listening">silenciar palabrotas groserías tacos malas palabras insultos lenguaje</string>
+    <string name="search_words_hide_explicit">explícito e filtro</string>
+    <string name="search_words_gods_name">dios mío silenciar</string>
+    <string name="search_words_skip_sexual">sexo</string>
+    <string name="search_words_content_summary">en este episodio aviso advertencia primera reproducción</string>
+    <string name="search_words_notice_autoplay">cuenta atrás regresiva automática cinco</string>
+
+    <string name="search_words_ai_editing">ia ai inteligencia artificial ediciones</string>
+    <string name="search_words_scan_setup">cámara código qr claves configurar slowpixels</string>
+    <string name="search_words_ai_editor">gemini chatgpt openai google iniciar sesión plan modelo</string>
+    <string name="search_words_gemini_key">google api</string>
+    <string name="search_words_transcription">groq en este teléfono sin conexión voz transcripción</string>
+    <string name="search_words_groq_key">api</string>
+    <string name="search_words_turbo">rápido</string>
+    <string name="search_words_skip_cuts">partes marcadas patrocinios autopromoción anuncios publicidad intro sintonía música</string>
+    <string name="search_words_new_shows">empezar como edición con ia solo capítulos solo transcripción tal cual</string>
+    <string name="search_words_your_instructions">prompt reglas personalizado</string>
+
+    <string name="search_words_snips">fragmento guardar momento citas destacados recortes</string>
+    <string name="search_words_snip_tool">conectar enviar exportar</string>
+    <string name="search_words_snips_auto_send">automático</string>
+
+    <string name="search_words_hidden_tabs">pestañas ocultas</string>
+    <string name="search_words_about">info información</string>
+    <string name="search_words_version">actualizar actualización compactcast</string>
+    <string name="search_words_buy_coffee">propina donar donación apoyo apoyar kofi ko-fi gracias café</string>
+    <string name="search_words_export_shows">opml copia seguridad guardar suscripciones</string>
+    <string name="search_words_time_saved">minutos palabrotas silenciadas</string>
+    <string name="search_words_report_problem">error fallo comentarios ayuda soporte cierre</string>
+    <string name="search_words_welcome">intro inicio empezar recorrido</string>
+    <string name="search_words_legal">legal aviso política condiciones licencia licencias rgpd datos contacto email correo autor desarrollador creador quién</string>
+    <string name="search_words_legal_doc">legal documento leer condiciones</string>
+</resources>

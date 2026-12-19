@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="snips_title">Ritagli</string>
+    <string name="snips_none">Nessun ritaglio. Nel lettore, scegli Altro › Ritaglia questo momento.</string>
+    <string name="snips_copy">Copia</string>
+    <string name="snips_edit">Modifica</string>
+    <string name="snips_send">Invia</string>
+    <string name="snips_clip_label">Ritaglio</string>
+    <string name="snips_copied">Copiato. Incollalo in Note.</string>
+
+    <string name="snips_changed">Ritaglio modificato.</string>
+    <string name="snips_snipped_tab">Ritagliato. È nella scheda Ritagli.</string>
+    <string name="snips_snipped_more">Ritagliato. È in Altro › Ritagli.</string>
+    <string name="snips_deleted">Ritaglio eliminato.</string>
+    <string name="snips_not_downloaded">Quell’episodio non è più scaricato.</string>
+    <string name="snips_untitled">Ritaglio</string>
+
+    <string name="snips_sent_to">Inviato a %1$s.</string>
+    <string name="snips_send_failed">Impossibile inviare a %1$s: %2$s</string>
+    <string name="snips_send_failed_unknown">errore</string>
+    <string name="snips_connect_first">Collega Notion, Readwise o Obsidian in Impostazioni › Ritagli.</string>
+    <string name="snips_connect_notion">Collega Notion in Impostazioni › Ritagli.</string>
+    <string name="snips_connect_readwise">Collega Readwise in Impostazioni › Ritagli.</string>
+    <string name="snips_choose_obsidian_folder">Scegli una cartella di Obsidian in Impostazioni › Ritagli.</string>
+    <string name="snips_obsidian_couldnt_create">Impossibile creare la nota nella cartella di Obsidian.</string>
+    <string name="snips_obsidian_couldnt_write">Impossibile scrivere la nota.</string>
+
+    <string name="snips_connected">Collegato</string>
+    <string name="snips_send_automatically">Invio automatico</string>
+
+    <string name="snips_paste_notion_secret">Incolla il secret (ntn_…)</string>
+    <string name="snips_paste_token">Incolla il token di accesso</string>
+    <string name="snips_connect">Collega</string>
+    <string name="snips_choose_folder">Scegli la cartella</string>
+    <string name="snips_choose_other_folder">Scegli un’altra cartella</string>
+    <string name="snips_disconnect">Scollega</string>
+    <string name="snips_connecting">Collegamento…</string>
+    <string name="snips_connected_to">Collegato: %1$s.</string>
+    <string name="snips_connected_done">Collegato.</string>
+    <string name="snips_couldnt_connect">Impossibile collegarsi.</string>
+    <string name="snips_obsidian_saved_in">I ritagli verranno salvati in %1$s.</string>
+    <string name="snips_couldnt_use_folder">Impossibile usare quella cartella.</string>
+    <string name="snips_readwise_refused">Readwise non ha accettato quel token.</string>
+    <string name="snips_notion_no_pages">Nessuna pagina è ancora condivisa con questo collegamento. In Notion, apri una pagina, scegli ••• › Connections e aggiungilo, poi riprova.</string>
+    <string name="snips_tool_connected">%1$s collegato.</string>
+    <string name="snips_tool_disconnected">%1$s scollegato.</string>
+    <string name="snips_obsidian_folder_chosen">Cartella di Obsidian scelta.</string>
+    <string name="snips_notion_database_in_page">%1$s in %2$s</string>
+    <string name="snips_notion_your_page">la tua pagina</string>
+    <string name="snips_folder">Cartella</string>
+
+    <string name="snips_how_to_connect">Come collegare</string>
+    <string name="snips_notion_step_1">1. Su un computer, vai su notion.so/profile/integrations e crea una nuova integrazione interna chiamata CompactCast. Copia il suo secret, la chiave segreta.</string>
+    <string name="snips_notion_step_2">2. In Notion, apri la pagina dove vuoi tenere i ritagli, scegli ••• › Connections e aggiungi CompactCast.</string>
+    <string name="snips_notion_step_3">3. Per avere il secret su questo telefono, mandatelo in un messaggio e copialo qui. Incollalo qui sopra e tocca Collega. CompactCast crea un database «CompactCast Snips» in quella pagina.</string>
+    <string name="snips_readwise_step_1">1. In un browser, vai su readwise.io/access_token dopo aver fatto l’accesso a Readwise.</string>
+    <string name="snips_readwise_step_2">2. Copia il token di accesso. Per averlo su questo telefono, mandatelo in un messaggio e copialo qui.</string>
+    <string name="snips_readwise_step_3">3. Incollalo qui sopra e tocca Collega. I ritagli arrivano come evidenziazioni, raggruppati per episodio.</string>
+    <string name="snips_obsidian_step_1">1. Tocca Scegli la cartella e seleziona il tuo vault, o una cartella al suo interno (per esempio «Podcast»).</string>
+    <string name="snips_obsidian_step_2">2. Ogni episodio ha una nota con tutti i suoi ritagli, aggiornata ogni volta che ne aggiungi uno.</string>
+    <string name="snips_obsidian_step_3">Se il tuo vault si sincronizza (Obsidian Sync, Syncthing), le note arrivano anche sugli altri tuoi dispositivi.</string>
+
+    <string name="snips_edit_title">Ritaglio</string>
+    <string name="snips_edit_no_transcript">Questo episodio non ha una trascrizione da cui scegliere.</string>
+    <string name="snips_edit_choosing">Scelta del passaggio…</string>
+    <string name="snips_edit_help">Tocca una riga per allungare o accorciare il ritaglio.</string>
+    <string name="snips_edit_pressed">QUANDO HAI RITAGLIATO</string>
+    <string name="snips_edit_play_chosen">Riproduci le righe scelte</string>
+    <string name="snips_edit_length">dura %1$s</string>
+    <string name="snips_edit_save">Salva ritaglio</string>
+</resources>

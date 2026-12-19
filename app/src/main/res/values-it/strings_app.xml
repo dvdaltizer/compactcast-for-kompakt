@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_downloading">Download in corso.</string>
+    <string name="app_adding_chapters">Aggiunta dei capitoli.</string>
+    <string name="app_transcribing">Trascrizione in corso.</string>
+    <string name="app_editing">Modifica in corso.</string>
+    <string name="app_queued_place">In coda · %1$s posto.</string>
+    <string name="app_stopped">Interrotto.</string>
+    <string name="app_download_removed">Download rimosso.</string>
+    <string name="app_restored">Ripristinato.</string>
+    <string name="app_unsubscribed">Non segui più il programma.</string>
+    <string name="app_kept">Lo segui ancora.</string>
+
+    <string name="app_marked_played">Segnato come ascoltato.</string>
+    <string name="app_marked_unplayed">Segnato come non ascoltato.</string>
+    <plurals name="app_marked_n_played">
+        <item quantity="one">%1$s segnato come ascoltato.</item>
+        <item quantity="many">%1$s segnati come ascoltati.</item>
+        <item quantity="other">%1$s segnati come ascoltati.</item>
+    </plurals>
+    <plurals name="app_marked_n_unplayed">
+        <item quantity="one">%1$s segnato come non ascoltato.</item>
+        <item quantity="many">%1$s segnati come non ascoltati.</item>
+        <item quantity="other">%1$s segnati come non ascoltati.</item>
+    </plurals>
+
+    <string name="app_opening">Apertura…</string>
+    <string name="app_couldnt_open_feed">Impossibile aprire quel feed.</string>
+    <string name="app_couldnt_load_feed">Impossibile caricare il feed.</string>
+    <string name="app_couldnt_get_episode">Impossibile scaricare quell’episodio.</string>
+    <string name="app_one_downloading">Download in corso per il tuo feed.</string>
+    <string name="app_one_adding_chapters">Aggiunta dei capitoli per il tuo feed.</string>
+    <string name="app_one_editing">Modifica in corso per il tuo feed.</string>
+
+    <string name="app_adding">Aggiunta…</string>
+    <string name="app_couldnt_subscribe">Impossibile seguire il programma: %1$s</string>
+    <string name="app_following_downloading">Ora segui %1$s. Download dell’ultimo episodio.</string>
+    <string name="app_following_adding_chapters">Ora segui %1$s. Aggiunta dei capitoli all’ultimo episodio.</string>
+    <string name="app_following_transcribing">Ora segui %1$s. Trascrizione dell’ultimo episodio.</string>
+    <string name="app_following_editing">Ora segui %1$s. Modifica dell’ultimo episodio.</string>
+
+    <string name="app_importing">Importazione %1$s di %2$s…</string>
+    <plurals name="app_imported">
+        <item quantity="one">Programmi importati: %1$s di %2$s.</item>
+        <item quantity="many">Programmi importati: %1$s di %2$s.</item>
+        <item quantity="other">Programmi importati: %1$s di %2$s.</item>
+    </plurals>
+
+    <string name="app_clean_episode">Episodio pulito: niente parolacce né contenuti sessuali.</string>
+    <string name="app_no_swearing">Nessuna parolaccia trovata.</string>
+    <string name="app_clean_listening_on">Ascolto pulito attivato.</string>
+    <string name="app_clean_listening_off">Ascolto pulito disattivato.</string>
+
+    <string name="app_cut_cant_remove">Questo taglio non si può togliere singolarmente.</string>
+    <string name="app_wont_cut">Niente taglio per «%1$s».</string>
+    <string name="app_cut_again">Taglio ripristinato.</string>
+
+    <string name="app_report_title">Segnala un problema</string>
+    <string name="app_report_placeholder">Cos’è successo?</string>
+    <string name="app_report_send">Invia</string>
+    <string name="app_report_sent_with_it">Si invia anche</string>
+    <string name="app_report_cant_send">Questa versione non può ancora inviare segnalazioni.</string>
+    <string name="app_report_sending">Invio…</string>
+    <string name="app_report_failed">Impossibile inviare. Controlla la connessione e riprova.</string>
+    <string name="app_report_sent">Segnalazione inviata. Grazie.</string>
+</resources>

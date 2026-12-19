@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_downloading">Wordt gedownload.</string>
+    <string name="app_adding_chapters">Hoofdstukken worden toegevoegd.</string>
+    <string name="app_transcribing">Wordt getranscribeerd.</string>
+    <string name="app_editing">Wordt bewerkt.</string>
+    <string name="app_queued_place">In de wachtrij als %1$s.</string>
+    <string name="app_stopped">Gestopt.</string>
+    <string name="app_download_removed">Download verwijderd.</string>
+    <string name="app_restored">Hersteld.</string>
+    <string name="app_unsubscribed">Niet meer gevolgd.</string>
+    <string name="app_kept">Blijft gevolgd.</string>
+
+    <string name="app_marked_played">Gemarkeerd als afgespeeld.</string>
+    <string name="app_marked_unplayed">Gemarkeerd als niet afgespeeld.</string>
+    <plurals name="app_marked_n_played">
+        <item quantity="one">%1$s gemarkeerd als afgespeeld.</item>
+        <item quantity="other">%1$s gemarkeerd als afgespeeld.</item>
+    </plurals>
+    <plurals name="app_marked_n_unplayed">
+        <item quantity="one">%1$s gemarkeerd als niet afgespeeld.</item>
+        <item quantity="other">%1$s gemarkeerd als niet afgespeeld.</item>
+    </plurals>
+
+    <string name="app_opening">Wordt geopend…</string>
+    <string name="app_couldnt_open_feed">Die feed kon niet worden geopend.</string>
+    <string name="app_couldnt_load_feed">De feed kon niet worden geladen.</string>
+    <string name="app_couldnt_get_episode">Die aflevering kon niet worden opgehaald.</string>
+    <string name="app_one_downloading">Wordt gedownload voor Mijn feed.</string>
+    <string name="app_one_adding_chapters">Hoofdstukken worden toegevoegd voor Mijn feed.</string>
+    <string name="app_one_editing">Wordt bewerkt voor Mijn feed.</string>
+
+    <string name="app_adding">Wordt toegevoegd…</string>
+    <string name="app_couldnt_subscribe">Volgen is niet gelukt: %1$s</string>
+    <string name="app_following_downloading">Je volgt %1$s. De nieuwste wordt gedownload.</string>
+    <string name="app_following_adding_chapters">Je volgt %1$s. De nieuwste krijgt hoofdstukken.</string>
+    <string name="app_following_transcribing">Je volgt %1$s. De nieuwste wordt getranscribeerd.</string>
+    <string name="app_following_editing">Je volgt %1$s. De nieuwste wordt bewerkt.</string>
+
+    <string name="app_importing">Importeren: %1$s van %2$s…</string>
+    <plurals name="app_imported">
+        <item quantity="one">%1$s van %2$s show geïmporteerd.</item>
+        <item quantity="other">%1$s van %2$s shows geïmporteerd.</item>
+    </plurals>
+
+    <string name="app_clean_episode">Deze aflevering is netjes: geen grove taal of seksuele inhoud gevonden.</string>
+    <string name="app_no_swearing">Geen grove taal gevonden.</string>
+    <string name="app_clean_listening_on">Nette taal aan.</string>
+    <string name="app_clean_listening_off">Nette taal uit.</string>
+
+    <string name="app_cut_cant_remove">Dit stuk kun je niet los uitzetten.</string>
+    <string name="app_wont_cut">“%1$s” wordt niet weggeknipt.</string>
+    <string name="app_cut_again">Weer weggeknipt.</string>
+
+    <string name="app_report_title">Probleem melden</string>
+    <string name="app_report_placeholder">Wat ging er mis?</string>
+    <string name="app_report_send">Versturen</string>
+    <string name="app_report_sent_with_it">Wordt meegestuurd</string>
+    <string name="app_report_cant_send">Deze versie kan nog geen meldingen versturen.</string>
+    <string name="app_report_sending">Wordt verstuurd…</string>
+    <string name="app_report_failed">Versturen is niet gelukt. Controleer de verbinding en probeer het opnieuw.</string>
+    <string name="app_report_sent">Melding verstuurd. Dank je wel.</string>
+</resources>

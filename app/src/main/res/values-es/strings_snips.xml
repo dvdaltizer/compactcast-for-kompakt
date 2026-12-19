@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="snips_title">Fragmentos</string>
+    <string name="snips_none">No hay fragmentos. En el reproductor, elige Más › Guardar fragmento.</string>
+    <string name="snips_copy">Copiar</string>
+    <string name="snips_edit">Editar</string>
+    <string name="snips_send">Enviar</string>
+    <string name="snips_clip_label">Fragmento</string>
+    <string name="snips_copied">Copiado. Pégalo en Notas.</string>
+
+    <string name="snips_changed">Fragmento cambiado.</string>
+    <string name="snips_snipped_tab">Guardado. Está en la pestaña Fragmentos.</string>
+    <string name="snips_snipped_more">Guardado. Está en Más › Fragmentos.</string>
+    <string name="snips_deleted">Fragmento eliminado.</string>
+    <string name="snips_not_downloaded">Ese episodio ya no está descargado.</string>
+    <string name="snips_untitled">Fragmento</string>
+
+    <string name="snips_sent_to">Enviado a %1$s.</string>
+    <string name="snips_send_failed">No se pudo enviar a %1$s: %2$s</string>
+    <string name="snips_send_failed_unknown">error</string>
+    <string name="snips_connect_first">Conecta Notion, Readwise u Obsidian en Ajustes › Fragmentos.</string>
+    <string name="snips_connect_notion">Conecta Notion en Ajustes › Fragmentos.</string>
+    <string name="snips_connect_readwise">Conecta Readwise en Ajustes › Fragmentos.</string>
+    <string name="snips_choose_obsidian_folder">Elige una carpeta de Obsidian en Ajustes › Fragmentos.</string>
+    <string name="snips_obsidian_couldnt_create">No se pudo crear la nota en la carpeta de Obsidian.</string>
+    <string name="snips_obsidian_couldnt_write">No se pudo escribir la nota.</string>
+
+    <string name="snips_connected">Conectado</string>
+    <string name="snips_send_automatically">Envío automático</string>
+
+    <string name="snips_paste_notion_secret">Pegar secreto (ntn_…)</string>
+    <string name="snips_paste_token">Pegar token de acceso</string>
+    <string name="snips_connect">Conectar</string>
+    <string name="snips_choose_folder">Elegir carpeta</string>
+    <string name="snips_choose_other_folder">Elegir otra carpeta</string>
+    <string name="snips_disconnect">Desconectar</string>
+    <string name="snips_connecting">Conectando…</string>
+    <string name="snips_connected_to">Conectado: %1$s.</string>
+    <string name="snips_connected_done">Conectado.</string>
+    <string name="snips_couldnt_connect">No se pudo conectar.</string>
+    <string name="snips_obsidian_saved_in">Los fragmentos se guardarán en %1$s.</string>
+    <string name="snips_couldnt_use_folder">No se pudo usar esa carpeta.</string>
+    <string name="snips_readwise_refused">Readwise no aceptó ese token.</string>
+    <string name="snips_notion_no_pages">Aún no hay páginas compartidas con esta conexión. En Notion, abre una página, elige ••• › Conexiones y añádela. Luego inténtalo de nuevo.</string>
+    <string name="snips_tool_connected">%1$s conectado.</string>
+    <string name="snips_tool_disconnected">%1$s desconectado.</string>
+    <string name="snips_obsidian_folder_chosen">Carpeta de Obsidian elegida.</string>
+    <string name="snips_notion_database_in_page">%1$s en %2$s</string>
+    <string name="snips_notion_your_page">tu página</string>
+    <string name="snips_folder">Carpeta</string>
+
+    <string name="snips_how_to_connect">Cómo conectar</string>
+    <string name="snips_notion_step_1">1. En una computadora, ve a notion.so/profile/integrations y crea una integración interna nueva llamada CompactCast. Copia su secreto.</string>
+    <string name="snips_notion_step_2">2. En Notion, abre la página donde quieras guardar los fragmentos, elige ••• › Conexiones y añade CompactCast.</string>
+    <string name="snips_notion_step_3">3. Para pasar el secreto a este teléfono, envíatelo en un mensaje y cópialo aquí. Pégalo arriba y toca Conectar. CompactCast crea una base de datos «CompactCast Snips» en esa página.</string>
+    <string name="snips_readwise_step_1">1. En un navegador, ve a readwise.io/access_token con tu sesión de Readwise iniciada.</string>
+    <string name="snips_readwise_step_2">2. Copia el token de acceso. Para pasarlo a este teléfono, envíatelo en un mensaje y cópialo aquí.</string>
+    <string name="snips_readwise_step_3">3. Pégalo arriba y toca Conectar. Los fragmentos llegan como destacados, agrupados por episodio.</string>
+    <string name="snips_obsidian_step_1">1. Toca Elegir carpeta y elige tu bóveda o una carpeta dentro de ella (por ejemplo, «Podcasts»).</string>
+    <string name="snips_obsidian_step_2">2. Cada episodio tiene una nota con todos sus fragmentos, que se actualiza cada vez que añades uno.</string>
+    <string name="snips_obsidian_step_3">Si tu bóveda se sincroniza (Obsidian Sync, Syncthing), las notas llegan también a tus otros dispositivos.</string>
+
+    <string name="snips_edit_title">Fragmento</string>
+    <string name="snips_edit_no_transcript">Este episodio no tiene transcripción para elegir.</string>
+    <string name="snips_edit_choosing">Eligiendo el pasaje…</string>
+    <string name="snips_edit_help">Toca una línea para alargar o recortar el fragmento.</string>
+    <string name="snips_edit_pressed">CUANDO LO GUARDASTE</string>
+    <string name="snips_edit_play_chosen">Reproducir las líneas elegidas</string>
+    <string name="snips_edit_length">%1$s de duración</string>
+    <string name="snips_edit_save">Guardar fragmento</string>
+</resources>

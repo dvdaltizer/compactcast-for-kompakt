@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Words from the work behind the screens: editing an episode (downloading, transcribing, the AI editor), notifications,
+  error messages that reach the screen, reading feeds, and the names of the kinds of cuts. See Words.kt and
+  docs/translating.md. %1$s, %2$s are filled in by the app; another language may put them in another order but must
+  keep them all. Names of companies and services (CompactCast, Groq, Gemini, Google, ChatGPT, OpenAI) stay as they are.
+-->
+<resources>
+
+    <!-- What an episode's edit is doing now: on its row, on its page, in Chapters and Transcript while they wait, and
+         in the "Editing" notification. A row title: a few words, one line; a percentage or time left may follow. -->
+    <string name="work_step_downloading">Downloading</string>
+    <string name="work_step_preparing_audio">Preparing audio</string>
+    <string name="work_step_transcribing_groq">Transcribing with Groq</string>
+    <!-- Groq (the free transcription service) asked the app to wait before sending more. -->
+    <string name="work_step_waiting_groq">Waiting for Groq\'s free limit</string>
+    <!-- Getting the offline speech recogniser ready, before transcribing on the phone itself. -->
+    <string name="work_step_loading_model">Loading speech model</string>
+    <string name="work_step_transcribing_phone">Transcribing on this phone</string>
+    <string name="work_step_editing_gemini">Editing with Gemini</string>
+    <string name="work_step_editing_chatgpt">Editing with ChatGPT</string>
+    <!-- A step with how far it has got, in the "Editing" notification: %1$s is the step ("Downloading"), %2$s the
+         percentage as a number (45). Row title. -->
+    <string name="work_step_percent">%1$s %2$s%%</string>
+
+    <!-- Notification channels, listed in Android's notification settings for the app. A few words each. -->
+    <string name="work_channel_editing">Editing in progress</string>
+    <string name="work_channel_ready">Episodes ready</string>
+    <!-- Title of the notification shown while episodes are being edited. One short word. -->
+    <string name="work_note_editing_title">Editing</string>
+    <!-- That notification's text for a moment, before the first step starts. A few words. -->
+    <string name="work_note_getting_ready">Getting ready</string>
+    <!-- Title of the notification when one edited episode is ready to play. A few words. -->
+    <string name="work_note_ready_one">Ready to listen</string>
+    <!-- Title of the notification when several edited episodes are ready: %1$s is how many (the one form is never
+         shown in English, which says "Ready to listen" for one). A few words. -->
+    <plurals name="work_note_episodes_ready">
+        <item quantity="one">%1$s episode ready</item>
+        <item quantity="other">%1$s episodes ready</item>
+    </plurals>
+    <!-- After the title above: the listening time the cuts save, %1$s a length like "12 min" or "1 h 5 min". -->
+    <string name="work_note_saved">%1$s saved</string>
+
+    <!-- Lengths of time, on rows, pages and in Settings. %1$s is a number of minutes: "39 min". -->
+    <plurals name="work_minutes">
+        <item quantity="one">%1$s min</item>
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <!-- An hour or more: %1$s hours, %2$s minutes (0 to 59): "1 h 5 min". The form follows the minutes. -->
+    <plurals name="work_hours_minutes">
+        <item quantity="one">%1$s h %2$s min</item>
+        <item quantity="other">%1$s h %2$s min</item>
+    </plurals>
+
+    <!-- Why an edit couldn't finish: under the episode on its row and page, and in Chapters and Transcript.
+         Sentences (can wrap). -->
+    <string name="work_error_add_gemini_key">Add a Gemini key in Settings to finish editing.</string>
+    <string name="work_error_sign_in_chatgpt">Sign in with ChatGPT in Settings to finish editing.</string>
+    <string name="work_error_chatgpt_no_model">Couldn\'t reach ChatGPT to pick a model. Check the connection and try again.</string>
+    <string name="work_error_editing_failed">Editing failed.</string>
+    <string name="work_error_something_wrong">Something went wrong.</string>
+    <string name="work_error_no_audio">No audio in this file.</string>
+    <!-- The offline speech recogniser couldn't be unpacked; %1$s is the reason, in English, from Android. -->
+    <string name="work_error_speech_model">Couldn\'t load the speech model: %1$s</string>
+    <!-- The AI editor answered with something the app couldn't read. "Edit" is the button that asks again. -->
+    <string name="work_ai_unreadable">The AI editor\'s answer couldn\'t be read. Try Edit again.</string>
+
+    <!-- Groq, the free transcription service. Shown when saving a Groq key, and as why an edit couldn't finish.
+         %1$s in these is an error number from Groq's server (401, 524), or the reason it gave, in English. Sentences. -->
+    <string name="work_groq_answered">Groq answered %1$s.</string>
+    <string name="work_groq_unreachable">Couldn\'t reach Groq: %1$s</string>
+    <string name="work_groq_limit">Groq\'s free limit is used up for now. Try again later.</string>
+    <string name="work_groq_bad_key">Groq didn\'t accept the API key. Check it in Settings.</string>
+    <!-- A piece of the episode's audio sent to Groq was larger than its free plan takes. -->
+    <string name="work_groq_too_big">This piece was too big for Groq\'s free plan.</string>
+    <!-- %1$s the error number, %2$s Groq's own message, in English. -->
+    <string name="work_groq_error">Groq error %1$s: %2$s</string>
+    <string name="work_groq_timeout">Groq took too long to answer (error 524). Try again.</string>
+    <string name="work_groq_trouble">Groq is having trouble right now (error %1$s). Try again in a few minutes.</string>
+
+    <!-- Gemini, Google's AI, as the editor. Shown when saving a Gemini key, and as why an edit couldn't finish.
+         Sentences. -->
+    <!-- Every free Gemini model has used up today's allowance; Google resets it at midnight Pacific time. -->
+    <string name="work_gemini_daily_limit">Free daily limit reached. It resets at midnight Pacific.</string>
+    <!-- %1$s is a model's name, like gemini-3.8-flash. -->
+    <string name="work_gemini_model_gone">Gemini model %1$s isn\'t available.</string>
+    <string name="work_gemini_no_model">No Gemini model is available to this key.</string>
+    <!-- %1$s is Google's reason, a code in capitals like SAFETY. -->
+    <string name="work_gemini_declined">Gemini declined this episode (%1$s).</string>
+    <string name="work_gemini_no_answer">Gemini returned no answer.</string>
+    <string name="work_gemini_cut_off">Gemini\'s answer was cut off.</string>
+    <string name="work_gemini_bad_key">Google didn\'t accept the Gemini key. Check it in Settings.</string>
+    <!-- %1$s is Google's own message, in English. -->
+    <string name="work_gemini_not_allowed">This Gemini key isn\'t allowed to do that: %1$s</string>
+    <string name="work_gemini_busy">Gemini\'s free tier is busy. CompactCast will try again.</string>
+    <!-- %1$s the error number, %2$s the model's name (gemini-3.8-flash), %3$s Google's own message, in English. -->
+    <string name="work_gemini_error_model">Gemini error %1$s (%2$s): %3$s</string>
+    <!-- %1$s the error number, %2$s Google's own message, in English. -->
+    <string name="work_gemini_error">Gemini error %1$s: %2$s</string>
+
+    <!-- Signing in with ChatGPT, and ChatGPT as the editor. Shown on the sign-in page, in AI editing, and as why an
+         edit couldn't finish. Sentences. -->
+    <!-- OpenAI lets apps use only these paid ChatGPT plans; Gemini is the free choice. -->
+    <string name="work_chatgpt_plan_not_allowed">Your ChatGPT plan can\'t be used here. OpenAI allows it on Go, Plus, Pro and Business plans. Gemini works with a free key.</string>
+    <string name="work_signin_interrupted">Sign-in was interrupted. Try again.</string>
+    <string name="work_signin_cancelled">Sign-in was cancelled.</string>
+    <!-- %1$s is OpenAI's reason, a code in English. -->
+    <string name="work_signin_failed">Sign-in failed: %1$s</string>
+    <string name="work_signin_no_code">Sign-in didn\'t return a code.</string>
+    <string name="work_signin_not_registered">OpenAI didn\'t finish registering CompactCast. Try again.</string>
+    <string name="work_chatgpt_sign_in">Sign in with ChatGPT in Settings.</string>
+    <string name="work_chatgpt_expired">Your ChatGPT sign-in expired. Sign in again in Settings.</string>
+    <!-- %1$s is OpenAI's error code (invalid_grant), %2$s its description, in English, which may be empty. -->
+    <string name="work_signin_error">ChatGPT sign-in error: %1$s %2$s</string>
+    <string name="work_signin_no_access_token">Sign-in didn\'t return an access token.</string>
+    <string name="work_signin_no_id_token">Sign-in didn\'t return an ID token.</string>
+    <string name="work_signin_wrong_token">The sign-in token wasn\'t issued for CompactCast.</string>
+    <string name="work_signin_check_failed">Sign-in check failed.</string>
+    <string name="work_chatgpt_no_answer">ChatGPT didn\'t answer in time. Try again.</string>
+    <string name="work_chatgpt_cut_off">ChatGPT\'s answer was cut off.</string>
+    <string name="work_chatgpt_stopped">ChatGPT stopped before finishing. Try again.</string>
+    <!-- The web address stays as it is. -->
+    <string name="work_chatgpt_usage_limit">You\'ve hit the ChatGPT usage limit for CompactCast. It resets on its own (chatgpt.com/settings/usage).</string>
+    <string name="work_chatgpt_unavailable">ChatGPT plan usage is unavailable right now. Try again soon.</string>
+    <string name="work_chatgpt_sign_in_again">Sign in with ChatGPT again in Settings.</string>
+    <string name="work_chatgpt_not_accepted">ChatGPT didn\'t accept the sign-in. Sign in again in Settings.</string>
+    <!-- %1$s the error number, %2$s OpenAI's code or message, in English. -->
+    <string name="work_chatgpt_error_status">ChatGPT error %1$s: %2$s</string>
+    <!-- %1$s is OpenAI's code or message, in English. -->
+    <string name="work_chatgpt_error">ChatGPT error: %1$s</string>
+
+    <!-- Reading podcasts from the web. Shown when adding a show, searching, or as why a download failed. Sentences. -->
+    <string name="work_not_a_feed">That address isn\'t a podcast feed.</string>
+    <string name="work_net_not_web_address">Not a web address.</string>
+    <!-- The web server sent the app on to another address but didn't say which. -->
+    <string name="work_net_redirect_no_location">Redirect without a location</string>
+    <!-- %1$s is the server's error number (404, 500). -->
+    <string name="work_net_http">The server answered HTTP %1$s.</string>
+    <string name="work_net_too_many_redirects">Too many redirects.</string>
+    <string name="work_net_too_big">The answer was too big.</string>
+    <string name="work_net_cut_short">The download was cut short. It will try again.</string>
+    <string name="work_net_couldnt_save">Couldn\'t save the download.</string>
+
+    <!-- Names given when the show doesn't give one; kept with the episode, chapter or playlist afterwards. -->
+    <!-- An episode or a show with no title. Row title. -->
+    <string name="work_untitled">Untitled</string>
+    <!-- A chapter with no title, in the chapter list. Row title. -->
+    <string name="work_chapter_untitled">Chapter</string>
+    <!-- A chapter with no title in the episode's file, numbered: %1$s is its number (3). Row title. -->
+    <string name="work_chapter_numbered">Chapter %1$s</string>
+    <!-- A new playlist the listener didn't name: %1$s is a number (2). Row title. -->
+    <string name="work_playlist_numbered">Playlist %1$s</string>
+    <!-- On the white banner after deleting a playlist, beside Undo. A short sentence, one line. -->
+    <string name="work_playlist_deleted">Playlist deleted.</string>
+
+    <!-- Someone speaking in the transcript whose name isn't known: %1$s is their number (2). Above their words, in
+         small bold, and the title of the screen that renames them. A few words. -->
+    <string name="work_speaker_numbered">Speaker %1$s</string>
+
+    <!-- The kinds of things the AI cuts, as a list of switches in a show's What to cut. Row titles. Never "ads":
+         a paid read is a "sponsor", a show promoting itself (its newsletter, tour, other shows) a "plug". -->
+    <string name="work_kind_ad">Sponsors</string>
+    <string name="work_kind_self_promotion">Plugs</string>
+    <string name="work_kind_theme_song">Theme music</string>
+    <string name="work_kind_intro">Intros and cold opens</string>
+    <string name="work_kind_outro">Outros and credits</string>
+    <!-- Scheduling notes, corrections, chatter about the show itself. -->
+    <string name="work_kind_housekeeping">Housekeeping</string>
+    <!-- Cuts the listener asked for in their own instructions. -->
+    <string name="work_kind_custom">Your instructions</string>
+
+    <!-- The same kinds, one word each, as a cut's tag ("12:05–13:40 · Sponsor") and its name when the AI gave none
+         (kept with the cut, and read in "Skipped sponsor"). Row value: one short word. -->
+    <string name="work_tag_ad">Sponsor</string>
+    <string name="work_tag_self_promotion">Plug</string>
+    <string name="work_tag_theme_song">Theme</string>
+    <string name="work_tag_intro">Intro</string>
+    <string name="work_tag_outro">Outro</string>
+    <string name="work_tag_housekeeping">Housekeeping</string>
+    <!-- A cut the listener asked for in their own instructions. -->
+    <string name="work_tag_custom">Custom</string>
+
+    <!-- What the listener changed while listening, which the show's later edits learn from: a list in the show's
+         settings. %1$s is a cut's name ("NetSuite sponsor"), %2$s (or %1$s where there's no name) words said there,
+         or a chapter's title. Sentences. -->
+    <string name="work_lesson_kept_cut_text">Kept %1$s: “%2$s”</string>
+    <string name="work_lesson_kept_cut">Kept %1$s</string>
+    <string name="work_lesson_kept_a_cut_text">Kept a cut: “%1$s”</string>
+    <string name="work_lesson_kept_a_cut">Kept a cut</string>
+    <!-- A chapter the listener switched off: %1$s is its title. -->
+    <string name="work_lesson_switched_off">Switched off “%1$s”</string>
+    <!-- A stretch the listener skipped past themselves: %1$s is what was said there. -->
+    <string name="work_lesson_skipped">Skipped by hand: “%1$s”</string>
+
+    <!-- The title inside the file Settings › Export shows saves, which other podcast apps may show. "CompactCast"
+         stays as it is. -->
+    <string name="work_opml_title">CompactCast shows</string>
+</resources>

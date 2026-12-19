@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_words_playback">reproduzir tocar ouvir</string>
+    <string name="search_words_speed">normal rápido lento 1.2 1.5 2x</string>
+    <string name="search_words_skip_back">recuar retroceder segundos saltar</string>
+    <string name="search_words_skip_ahead">avançar segundos saltar</string>
+    <string name="search_words_smart_speed">encurtar silêncios pausas smart speed</string>
+    <string name="search_words_play_next">reprodução automática contínua seguinte fila autoplay</string>
+    <string name="search_words_full_time">barra capítulos restante duração relógio tempo</string>
+    <string name="search_words_background_play">bateria otimização para bloqueado ecrã desligado reprodução</string>
+
+    <string name="search_words_my_feed">feed</string>
+    <string name="search_words_order">ordenar recentes antigos curtos programa</string>
+    <string name="search_words_per_show">limite quantos</string>
+    <string name="search_words_group_feed">prontos curso grupos</string>
+    <string name="search_words_check_new">atualizar hora horas</string>
+    <string name="search_words_wifi_only">wifi dados móveis rede downloads descarregar</string>
+
+    <string name="search_words_display">aspeto aparência visual</string>
+    <string name="search_words_tabs">barra separadores ordem ocultar mostrar novos programas downloads playlists recortes</string>
+    <string name="search_words_look_feed">capas imagens lista aspeto</string>
+    <string name="search_words_look_shows">capas imagens grelha lista aspeto</string>
+    <string name="search_words_player_art">capa capas imagem leitor a reproduzir agora calma</string>
+    <string name="search_words_notes_links">ligações links web navegador notas hiperligações urls endereços</string>
+    <string name="search_words_new_episodes">automático descarregar download auto perguntar ignorar todos programas</string>
+
+    <string name="search_words_clean_listening">silenciar palavrões asneiras calão linguagem obscenidades</string>
+    <string name="search_words_hide_explicit">explícito e filtro</string>
+    <string name="search_words_gods_name">ai meu deus silenciar</string>
+    <string name="search_words_skip_sexual">sexo</string>
+    <string name="search_words_content_summary">neste episódio aviso primeira reprodução</string>
+    <string name="search_words_notice_autoplay">contagem decrescente automático cinco autoplay</string>
+
+    <string name="search_words_ai_editing">ia inteligência artificial edição edições ai</string>
+    <string name="search_words_scan_setup">câmara código chaves configuração slowpixels</string>
+    <string name="search_words_ai_editor">gemini chatgpt openai google sessão plano modelo</string>
+    <string name="search_words_gemini_key">google api</string>
+    <string name="search_words_transcription">groq telemóvel offline fala transcrição</string>
+    <string name="search_words_groq_key">api</string>
+    <string name="search_words_turbo">rápido</string>
+    <string name="search_words_skip_cuts">partes marcadas patrocínios autopromoção anúncios publicidade intro genérico</string>
+    <string name="search_words_new_shows">começar edição ia só capítulos transcrição original</string>
+    <string name="search_words_your_instructions">prompt regras personalizado</string>
+
+    <string name="search_words_snips">recorte guardar momento citações destaques</string>
+    <string name="search_words_snip_tool">conectar ligar enviar exportar</string>
+    <string name="search_words_snips_auto_send">automático</string>
+
+    <string name="search_words_hidden_tabs">separadores desligados ocultos</string>
+    <string name="search_words_about">info informações</string>
+    <string name="search_words_version">atualização compactcast</string>
+    <string name="search_words_buy_coffee">gorjeta doar donativo apoiar kofi ko-fi obrigado café</string>
+    <string name="search_words_export_shows">opml cópia segurança backup guardar subscrições</string>
+    <string name="search_words_time_saved">minutos palavrões silenciados poupado</string>
+    <string name="search_words_report_problem">erro bug feedback ajuda suporte falha</string>
+    <string name="search_words_welcome">intro início visita boas-vindas</string>
+    <string name="search_words_legal">legal aviso política condições licença licenças rgpd dados contacto email e-mail correio autor programador criador quem</string>
+    <string name="search_words_legal_doc">legal documento ler condições</string>
+</resources>

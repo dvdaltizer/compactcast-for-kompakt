@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Podcast feeds, their audio and artwork can be plain http, so that stays allowed in general. The services that get
+  the listener's keys and sign-ins are https only, so nothing can ever send those in the clear (review 4.4). Exact
+  hosts only: some shows serve plain-http audio from other Google hosts (storage.googleapis.com), which must keep working.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="false">api.groq.com</domain>
+        <domain includeSubdomains="false">generativelanguage.googleapis.com</domain>
+        <domain includeSubdomains="false">api.openai.com</domain>
+        <domain includeSubdomains="false">auth.openai.com</domain>
+        <domain includeSubdomains="false">chatgpt.com</domain>
+        <domain includeSubdomains="false">api.notion.com</domain>
+        <domain includeSubdomains="false">readwise.io</domain>
+        <domain includeSubdomains="false">docs.google.com</domain>
+    </domain-config>
+</network-security-config>

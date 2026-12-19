@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_downloading">Pobieranie.</string>
+    <string name="app_adding_chapters">Dodawanie rozdziałów.</string>
+    <string name="app_transcribing">Tworzenie transkrypcji.</string>
+    <string name="app_editing">Edytowanie.</string>
+    <string name="app_queued_place">W kolejce · %1$s miejsce.</string>
+    <string name="app_stopped">Zatrzymano.</string>
+    <string name="app_download_removed">Usunięto pobrany plik.</string>
+    <string name="app_restored">Przywrócono.</string>
+    <string name="app_unsubscribed">Usunięto z obserwowanych.</string>
+    <string name="app_kept">Zachowano.</string>
+
+    <string name="app_marked_played">Oznaczono jako odtworzony.</string>
+    <string name="app_marked_unplayed">Oznaczono jako nieodtworzony.</string>
+    <plurals name="app_marked_n_played">
+        <item quantity="one">Oznaczono %1$s odcinek jako odtworzony.</item>
+        <item quantity="few">Oznaczono %1$s odcinki jako odtworzone.</item>
+        <item quantity="many">Oznaczono %1$s odcinków jako odtworzone.</item>
+        <item quantity="other">Oznaczono %1$s odcinka jako odtworzone.</item>
+    </plurals>
+    <plurals name="app_marked_n_unplayed">
+        <item quantity="one">Oznaczono %1$s odcinek jako nieodtworzony.</item>
+        <item quantity="few">Oznaczono %1$s odcinki jako nieodtworzone.</item>
+        <item quantity="many">Oznaczono %1$s odcinków jako nieodtworzone.</item>
+        <item quantity="other">Oznaczono %1$s odcinka jako nieodtworzone.</item>
+    </plurals>
+
+    <string name="app_opening">Otwieranie…</string>
+    <string name="app_couldnt_open_feed">Nie udało się otworzyć tego kanału.</string>
+    <string name="app_couldnt_load_feed">Nie udało się wczytać kanału.</string>
+    <string name="app_couldnt_get_episode">Nie udało się pobrać tego odcinka.</string>
+    <string name="app_one_downloading">Pobieranie. Odcinek trafi na Moją listę.</string>
+    <string name="app_one_adding_chapters">Dodawanie rozdziałów. Odcinek trafi na Moją listę.</string>
+    <string name="app_one_editing">Edytowanie. Odcinek trafi na Moją listę.</string>
+
+    <string name="app_adding">Dodawanie…</string>
+    <string name="app_couldnt_subscribe">Nie udało się dodać audycji: %1$s</string>
+    <string name="app_following_downloading">Obserwujesz: %1$s. Pobieranie najnowszego odcinka.</string>
+    <string name="app_following_adding_chapters">Obserwujesz: %1$s. Dodawanie rozdziałów do najnowszego odcinka.</string>
+    <string name="app_following_transcribing">Obserwujesz: %1$s. Tworzenie transkrypcji najnowszego odcinka.</string>
+    <string name="app_following_editing">Obserwujesz: %1$s. Edytowanie najnowszego odcinka.</string>
+
+    <string name="app_importing">Importowanie %1$s z %2$s…</string>
+    <plurals name="app_imported">
+        <item quantity="one">Zaimportowano %1$s z %2$s audycji.</item>
+        <item quantity="few">Zaimportowano %1$s z %2$s audycji.</item>
+        <item quantity="many">Zaimportowano %1$s z %2$s audycji.</item>
+        <item quantity="other">Zaimportowano %1$s z %2$s audycji.</item>
+    </plurals>
+
+    <string name="app_clean_episode">Czysty odcinek: bez przekleństw i treści seksualnych.</string>
+    <string name="app_no_swearing">Brak przekleństw.</string>
+    <string name="app_clean_listening_on">Czyste słuchanie włączone.</string>
+    <string name="app_clean_listening_off">Czyste słuchanie wyłączone.</string>
+
+    <string name="app_cut_cant_remove">Tego wycięcia nie da się wyłączyć osobno.</string>
+    <string name="app_wont_cut">Wycięcie wyłączone: „%1$s”.</string>
+    <string name="app_cut_again">Wycięcie przywrócone.</string>
+
+    <string name="app_report_title">Zgłoś problem</string>
+    <string name="app_report_placeholder">Co się stało?</string>
+    <string name="app_report_send">Wyślij</string>
+    <string name="app_report_sent_with_it">Dołączone dane</string>
+    <string name="app_report_cant_send">Ta wersja nie może jeszcze wysyłać zgłoszeń.</string>
+    <string name="app_report_sending">Wysyłanie…</string>
+    <string name="app_report_failed">Nie udało się wysłać. Sprawdź połączenie i spróbuj ponownie.</string>
+    <string name="app_report_sent">Zgłoszenie wysłane. Dziękuję.</string>
+</resources>

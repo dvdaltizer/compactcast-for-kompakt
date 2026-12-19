@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_words_playback">přehrávání přehrát hrát play</string>
+    <string name="search_words_speed">normální rychleji pomaleji tempo 1.2 1.5 2x</string>
+    <string name="search_words_skip_back">přetočit zpět vrátit sekundy skok</string>
+    <string name="search_words_skip_ahead">přetočit vpřed dopředu sekundy skok</string>
+    <string name="search_words_smart_speed">zkrátit ticho pauzy mezery</string>
+    <string name="search_words_play_next">automaticky autoplay plynule další na řadě fronta</string>
+    <string name="search_words_full_time">lišta kapitoly zbývá délka čas hodiny</string>
+    <string name="search_words_background_play">baterie optimalizace pozadí zastavuje zamčená obrazovka vypnutá</string>
+
+    <string name="search_words_my_feed">feed kanál seznam</string>
+    <string name="search_words_order">řazení seřadit nejnovější nejstarší nejkratší podle pořadu</string>
+    <string name="search_words_per_show">limit kolik počet</string>
+    <string name="search_words_group_feed">připravené rozposlouchané skupiny seskupit</string>
+    <string name="search_words_check_new">obnovit aktualizovat kontrola každou hodinu hodiny</string>
+    <string name="search_words_wifi_only">wifi mobilní data síť stahování</string>
+
+    <string name="search_words_display">vzhled zobrazení</string>
+    <string name="search_words_tabs">karty lišta pořadí skrýt zobrazit nové pořady stažené playlisty úryvky</string>
+    <string name="search_words_look_feed">obrázky obaly seznam vzhled</string>
+    <string name="search_words_look_shows">obrázky obaly mřížka seznam vzhled</string>
+    <string name="search_words_player_art">obrázek obrázky obal přehrávač právě hraje přehrává klid</string>
+    <string name="search_words_notes_links">odkazy odkaz web prohlížeč poznámky hypertextové url adresy</string>
+    <string name="search_words_new_episodes">automaticky stahování auto zeptat ignorovat všechny pořady</string>
+
+    <string name="search_words_clean_listening">ztlumit sprostá slova nadávky vulgarismy klení jazyk</string>
+    <string name="search_words_hide_explicit">explicitní e filtr</string>
+    <string name="search_words_gods_name">proboha bože ztlumit</string>
+    <string name="search_words_skip_sexual">sex sexuální</string>
+    <string name="search_words_content_summary">v této epizodě co obsahuje upozornění varování první přehrání</string>
+    <string name="search_words_notice_autoplay">odpočet autoplay automaticky pět</string>
+
+    <string name="search_words_ai_editing">ai umělá inteligence úpravy</string>
+    <string name="search_words_scan_setup">fotoaparát kamera kód qr klíče nastavení slowpixels</string>
+    <string name="search_words_ai_editor">gemini chatgpt openai google přihlásit plán model</string>
+    <string name="search_words_gemini_key">google api</string>
+    <string name="search_words_transcription">groq v tomto telefonu offline řeč přepis</string>
+    <string name="search_words_groq_key">api</string>
+    <string name="search_words_turbo">rychlejší</string>
+    <string name="search_words_skip_cuts">označené úseky sponzoři sponzor upoutávky reklamy reklama úvod znělka</string>
+    <string name="search_words_new_shows">začít jako úpravy ai jen kapitoly jen přepis beze změn</string>
+    <string name="search_words_your_instructions">prompt pravidla vlastní</string>
+
+    <string name="search_words_snips">úryvek uložit chvíle citáty zvýraznění snip</string>
+    <string name="search_words_snip_tool">připojit odeslat export</string>
+    <string name="search_words_snips_auto_send">automaticky</string>
+
+    <string name="search_words_hidden_tabs">karty vypnuté</string>
+    <string name="search_words_about">informace info</string>
+    <string name="search_words_version">aktualizace compactcast</string>
+    <string name="search_words_buy_coffee">spropitné darovat dar podpora kofi ko-fi díky káva</string>
+    <string name="search_words_export_shows">opml záloha uložit odběry</string>
+    <string name="search_words_time_saved">minuty nadávky ztlumené</string>
+    <string name="search_words_report_problem">chyba zpětná vazba pomoc podpora pád</string>
+    <string name="search_words_welcome">úvod začátek prohlídka</string>
+    <string name="search_words_legal">právní zásady licence gdpr údaje data kontakt email e-mail autor vývojář tvůrce kdo</string>
+    <string name="search_words_legal_doc">právní dokument číst</string>
+</resources>

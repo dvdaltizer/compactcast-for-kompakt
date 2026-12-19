@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="snips_title">Schnipsel</string>
+    <string name="snips_none">Keine Schnipsel. Wählen Sie im Player Mehr › Schnipsel erstellen.</string>
+    <string name="snips_copy">Kopieren</string>
+    <string name="snips_edit">Bearbeiten</string>
+    <string name="snips_send">Senden</string>
+    <string name="snips_clip_label">Schnipsel</string>
+    <string name="snips_copied">Kopiert. Fügen Sie ihn in Notizen ein.</string>
+
+    <string name="snips_changed">Schnipsel geändert.</string>
+    <string name="snips_snipped_tab">Schnipsel gespeichert. Sie finden ihn im Tab Schnipsel.</string>
+    <string name="snips_snipped_more">Schnipsel gespeichert. Sie finden ihn unter Mehr › Schnipsel.</string>
+    <string name="snips_deleted">Schnipsel gelöscht.</string>
+    <string name="snips_not_downloaded">Diese Folge ist nicht mehr geladen.</string>
+    <string name="snips_untitled">Schnipsel</string>
+
+    <string name="snips_sent_to">An %1$s gesendet.</string>
+    <string name="snips_send_failed">Senden an %1$s fehlgeschlagen: %2$s</string>
+    <string name="snips_send_failed_unknown">Fehler</string>
+    <string name="snips_connect_first">Verbinden Sie Notion, Readwise oder Obsidian unter Einstellungen › Schnipsel.</string>
+    <string name="snips_connect_notion">Verbinden Sie Notion unter Einstellungen › Schnipsel.</string>
+    <string name="snips_connect_readwise">Verbinden Sie Readwise unter Einstellungen › Schnipsel.</string>
+    <string name="snips_choose_obsidian_folder">Wählen Sie unter Einstellungen › Schnipsel einen Obsidian-Ordner.</string>
+    <string name="snips_obsidian_couldnt_create">Die Notiz ließ sich im Obsidian-Ordner nicht anlegen.</string>
+    <string name="snips_obsidian_couldnt_write">Die Notiz ließ sich nicht schreiben.</string>
+
+    <string name="snips_connected">Verbunden</string>
+    <string name="snips_send_automatically">Neue automatisch senden</string>
+
+    <string name="snips_paste_notion_secret">Secret einfügen (ntn_…)</string>
+    <string name="snips_paste_token">Zugriffstoken einfügen</string>
+    <string name="snips_connect">Verbinden</string>
+    <string name="snips_choose_folder">Ordner wählen</string>
+    <string name="snips_choose_other_folder">Anderen Ordner wählen</string>
+    <string name="snips_disconnect">Trennen</string>
+    <string name="snips_connecting">Wird verbunden…</string>
+    <string name="snips_connected_to">Verbunden: %1$s.</string>
+    <string name="snips_connected_done">Verbunden.</string>
+    <string name="snips_couldnt_connect">Verbindung fehlgeschlagen.</string>
+    <string name="snips_obsidian_saved_in">Schnipsel werden in %1$s gespeichert.</string>
+    <string name="snips_couldnt_use_folder">Dieser Ordner lässt sich nicht verwenden.</string>
+    <string name="snips_readwise_refused">Readwise hat dieses Token nicht akzeptiert.</string>
+    <string name="snips_notion_no_pages">Mit dieser Verbindung sind noch keine Seiten geteilt. Öffnen Sie in Notion eine Seite, wählen Sie ••• › Verbindungen, fügen Sie sie hinzu und versuchen Sie es dann noch einmal.</string>
+    <string name="snips_tool_connected">%1$s verbunden.</string>
+    <string name="snips_tool_disconnected">%1$s getrennt.</string>
+    <string name="snips_obsidian_folder_chosen">Obsidian-Ordner gewählt.</string>
+    <string name="snips_notion_database_in_page">%1$s in %2$s</string>
+    <string name="snips_notion_your_page">Ihre Seite</string>
+    <string name="snips_folder">Ordner</string>
+
+    <string name="snips_how_to_connect">So verbinden Sie</string>
+    <string name="snips_notion_step_1">1. Öffnen Sie an einem Computer notion.so/profile/integrations und erstellen Sie eine neue interne Integration namens CompactCast. Kopieren Sie ihr Secret.</string>
+    <string name="snips_notion_step_2">2. Öffnen Sie in Notion die Seite, auf der die Schnipsel liegen sollen, wählen Sie ••• › Verbindungen und fügen Sie CompactCast hinzu.</string>
+    <string name="snips_notion_step_3">3. Um das Secret auf dieses Telefon zu bringen, schicken Sie es sich als Nachricht und kopieren es hierher. Fügen Sie es oben ein und tippen Sie auf „Verbinden“. CompactCast legt auf dieser Seite eine Datenbank „CompactCast Snips“ an.</string>
+    <string name="snips_readwise_step_1">1. Öffnen Sie in einem Webbrowser readwise.io/access_token, während Sie bei Readwise angemeldet sind.</string>
+    <string name="snips_readwise_step_2">2. Kopieren Sie das Zugriffstoken. Um es auf dieses Telefon zu bringen, schicken Sie es sich als Nachricht und kopieren es hierher.</string>
+    <string name="snips_readwise_step_3">3. Fügen Sie es oben ein und tippen Sie auf „Verbinden“. Schnipsel kommen als Highlights an, nach Folge gruppiert.</string>
+    <string name="snips_obsidian_step_1">1. Tippen Sie auf „Ordner wählen“ und suchen Sie Ihren Tresor oder einen Ordner darin aus (zum Beispiel „Podcasts“).</string>
+    <string name="snips_obsidian_step_2">2. Jede Folge bekommt eine Notiz mit all ihren Schnipseln, die bei jedem neuen Schnipsel aktualisiert wird.</string>
+    <string name="snips_obsidian_step_3">Wenn Ihr Tresor synchronisiert wird (Obsidian Sync, Syncthing), kommen die Notizen auch auf Ihre anderen Geräte.</string>
+
+    <string name="snips_edit_title">Schnipsel</string>
+    <string name="snips_edit_no_transcript">Diese Folge hat kein Transkript zum Auswählen.</string>
+    <string name="snips_edit_choosing">Abschnitt wird gewählt…</string>
+    <string name="snips_edit_help">Tippen Sie auf eine Zeile, um den Schnipsel zu verlängern oder zu kürzen.</string>
+    <string name="snips_edit_pressed">ALS SIE TIPPTEN</string>
+    <string name="snips_edit_play_chosen">Gewählte Zeilen abspielen</string>
+    <string name="snips_edit_length">%1$s lang</string>
+    <string name="snips_edit_save">Schnipsel speichern</string>
+</resources>

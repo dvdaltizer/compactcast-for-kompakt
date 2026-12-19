@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Czech: formal address (vykání, "vy") in sentences, buttons as infinitives (Smazat, Otevřít), as in Mudita's own software and CompactBible. -->
+<resources>
+    <string name="app_label">Podcasty</string>
+    <string name="app_label_old">Staré podcasty</string>
+
+    <string name="common_cancel">Zrušit</string>
+    <string name="common_done">Hotovo</string>
+    <string name="common_save">Uložit</string>
+    <string name="common_delete">Smazat</string>
+    <string name="common_remove">Odebrat</string>
+    <string name="common_undo">Vrátit</string>
+    <string name="common_add">Přidat</string>
+    <string name="common_open">Otevřít</string>
+    <string name="common_try_again">Zkusit znovu</string>
+    <string name="common_back">Zpět</string>
+    <string name="common_close">Zavřít</string>
+    <string name="common_settings">Nastavení</string>
+    <string name="common_search">Hledání</string>
+    <string name="common_play">Přehrát</string>
+    <string name="common_pause">Pozastavit</string>
+    <string name="common_resume">Pokračovat</string>
+    <string name="common_previous_page">Předchozí stránka</string>
+    <string name="common_next_page">Další stránka</string>
+    <string name="common_on">Zapnuto</string>
+    <string name="common_off">Vypnuto</string>
+</resources>

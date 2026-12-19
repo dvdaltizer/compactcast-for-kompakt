@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Snips: moments the listener saves while listening (the words said, with a title), the Snips list, the screen that
+  chooses a snip's lines, and sending snips to Notion, Readwise or Obsidian (other apps, whose names never change).
+  %1$s, %2$s are filled in by the app; another language may put them in another order but must keep them all.
+-->
+<resources>
+    <!-- The Snips list's title in its header, and the heading of Settings › Snips. Tab: one short word. -->
+    <string name="snips_title">Snips</string>
+    <!-- On the Snips list when there are none. "More" and "Snip this moment" are the player's menu and its row: use
+         the same words as there. Sentence. -->
+    <string name="snips_none">No snips. In the player, choose More › Snip this moment.</string>
+    <!-- Buttons that slide out when a snip's row is swiped left. Button: one short word each. -->
+    <string name="snips_copy">Copy</string>
+    <string name="snips_edit">Edit</string>
+    <string name="snips_send">Send</string>
+    <!-- The name Android gives the copied text. Rarely shown. One word. -->
+    <string name="snips_clip_label">Snip</string>
+    <!-- Banner after Copy. "Notes" is the phone's own notes app: use its name as the phone shows it. Sentence. -->
+    <string name="snips_copied">Copied. Paste it into Notes.</string>
+
+    <!-- Banners after saving a snip, or changing one. "Snips" is a tab's name, "More › Snips" the player's menu and
+         its row: use the same words as there. Sentence. -->
+    <string name="snips_changed">Snip changed.</string>
+    <string name="snips_snipped_tab">Snipped. It\'s in the Snips tab.</string>
+    <string name="snips_snipped_more">Snipped. It\'s in More › Snips.</string>
+    <!-- Banner after deleting a snip (with Undo). Sentence. -->
+    <string name="snips_deleted">Snip deleted.</string>
+    <!-- Banner when a snip's episode has been deleted from the phone, so it can't play. Sentence. -->
+    <string name="snips_not_downloaded">That episode isn\'t downloaded any more.</string>
+    <!-- A snip's title when it has no words to make one from. Row title. -->
+    <string name="snips_untitled">Snip</string>
+
+    <!-- Banners after Send. %1$s: Notion, Readwise or Obsidian, or a list of them ("Notion, Obsidian"). %2$s: what
+         went wrong (one of the messages below, or a service's own words). Sentence. -->
+    <string name="snips_sent_to">Sent to %1$s.</string>
+    <string name="snips_send_failed">Couldn\'t send to %1$s: %2$s</string>
+    <!-- What went wrong, when nothing more is known: fills %2$s above. One short word. -->
+    <string name="snips_send_failed_unknown">error</string>
+    <!-- "Settings › Snips" is the Settings screen and its row: use the same words as there. Sentence. -->
+    <string name="snips_connect_first">Connect Notion, Readwise or Obsidian in Settings › Snips.</string>
+    <string name="snips_connect_notion">Connect Notion in Settings › Snips.</string>
+    <string name="snips_connect_readwise">Connect Readwise in Settings › Snips.</string>
+    <string name="snips_choose_obsidian_folder">Choose an Obsidian folder in Settings › Snips.</string>
+    <string name="snips_obsidian_couldnt_create">Couldn\'t create the note in the Obsidian folder.</string>
+    <string name="snips_obsidian_couldnt_write">Couldn\'t write the note.</string>
+
+    <!-- Settings › Snips: each service's row shows this at the right once it's set up. Row value. -->
+    <string name="snips_connected">Connected</string>
+    <!-- A switch under the services' rows: send each new snip to them by itself. Row title. -->
+    <string name="snips_send_automatically">Send new snips automatically</string>
+
+    <!-- One service's screen (its name is the title). -->
+    <!-- Placeholders in the box for the key the listener pastes. "ntn_" is how a Notion secret starts: keep it. Button. -->
+    <string name="snips_paste_notion_secret">Paste secret (ntn_…)</string>
+    <string name="snips_paste_token">Paste access token</string>
+    <!-- The button beside the box. Button: one short word. -->
+    <string name="snips_connect">Connect</string>
+    <!-- Obsidian's button that opens the phone's folder picker; the second once a folder is chosen. Button. -->
+    <string name="snips_choose_folder">Choose folder</string>
+    <string name="snips_choose_other_folder">Choose a different folder</string>
+    <!-- The button at the bottom once a service is set up. Button. -->
+    <string name="snips_disconnect">Disconnect</string>
+    <!-- Lines under the box while connecting, and after. %1$s: where snips go, such as "CompactCast Snips in Reading"
+         (a Notion database and page) or a folder's name. Sentence. -->
+    <string name="snips_connecting">Connecting…</string>
+    <string name="snips_connected_to">Connected: %1$s.</string>
+    <string name="snips_connected_done">Connected.</string>
+    <string name="snips_couldnt_connect">Couldn\'t connect.</string>
+    <string name="snips_obsidian_saved_in">Snips will be saved in %1$s.</string>
+    <string name="snips_couldnt_use_folder">Couldn\'t use that folder.</string>
+    <string name="snips_readwise_refused">Readwise didn\'t accept that token.</string>
+    <string name="snips_notion_no_pages">No pages are shared with this connection yet. In Notion, open a page, choose ••• › Connections and add it, then try again.</string>
+    <!-- Banners. %1$s: Notion, Readwise or Obsidian. Sentence. -->
+    <string name="snips_tool_connected">%1$s connected.</string>
+    <string name="snips_tool_disconnected">%1$s disconnected.</string>
+    <string name="snips_obsidian_folder_chosen">Obsidian folder chosen.</string>
+    <!-- Where snips go in Notion, kept and shown later as the row's value: "CompactCast Snips in Reading". %1$s: the
+         database's name, "CompactCast Snips" (never translated: the app finds it again by that name). %2$s: the
+         Notion page it's on. Row value. -->
+    <string name="snips_notion_database_in_page">%1$s in %2$s</string>
+    <!-- Fills %2$s above when the Notion page has no name. A few words. -->
+    <string name="snips_notion_your_page">your page</string>
+    <!-- An Obsidian folder's name when the phone gives none. Row value. -->
+    <string name="snips_folder">Folder</string>
+
+    <!-- Steps on each service's screen, under this heading. Row title. -->
+    <string name="snips_how_to_connect">How to connect</string>
+    <!-- Notion's steps. "CompactCast" and "CompactCast Snips" stay as they are. "••• › Connections" is Notion's own
+         menu: use the words Notion shows in your language. "Connect" is the button above. Sentence. -->
+    <string name="snips_notion_step_1">1. On a computer, go to notion.so/profile/integrations and create a new internal integration named CompactCast. Copy its secret.</string>
+    <string name="snips_notion_step_2">2. In Notion, open the page where snips should live, choose ••• › Connections, and add CompactCast.</string>
+    <string name="snips_notion_step_3">3. To get the secret onto this phone, message it to yourself and copy it here. Paste it above and tap Connect. CompactCast makes a “CompactCast Snips” database on that page.</string>
+    <!-- Readwise's steps. "Connect" is the button above. Sentence. -->
+    <string name="snips_readwise_step_1">1. In a web browser, go to readwise.io/access_token while signed in to Readwise.</string>
+    <string name="snips_readwise_step_2">2. Copy the access token. To get it onto this phone, message it to yourself and copy it here.</string>
+    <string name="snips_readwise_step_3">3. Paste it above and tap Connect. Snips arrive as highlights, grouped by episode.</string>
+    <!-- Obsidian's steps. "Choose folder" is the button above. "Podcasts" is only an example folder name.
+         Sentence. -->
+    <string name="snips_obsidian_step_1">1. Tap Choose folder and pick your vault, or a folder inside it (for example “Podcasts”).</string>
+    <string name="snips_obsidian_step_2">2. Each episode gets one note with all its snips, updated whenever you add one.</string>
+    <string name="snips_obsidian_step_3">If your vault syncs (Obsidian Sync, Syncthing), the notes reach your other devices too.</string>
+
+    <!-- The screen that chooses which transcript lines a snip keeps. Its title in the header. Tab: one short word. -->
+    <string name="snips_edit_title">Snip</string>
+    <!-- Under the header. Sentence. -->
+    <string name="snips_edit_no_transcript">This episode has no transcript to choose from.</string>
+    <string name="snips_edit_choosing">Choosing the passage…</string>
+    <string name="snips_edit_help">Tap a line to stretch or trim the snip.</string>
+    <!-- Small capitals above the line that was playing when Snip was pressed; the time follows after " · ". Row title. -->
+    <string name="snips_edit_pressed">WHEN YOU PRESSED SNIP</string>
+    <!-- Read aloud by a screen reader for the play button at the bottom: plays the chosen lines. Never drawn. -->
+    <string name="snips_edit_play_chosen">Play the chosen lines</string>
+    <!-- At the bottom, after the snip's start time and " · ": how long it is. %1$s: a length such as "0:24". Row
+         value. -->
+    <string name="snips_edit_length">%1$s long</string>
+    <!-- The button that saves a new snip (an existing one just says Save). Button. -->
+    <string name="snips_edit_save">Save snip</string>
+</resources>

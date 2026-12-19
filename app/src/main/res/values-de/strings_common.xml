@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Anrede: förmliches „Sie“ in Sätzen, Schaltflächen im Infinitiv, wie in Muditas eigener Software. -->
+<resources>
+    <string name="app_label">Podcasts</string>
+    <string name="app_label_old">Alte Podcasts</string>
+
+    <string name="common_cancel">Abbrechen</string>
+    <string name="common_done">Fertig</string>
+    <string name="common_save">Speichern</string>
+    <string name="common_delete">Löschen</string>
+    <string name="common_remove">Entfernen</string>
+    <string name="common_undo">Rückgängig</string>
+    <string name="common_add">Hinzufügen</string>
+    <string name="common_open">Öffnen</string>
+    <string name="common_try_again">Wiederholen</string>
+    <string name="common_back">Zurück</string>
+    <string name="common_close">Schließen</string>
+    <string name="common_settings">Einstellungen</string>
+    <string name="common_search">Suche</string>
+    <string name="common_play">Abspielen</string>
+    <string name="common_pause">Pausieren</string>
+    <string name="common_resume">Fortsetzen</string>
+    <string name="common_previous_page">Vorherige Seite</string>
+    <string name="common_next_page">Nächste Seite</string>
+    <string name="common_on">An</string>
+    <string name="common_off">Aus</string>
+</resources>

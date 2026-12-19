@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_words_playback">afspelen spelen</string>
+    <string name="search_words_speed">normaal sneller langzamer tempo 1.2 1.5 2x</string>
+    <string name="search_words_skip_back">terug terugspoelen seconden springen</string>
+    <string name="search_words_skip_ahead">vooruit vooruitspoelen doorspoelen seconden springen</string>
+    <string name="search_words_smart_speed">smart speed stiltes korter pauzes</string>
+    <string name="search_words_play_next">automatisch doorspelen volgende wachtrij autoplay</string>
+    <string name="search_words_full_time">hoofdstukbalk resterend lengte tijd klok</string>
+    <string name="search_words_background_play">achtergrond batterij optimalisatie stopt vergrendeld scherm uit</string>
+
+    <string name="search_words_my_feed">feed lijst</string>
+    <string name="search_words_order">sorteren volgorde nieuwste oudste kortste per show</string>
+    <string name="search_words_per_show">limiet hoeveel aantal maximaal</string>
+    <string name="search_words_group_feed">klaar begonnen groepen groeperen</string>
+    <string name="search_words_check_new">verversen vernieuwen bijwerken controleren elk uur uren</string>
+    <string name="search_words_wifi_only">wifi mobiele data downloads</string>
+
+    <string name="search_words_display">uiterlijk weergave look</string>
+    <string name="search_words_tabs">tabbladen tabs volgorde verbergen tonen nieuw shows downloads playlists fragmenten</string>
+    <string name="search_words_look_feed">afbeeldingen plaatjes artwork lijst uiterlijk</string>
+    <string name="search_words_look_shows">afbeeldingen plaatjes artwork raster lijst uiterlijk</string>
+    <string name="search_words_player_art">afbeelding plaatje artwork cover hoes speler nu afspelen rustig</string>
+    <string name="search_words_notes_links">links web browser shownotes hyperlinks urls adressen</string>
+    <string name="search_words_new_episodes">automatisch downloaden auto vragen negeren alle shows</string>
+
+    <string name="search_words_clean_listening">dempen grove taal grof taalgebruik scheldwoorden schelden vloeken krachttermen</string>
+    <string name="search_words_hide_explicit">expliciet e filter</string>
+    <string name="search_words_gods_name">o mijn god dempen vloeken</string>
+    <string name="search_words_skip_sexual">seks</string>
+    <string name="search_words_content_summary">in deze aflevering melding waarschuwing eerste keer afspelen</string>
+    <string name="search_words_notice_autoplay">aftellen automatisch vijf</string>
+
+    <string name="search_words_ai_editing">ai kunstmatige intelligentie bewerken</string>
+    <string name="search_words_scan_setup">camera qr code sleutels instellen setup slowpixels</string>
+    <string name="search_words_ai_editor">gemini chatgpt openai google inloggen abonnement model editor</string>
+    <string name="search_words_gemini_key">google api</string>
+    <string name="search_words_transcription">groq op deze telefoon offline spraak transcript</string>
+    <string name="search_words_groq_key">api</string>
+    <string name="search_words_turbo">sneller</string>
+    <string name="search_words_skip_cuts">gemarkeerde stukken knippen sponsors promo plugs reclame advertenties intro tune</string>
+    <string name="search_words_new_shows">starten als ai bewerkt alleen hoofdstukken alleen transcript origineel</string>
+    <string name="search_words_your_instructions">prompt regels eigen</string>
+
+    <string name="search_words_snips">fragment bewaren moment citaten quotes markeringen</string>
+    <string name="search_words_snip_tool">verbinden versturen exporteren</string>
+    <string name="search_words_snips_auto_send">automatisch</string>
+
+    <string name="search_words_hidden_tabs">tabbladen uit</string>
+    <string name="search_words_about">info over</string>
+    <string name="search_words_version">update compactcast</string>
+    <string name="search_words_buy_coffee">fooi doneren donatie steunen bijdrage kofi ko-fi bedankt koffie</string>
+    <string name="search_words_export_shows">opml back-up backup opslaan abonnementen</string>
+    <string name="search_words_time_saved">minuten scheldwoorden gedempt</string>
+    <string name="search_words_report_problem">bug fout feedback hulp support crash</string>
+    <string name="search_words_welcome">intro start rondleiding</string>
+    <string name="search_words_legal">juridisch beleid licentie licenties avg gegevens contact email e-mail mail auteur ontwikkelaar maker wie</string>
+    <string name="search_words_legal_doc">juridisch document lezen</string>
+</resources>

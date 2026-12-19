@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The player (Now Playing) and what goes with it: the chapter list, the transcript, the scripture card and page, the
+  Audio, Sleep timer and More sheets, the "In this episode" card before a new episode plays, naming a speaker, and the
+  messages the player shows on the white banner. See Words.kt and docs/translating.md.
+  In the words: %1$s, %2$s are filled in by the app, in that order in English; another language may put them in
+  another order but must keep them all. Times like 1:05:20 and speeds like 1.2× are filled in by the app.
+  The screen is 480 × 800 px (E Ink): keep to the fit given for each word.
+-->
+<resources>
+
+    <!-- ============ Now Playing ============ -->
+
+    <!-- Header title of the chapter list (it takes the artwork's place), and what a screen reader says for the button
+         beside the chapter bar that opens it. Header title: one or two words. -->
+    <string name="player_chapters">Chapters</string>
+    <!-- Header title of the transcript (it takes the artwork's place), and what a screen reader says for the buttons
+         that open it (in the header of the chapter list, and in the bottom bar). Header title: one or two words. -->
+    <string name="player_transcript">Transcript</string>
+    <!-- Read by a screen reader for the button beside the chapter bar that jumps to the next chapter. Never drawn. -->
+    <string name="player_next_chapter">Next chapter</string>
+
+    <!-- A small rounded button over the artwork, at the top left, on every episode of a Christian show that has
+         scripture read in it: opens the list of the Bible passages read in the episode (or, while one is being read,
+         brings that one back). Plural in sense: "the passages". Button: two or three short words. -->
+    <string name="player_show_scripture">Show scripture</string>
+    <!-- A small rounded button over the artwork, at the bottom right, while the show's theme song, intro or outro
+         plays: jumps past it. Button: two or three short words. -->
+    <string name="player_skip_theme">Skip theme</string>
+    <string name="player_skip_intro">Skip intro</string>
+    <string name="player_skip_outro">Skip outro</string>
+
+    <!-- Banner after the listener makes this show's Bible readings a full page (Scripture mode) or a small card again.
+         Sentence. -->
+    <string name="player_scripture_mode_on">Scripture mode on for this show.</string>
+    <string name="player_scripture_mode_off">Scripture mode off for this show.</string>
+
+    <!-- Read by a screen reader for the −15 and +30 buttons: %1$s is the number of seconds the button jumps back or
+         ahead (set in Settings). Never drawn. -->
+    <plurals name="player_back_seconds">
+        <item quantity="one">Back %1$s second</item>
+        <item quantity="other">Back %1$s seconds</item>
+    </plurals>
+    <plurals name="player_forward_seconds">
+        <item quantity="one">Forward %1$s second</item>
+        <item quantity="other">Forward %1$s seconds</item>
+    </plurals>
+
+    <!-- The four buttons along the bottom of the player are icons; these are what a screen reader says for them.
+         Never drawn. -->
+    <string name="player_audio_settings">Audio settings</string>
+    <!-- Read by a screen reader as the Audio settings button's state: %1$s is the speed, like 1.2×. -->
+    <string name="player_speed_value">Speed %1$s</string>
+    <!-- The Sleep timer button (read by a screen reader) and the title of the Sleep timer sheet (drawn, bold).
+         Sheet title: two or three short words. -->
+    <string name="player_sleep_timer">Sleep timer</string>
+    <string name="player_more_options">More options</string>
+
+    <!-- Under the sleep timer's icon in the bottom bar while it runs: how long until it stops playing. Very tight:
+         about four characters, under an icon a quarter of the screen wide. Also read by a screen reader. -->
+    <!-- %1$s minutes left, as short as can be: "5m". -->
+    <plurals name="player_sleep_short_minutes">
+        <item quantity="one">%1$sm</item>
+        <item quantity="other">%1$sm</item>
+    </plurals>
+    <!-- Stops at the end of this chapter: a short form of "chapter". -->
+    <string name="player_sleep_short_chapter">ch.</string>
+    <!-- Stops at the end of this episode: a short form of "episode". -->
+    <string name="player_sleep_short_episode">ep.</string>
+
+    <!-- A line under the chapter bar for a while after the player jumped over a cut, like "Skipped sponsor · 1:20":
+         %1$s is the name of what was skipped (one of the cut names below, or a sponsor's or chapter's name; the app
+         makes its first letter small), %2$s how long it was. Sentence, one line (it's cut off with … if longer). -->
+    <string name="player_skipped_line">Skipped %1$s · %2$s</string>
+    <!-- After that line, and on the banner and on a cut in the transcript: plays the skipped stretch after all.
+         Button: two or three short words. -->
+    <string name="player_play_anyway">Play anyway</string>
+    <!-- Banner when a jump lands inside a cut and the player goes past it, like "Skipped intro.": %1$s is the name of
+         what was skipped (the app makes its first letter small). Sentence. -->
+    <string name="player_skipped">Skipped %1$s.</string>
+
+    <!-- Names of stretches the player skips that aren't the AI's cuts, shown in "Skipped %1$s" and on the transcript's
+         cut blocks. All lower case here: the app makes the first letter capital where it starts a line. Row title:
+         a few words. -->
+    <!-- The first seconds of every episode, skipped by the show's setting. -->
+    <string name="player_cut_intro">intro</string>
+    <!-- The last seconds of every episode, skipped by the show's setting. -->
+    <string name="player_cut_outro">outro</string>
+    <!-- A sexual scene or talk, skipped by Clean listening. -->
+    <string name="player_cut_sexual">sexual content</string>
+    <!-- A chapter the listener switched off: %1$s is the chapter's title, in quotation marks. -->
+    <string name="player_cut_chapter">chapter “%1$s”</string>
+
+    <!-- ============ The chapter list ============ -->
+
+    <!-- Read by a screen reader as a chapter row's state. Never drawn. -->
+    <string name="player_chapter_current">Current chapter</string>
+    <!-- Read by a screen reader as the state of a chapter or transcript passage before the one playing. Never drawn. -->
+    <string name="player_already_heard">Already heard</string>
+    <string name="player_chapter_upcoming">Upcoming chapter</string>
+    <!-- Read by a screen reader as what tapping a chapter row does ("Double-tap to Play chapter"). Never drawn. -->
+    <string name="player_play_chapter">Play chapter</string>
+    <!-- Read by a screen reader for the check box at the left of a chapter row: unchecked, the chapter is skipped.
+         Never drawn. -->
+    <string name="player_include_chapter">Include chapter</string>
+    <!-- Under a chapter's title: the Bible passages read in it. %1$s is a list of references, like
+         "Acts 28:1–6, John 3:16". One line, cut off with … if longer. -->
+    <string name="player_reads">Reads %1$s</string>
+
+    <!-- ============ Scripture (Christian shows' Bible readings) ============ -->
+
+    <!-- Title of the list of every Bible passage read in the episode. Row title: one line, beside a close button. -->
+    <string name="player_scripture_in_episode">Scripture in this episode</string>
+    <!-- Beside a passage in that list, after its time and its translation ("12:30 · ESV · 4 verses"): how many verses
+         it has. Shown only for two or more. Row value: a few words. -->
+    <plurals name="player_verses">
+        <item quantity="one">%1$s verse</item>
+        <item quantity="other">%1$s verses</item>
+    </plurals>
+    <!-- Read by a screen reader for the ˄ button on the scripture card: makes this show's readings a full page.
+         Never drawn. -->
+    <string name="player_scripture_mode">Scripture mode</string>
+    <!-- Read by a screen reader for the × on the scripture card and page. Never drawn. -->
+    <string name="player_close_scripture">Close scripture</string>
+    <!-- Under a verse that runs over several squares or pages: %1$s is the one shown, %2$s how many there are
+         ("2 of 3"). Very short, at the side of the card. -->
+    <string name="player_page_of">%1$s of %2$s</string>
+    <!-- The rounded button under the scripture: keeps the page on screen while the reading goes on. Button: one or two
+         short words. -->
+    <string name="player_hold_page">Hold page</string>
+    <!-- The same button once a page is held: goes back to following the reading. Also in the transcript's header and on a
+         page of reading mode, once the listener has turned away from what's being said. Button: one short word. -->
+    <string name="player_follow">Follow</string>
+
+    <!-- ============ The transcript ============ -->
+
+    <!-- The iPhone's transcript only (its words come from here); the Kompakt's shows Follow instead, since 1.0.68.
+         In the transcript's header, at the right: stops the transcript following playback, so the listener can turn
+         its pages freely; then it goes back to following. Header button: two short words at most. -->
+    <string name="player_read_freely">Read freely</string>
+    <string name="player_resume_follow">Resume follow</string>
+    <!-- Read by a screen reader as that button's state. Never drawn. -->
+    <string name="player_following_playback">Following playback</string>
+    <string name="player_reading">Reading</string>
+    <!-- Read by a screen reader for the open book at the right of the transcript's header: gives the words the whole
+         screen, in pages that turn by themselves as they're said. Two or three words. Never drawn. -->
+    <string name="player_reading_mode">Reading mode</string>
+    <!-- Read by a screen reader as what a tap on a page of reading mode does. Never drawn. -->
+    <string name="player_leave_reading_mode">Leave reading mode</string>
+    <!-- Banner the first time reading mode opens: a swipe turns its pages, a tap goes back to the transcript and the
+         player's buttons, and holding a sentence chooses it, to highlight and save or to copy. Three very short sentences. -->
+    <string name="player_reading_mode_hint">Swipe to turn the page. Tap to go back. Hold a sentence to save it.</string>
+    <!-- On a bar over the foot of a reading mode page, once a sentence is held: marks it and saves it to Snips. Beside
+         Copy, after an icon: one word. -->
+    <string name="player_highlight">Highlight</string>
+    <!-- Read by a screen reader as a passage's state. Never drawn. -->
+    <string name="player_passage_current">Current passage</string>
+    <string name="player_passage_upcoming">Upcoming passage</string>
+    <!-- Read by a screen reader as what tapping a passage does: %1$s is the passage's time, like 12:30. Never drawn. -->
+    <string name="player_play_from">Play from %1$s</string>
+    <!-- Read by a screen reader as what holding a passage does: name whoever is speaking in it. Never drawn. -->
+    <string name="player_rename_speaker">Rename speaker</string>
+    <!-- On a cut in the transcript, under Play anyway: stops cutting this stretch. Button: a few words, one line. -->
+    <string name="player_keep_section">Keep this section</string>
+
+    <!-- ============ Naming a speaker ============ -->
+
+    <!-- The header title when the speaker isn't found. Header title: one word. -->
+    <string name="player_speaker">Speaker</string>
+    <!-- A speaker with no name yet, in the transcript (above what they say) and as the header and the empty box when
+         naming them: %1$s is their number, counted from 1 in the order they first speak. Row title: a few words. -->
+    <string name="player_speaker_number">Speaker %1$s</string>
+    <!-- Under the box: the first thing this speaker says (%1$s), in quotation marks, so the listener can tell who it is.
+         Use your language's quotation marks. -->
+    <string name="player_speaker_quote">“%1$s”</string>
+
+    <!-- ============ The Audio sheet ============ -->
+
+    <!-- Title of the Audio sheet, with three speed tabs beside it. Sheet title: one short word. -->
+    <string name="player_audio">Audio</string>
+    <!-- Speed 1×: as a tab beside the title, and as the value between − and +. Tab: one short word. -->
+    <string name="player_speed_normal">Normal</string>
+    <!-- A row with − and + keys and the speed between them. Row title: one short word. -->
+    <string name="player_speed">Speed</string>
+    <!-- Read by a screen reader for the − and + keys of the speed row. Never drawn. -->
+    <string name="player_slower">Slower</string>
+    <string name="player_faster">Faster</string>
+    <!-- A switch row: shortens silences while playing (the name of the feature, as in Overcast). Row title, with a
+         row value under it. -->
+    <string name="player_smart_speed">Smart Speed</string>
+    <string name="player_smart_speed_detail">Shorter silences</string>
+    <!-- A switch row: makes voices louder and more even, for a quiet speaker (the name of the feature, as in
+         Overcast; keep it in English). Row title, with a row value under it. -->
+    <string name="player_voice_boost">Voice Boost</string>
+    <string name="player_voice_boost_detail">Louder, more even voices</string>
+    <!-- A switch row: jumps over the cuts the AI marked (sponsors, music and the like). Row title, with a row value
+         under it. -->
+    <string name="player_skip_cuts">Skip cuts</string>
+    <string name="player_skip_cuts_detail">Skips marked sections</string>
+    <!-- The key to the patterns cuts are drawn with in the chapter bar: stripes for sponsors and plugs, a zigzag for
+         music, dots for the rest. Three on one line, each beside its pattern: one short word each. -->
+    <string name="player_cut_key_sponsors">Sponsors</string>
+    <string name="player_cut_key_music">Music</string>
+    <string name="player_cut_key_other">Other</string>
+    <!-- A switch row: this show keeps a speed of its own. Row title, with a row value under it. -->
+    <string name="player_custom_speed">Custom for this podcast</string>
+    <string name="player_custom_speed_detail">Speed just for this show</string>
+    <!-- Banner after that switch is turned on or off: %1$s is the show's name. Sentence. -->
+    <string name="player_custom_speed_on">%1$s keeps its own speed.</string>
+    <string name="player_custom_speed_off">%1$s uses your usual speed.</string>
+
+    <!-- The Headphones row: its title, and under it the headset's name and whether it's connected
+         ("AirPods · Connected"). Row title; the state is a row value. -->
+    <string name="player_headphones">Headphones</string>
+    <string name="player_headphones_connected">Connected</string>
+    <string name="player_headphones_not_connected">Not connected</string>
+    <!-- Under Headphones when the phone has no Bluetooth headphones paired. Row value. -->
+    <string name="player_headphones_none_paired">None paired</string>
+    <!-- Under Headphones when more than one is paired: %1$s is how many. Row value. -->
+    <plurals name="player_headphones_paired">
+        <item quantity="one">%1$s paired</item>
+        <item quantity="other">%1$s paired</item>
+    </plurals>
+    <!-- Under a small square button at the right of the Headphones row, which opens the phone's own Bluetooth page.
+         Very tight: one short word, under a square 36 dp wide. -->
+    <string name="player_headphones_manage">Manage</string>
+    <string name="player_headphones_pair">Pair</string>
+    <string name="player_headphones_connect">Connect</string>
+    <!-- What a screen reader says for that button. Never drawn. -->
+    <string name="player_headphones_manage_description">Manage headphones</string>
+    <string name="player_headphones_pair_description">Pair headphones</string>
+    <string name="player_headphones_connect_description">Connect headphones</string>
+
+    <!-- ============ The Sleep timer sheet ============ -->
+
+    <!-- The first row while a timer runs: %1$s is the time left, like 12:30. Row title. -->
+    <string name="player_sleep_stopping_in">Stopping in %1$s</string>
+    <!-- Choices: stop playing after this long. Row title. -->
+    <plurals name="player_sleep_in_minutes">
+        <item quantity="one">In %1$s minute</item>
+        <item quantity="other">In %1$s minutes</item>
+    </plurals>
+    <string name="player_sleep_in_hour">In 1 hour</string>
+    <string name="player_sleep_after_chapter">Stop after this chapter</string>
+    <string name="player_sleep_after_episode">Stop after this episode</string>
+    <string name="player_sleep_turn_off">Turn off timer</string>
+    <!-- Banners after a choice. Sentence. -->
+    <plurals name="player_sleep_stopping_minutes">
+        <item quantity="one">Stopping in %1$s minute.</item>
+        <item quantity="other">Stopping in %1$s minutes.</item>
+    </plurals>
+    <string name="player_sleep_chapter_set">Stopping at the end of this chapter.</string>
+    <string name="player_sleep_episode_set">Stopping at the end of this episode.</string>
+    <string name="player_sleep_off">Sleep timer off.</string>
+
+    <!-- ============ The More sheet ============ -->
+
+    <!-- Rows of the More sheet. Row title: a few words, one line. -->
+    <!-- Saves the last few moments, with their words, as a snip. -->
+    <string name="player_snip_moment">Snip this moment</string>
+    <!-- Every Bible passage read in this episode: %1$s is how many. -->
+    <string name="player_scripture_count">Scripture (%1$s)</string>
+    <!-- The listener's snips: %1$s is how many. -->
+    <string name="player_snips_count">Snips (%1$s)</string>
+    <!-- A switch row: muting swearing (and more) for this episode. The name of the feature, as in Settings. -->
+    <string name="player_clean_listening">Clean listening</string>
+    <!-- Under Clean listening in the More sheet: the switch is for this episode only. Row value. -->
+    <string name="player_this_episode">This episode</string>
+    <!-- Shown once the listener has switched chapters off: switches them all back on. -->
+    <string name="player_all_chapters_on_action">Turn all chapters on</string>
+    <!-- Banner after that. Sentence. -->
+    <string name="player_all_chapters_on">All chapters on.</string>
+    <!-- Opens the episode's own page (its show notes, its cuts and the rest). -->
+    <string name="player_episode_details">Notes, cuts and details</string>
+    <string name="player_go_to_show">Go to show</string>
+    <!-- Opens the settings of this episode's show. -->
+    <string name="player_show_settings">Show settings</string>
+    <string name="player_mark_played">Mark played</string>
+    <string name="player_stop_playing">Stop playing</string>
+
+    <!-- ============ "In this episode" (before a new episode first plays) ============ -->
+
+    <!-- Title of the card. Sheet title: a few words. -->
+    <string name="player_in_this_episode">In this episode</string>
+    <!-- Under what's found, on episodes whose words aren't timed one by one. Sentence. -->
+    <string name="player_muting_less_exact">Muting may be less exact on this episode.</string>
+    <!-- Counts down before the episode plays by itself: %1$s seconds left. Sentence, one line. -->
+    <plurals name="player_playing_in_seconds">
+        <item quantity="one">Playing in %1$s second</item>
+        <item quantity="other">Playing in %1$s seconds</item>
+    </plurals>
+    <!-- A button while it counts down: plays at once. Button, half the screen wide. -->
+    <string name="player_play_now">Play now</string>
+
+    <!-- Three rows of what an episode holds, as on the "In this episode" card and an episode's page, each a title with
+         what was found under it. Row titles: a few words. -->
+    <string name="player_content_language">Language</string>
+    <string name="player_content_gods_name">God\'s name in vain</string>
+    <string name="player_content_sexual">Sexual content</string>
+    <!-- Under any of the three: nothing of the kind is in the episode. Row value. -->
+    <string name="player_content_none">None found</string>
+    <!-- Under Language: %1$s is how many swear words, %2$s a few of them, censored, each with how often
+         ("f**k 3, s**t 2, …"). Sentence, can wrap. -->
+    <plurals name="player_content_swear_words">
+        <item quantity="one">%1$s swear word: %2$s</item>
+        <item quantity="other">%1$s swear words: %2$s</item>
+    </plurals>
+    <!-- Under God's name in vain: said once. Row value. -->
+    <string name="player_content_once">Once</string>
+    <!-- Under God's name in vain: said %1$s times (two or more). Row value. -->
+    <plurals name="player_content_times">
+        <item quantity="one">%1$s time</item>
+        <item quantity="other">%1$s times</item>
+    </plurals>
+    <!-- Under Sexual content: no AI has edited the episode, so nothing looked for it. Sentence. -->
+    <string name="player_content_not_checked_no_ai">Not checked: no AI edit</string>
+    <!-- Under Sexual content: the episode was edited by an older CompactCast that didn't look for it. Sentence. -->
+    <string name="player_content_not_checked_old">Not checked: edited before CompactCast looked for it</string>
+    <!-- Under Sexual content: %1$s is how many moments; the app adds how long they last in all ("2 moments · 3 min").
+         Row value. -->
+    <plurals name="player_content_moments">
+        <item quantity="one">%1$s moment</item>
+        <item quantity="other">%1$s moments</item>
+    </plurals>
+
+    <!-- Under the Clean listening switch on the "In this episode" card: what it does with the listener's settings now.
+         The first one or the second, then the third after " · " when it's on ("Mutes swearing · skips sexual
+         content"). Row value, can wrap. -->
+    <string name="player_clean_mutes_swearing">Mutes swearing</string>
+    <string name="player_clean_mutes_swearing_gods_name">Mutes swearing and God\'s name in vain</string>
+    <!-- Follows one of the two above after " · ", so it starts with a small letter in English. -->
+    <string name="player_clean_skips_sexual">skips sexual content</string>
+
+    <!-- ============ Banners from the player ============ -->
+
+    <!-- Playing from the web failed and the episode isn't downloaded yet. Sentence. -->
+    <string name="player_error_stream">Couldn\'t stream this episode. Play it again once it has downloaded.</string>
+    <!-- Playing a downloaded episode failed. Sentence. -->
+    <string name="player_error_play">Couldn\'t play this episode.</string>
+    <!-- When an episode ends and the next one starts (or waits, paused): %1$s is the next episode's title. Sentence. -->
+    <string name="player_playing_next">Playing next: %1$s</string>
+    <string name="player_up_next">Up next: %1$s</string>
+    <!-- When an episode ends and there's nothing to play next. Sentence. -->
+    <string name="player_finished">Finished.</string>
+</resources>

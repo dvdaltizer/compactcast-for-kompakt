@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Português europeu, tratamento por «tu», botões no infinitivo. -->
+<resources>
+    <string name="app_label">Podcasts</string>
+    <string name="app_label_old">Antigo Podcasts</string>
+
+    <string name="common_cancel">Cancelar</string>
+    <string name="common_done">Concluir</string>
+    <string name="common_save">Guardar</string>
+    <string name="common_delete">Eliminar</string>
+    <string name="common_remove">Remover</string>
+    <string name="common_undo">Desfazer</string>
+    <string name="common_add">Adicionar</string>
+    <string name="common_open">Abrir</string>
+    <string name="common_try_again">Tentar de novo</string>
+    <string name="common_back">Voltar</string>
+    <string name="common_close">Fechar</string>
+    <string name="common_settings">Definições</string>
+    <string name="common_search">Pesquisar</string>
+    <string name="common_play">Reproduzir</string>
+    <string name="common_pause">Pausar</string>
+    <string name="common_resume">Retomar</string>
+    <string name="common_previous_page">Página anterior</string>
+    <string name="common_next_page">Página seguinte</string>
+    <string name="common_on">Ligado</string>
+    <string name="common_off">Desligado</string>
+</resources>

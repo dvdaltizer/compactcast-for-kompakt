@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="player_chapters">Hoofdstukken</string>
+    <string name="player_transcript">Transcript</string>
+    <string name="player_next_chapter">Volgend hoofdstuk</string>
+
+    <string name="player_show_scripture">Bijbelteksten tonen</string>
+    <string name="player_skip_theme">Tune overslaan</string>
+    <string name="player_skip_intro">Intro overslaan</string>
+    <string name="player_skip_outro">Outro overslaan</string>
+
+    <string name="player_scripture_mode_on">Bijbelmodus aan voor deze show.</string>
+    <string name="player_scripture_mode_off">Bijbelmodus uit voor deze show.</string>
+
+    <plurals name="player_back_seconds">
+        <item quantity="one">%1$s seconde terug</item>
+        <item quantity="other">%1$s seconden terug</item>
+    </plurals>
+    <plurals name="player_forward_seconds">
+        <item quantity="one">%1$s seconde vooruit</item>
+        <item quantity="other">%1$s seconden vooruit</item>
+    </plurals>
+
+    <string name="player_audio_settings">Audio-instellingen</string>
+    <string name="player_speed_value">Snelheid %1$s</string>
+    <string name="player_sleep_timer">Slaaptimer</string>
+    <string name="player_more_options">Meer opties</string>
+
+    <plurals name="player_sleep_short_minutes">
+        <item quantity="one">%1$sm</item>
+        <item quantity="other">%1$sm</item>
+    </plurals>
+    <string name="player_sleep_short_chapter">hfst.</string>
+    <string name="player_sleep_short_episode">afl.</string>
+
+    <string name="player_skipped_line">Overgeslagen: %1$s · %2$s</string>
+    <string name="player_play_anyway">Toch afspelen</string>
+    <string name="player_skipped">Overgeslagen: %1$s.</string>
+
+    <string name="player_cut_intro">intro</string>
+    <string name="player_cut_outro">outro</string>
+    <string name="player_cut_sexual">seksuele inhoud</string>
+    <string name="player_cut_chapter">hoofdstuk “%1$s”</string>
+
+    <string name="player_chapter_current">Huidig hoofdstuk</string>
+    <string name="player_already_heard">Al gehoord</string>
+    <string name="player_chapter_upcoming">Komend hoofdstuk</string>
+    <string name="player_play_chapter">Hoofdstuk afspelen</string>
+    <string name="player_include_chapter">Hoofdstuk meenemen</string>
+    <string name="player_reads">Leest %1$s</string>
+
+    <string name="player_scripture_in_episode">Gelezen uit de Bijbel</string>
+    <plurals name="player_verses">
+        <item quantity="one">%1$s vers</item>
+        <item quantity="other">%1$s verzen</item>
+    </plurals>
+    <string name="player_scripture_mode">Bijbelmodus</string>
+    <string name="player_close_scripture">Bijbeltekst sluiten</string>
+    <string name="player_page_of">%1$s van %2$s</string>
+    <string name="player_hold_page">Vasthouden</string>
+    <string name="player_follow">Volgen</string>
+
+    <string name="player_read_freely">Vrij lezen</string>
+    <string name="player_resume_follow">Weer volgen</string>
+    <string name="player_following_playback">Volgt het afspelen</string>
+    <string name="player_reading">Vrij lezen</string>
+    <string name="player_reading_mode">Leesmodus</string>
+    <string name="player_leave_reading_mode">Leesmodus verlaten</string>
+    <string name="player_reading_mode_hint">Veeg om te bladeren. Tik om terug te gaan. Houd een zin ingedrukt om die te bewaren.</string>
+    <string name="player_highlight">Markeren</string>
+    <string name="player_passage_current">Huidige passage</string>
+    <string name="player_passage_upcoming">Komende passage</string>
+    <string name="player_play_from">Afspelen vanaf %1$s</string>
+    <string name="player_rename_speaker">Spreker hernoemen</string>
+    <string name="player_keep_section">Dit stuk houden</string>
+
+    <string name="player_speaker">Spreker</string>
+    <string name="player_speaker_number">Spreker %1$s</string>
+    <string name="player_speaker_quote">“%1$s”</string>
+
+    <string name="player_audio">Audio</string>
+    <string name="player_speed_normal">Normaal</string>
+    <string name="player_speed">Snelheid</string>
+    <string name="player_slower">Langzamer</string>
+    <string name="player_faster">Sneller</string>
+    <string name="player_smart_speed">Slimme snelheid</string>
+    <string name="player_smart_speed_detail">Kortere stiltes</string>
+    <string name="player_voice_boost">Voice Boost</string>
+    <string name="player_voice_boost_detail">Luidere, gelijkmatigere stemmen</string>
+    <string name="player_skip_cuts">Stukken overslaan</string>
+    <string name="player_skip_cuts_detail">Slaat gemarkeerde stukken over</string>
+    <string name="player_cut_key_sponsors">Sponsors</string>
+    <string name="player_cut_key_music">Muziek</string>
+    <string name="player_cut_key_other">Overig</string>
+    <string name="player_custom_speed">Apart voor deze podcast</string>
+    <string name="player_custom_speed_detail">Snelheid alleen voor deze show</string>
+    <string name="player_custom_speed_on">%1$s houdt een eigen snelheid.</string>
+    <string name="player_custom_speed_off">%1$s gebruikt je standaardsnelheid.</string>
+
+    <string name="player_headphones">Koptelefoon</string>
+    <string name="player_headphones_connected">Verbonden</string>
+    <string name="player_headphones_not_connected">Niet verbonden</string>
+    <string name="player_headphones_none_paired">Geen gekoppeld</string>
+    <plurals name="player_headphones_paired">
+        <item quantity="one">%1$s gekoppeld</item>
+        <item quantity="other">%1$s gekoppeld</item>
+    </plurals>
+    <string name="player_headphones_manage">Beheren</string>
+    <string name="player_headphones_pair">Koppelen</string>
+    <string name="player_headphones_connect">Verbinden</string>
+    <string name="player_headphones_manage_description">Koptelefoon beheren</string>
+    <string name="player_headphones_pair_description">Koptelefoon koppelen</string>
+    <string name="player_headphones_connect_description">Koptelefoon verbinden</string>
+
+    <string name="player_sleep_stopping_in">Stopt over %1$s</string>
+    <plurals name="player_sleep_in_minutes">
+        <item quantity="one">Over %1$s minuut</item>
+        <item quantity="other">Over %1$s minuten</item>
+    </plurals>
+    <string name="player_sleep_in_hour">Over 1 uur</string>
+    <string name="player_sleep_after_chapter">Stoppen na dit hoofdstuk</string>
+    <string name="player_sleep_after_episode">Stoppen na deze aflevering</string>
+    <string name="player_sleep_turn_off">Timer uitzetten</string>
+    <plurals name="player_sleep_stopping_minutes">
+        <item quantity="one">Stopt over %1$s minuut.</item>
+        <item quantity="other">Stopt over %1$s minuten.</item>
+    </plurals>
+    <string name="player_sleep_chapter_set">Stopt aan het einde van dit hoofdstuk.</string>
+    <string name="player_sleep_episode_set">Stopt aan het einde van deze aflevering.</string>
+    <string name="player_sleep_off">Slaaptimer uit.</string>
+
+    <string name="player_snip_moment">Fragment bewaren</string>
+    <string name="player_scripture_count">Bijbelteksten (%1$s)</string>
+    <string name="player_snips_count">Fragmenten (%1$s)</string>
+    <string name="player_clean_listening">Nette taal</string>
+    <string name="player_this_episode">Deze aflevering</string>
+    <string name="player_all_chapters_on_action">Alle hoofdstukken aanzetten</string>
+    <string name="player_all_chapters_on">Alle hoofdstukken aan.</string>
+    <string name="player_episode_details">Shownotes, knippen en details</string>
+    <string name="player_go_to_show">Naar de show</string>
+    <string name="player_show_settings">Showinstellingen</string>
+    <string name="player_mark_played">Markeren als afgespeeld</string>
+    <string name="player_stop_playing">Stoppen met afspelen</string>
+
+    <string name="player_in_this_episode">In deze aflevering</string>
+    <string name="player_muting_less_exact">Het dempen kan bij deze aflevering minder precies zijn.</string>
+    <plurals name="player_playing_in_seconds">
+        <item quantity="one">Begint over %1$s seconde</item>
+        <item quantity="other">Begint over %1$s seconden</item>
+    </plurals>
+    <string name="player_play_now">Nu afspelen</string>
+
+    <string name="player_content_language">Grof taalgebruik</string>
+    <string name="player_content_gods_name">Misbruik van Gods naam</string>
+    <string name="player_content_sexual">Seksuele inhoud</string>
+    <string name="player_content_none">Niets gevonden</string>
+    <plurals name="player_content_swear_words">
+        <item quantity="one">%1$s scheldwoord: %2$s</item>
+        <item quantity="other">%1$s scheldwoorden: %2$s</item>
+    </plurals>
+    <string name="player_content_once">Eén keer</string>
+    <plurals name="player_content_times">
+        <item quantity="one">%1$s keer</item>
+        <item quantity="other">%1$s keer</item>
+    </plurals>
+    <string name="player_content_not_checked_no_ai">Niet gecontroleerd: geen AI-bewerking</string>
+    <string name="player_content_not_checked_old">Niet gecontroleerd: oudere bewerking</string>
+    <plurals name="player_content_moments">
+        <item quantity="one">%1$s moment</item>
+        <item quantity="other">%1$s momenten</item>
+    </plurals>
+
+    <string name="player_clean_mutes_swearing">Dempt grove taal</string>
+    <string name="player_clean_mutes_swearing_gods_name">Dempt grove taal en misbruik van Gods naam</string>
+    <string name="player_clean_skips_sexual">slaat seksuele inhoud over</string>
+
+    <string name="player_error_stream">Deze aflevering kon niet worden gestreamd. Speel hem opnieuw af als de download klaar is.</string>
+    <string name="player_error_play">Deze aflevering kon niet worden afgespeeld.</string>
+    <string name="player_playing_next">Speelt nu: %1$s</string>
+    <string name="player_up_next">Hierna: %1$s</string>
+    <string name="player_finished">Afgelopen.</string>
+</resources>

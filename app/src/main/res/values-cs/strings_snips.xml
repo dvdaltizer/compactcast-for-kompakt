@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="snips_title">Úryvky</string>
+    <string name="snips_none">Žádné úryvky. V přehrávači zvolte Další možnosti › Uložit úryvek.</string>
+    <string name="snips_copy">Kopírovat</string>
+    <string name="snips_edit">Upravit</string>
+    <string name="snips_send">Odeslat</string>
+    <string name="snips_clip_label">Úryvek</string>
+    <string name="snips_copied">Zkopírováno. Vložte ho do aplikace Poznámky.</string>
+
+    <string name="snips_changed">Úryvek změněn.</string>
+    <string name="snips_snipped_tab">Uloženo. Najdete ho na kartě Úryvky.</string>
+    <string name="snips_snipped_more">Uloženo. Najdete ho v nabídce Další možnosti › Úryvky.</string>
+    <string name="snips_deleted">Úryvek smazán.</string>
+    <string name="snips_not_downloaded">Tato epizoda už není stažená.</string>
+    <string name="snips_untitled">Úryvek</string>
+
+    <string name="snips_sent_to">Odesláno do %1$s.</string>
+    <string name="snips_send_failed">Odeslání do %1$s se nezdařilo: %2$s</string>
+    <string name="snips_send_failed_unknown">chyba</string>
+    <string name="snips_connect_first">Připojte Notion, Readwise nebo Obsidian v Nastavení › Úryvky.</string>
+    <string name="snips_connect_notion">Připojte Notion v Nastavení › Úryvky.</string>
+    <string name="snips_connect_readwise">Připojte Readwise v Nastavení › Úryvky.</string>
+    <string name="snips_choose_obsidian_folder">Vyberte složku Obsidian v Nastavení › Úryvky.</string>
+    <string name="snips_obsidian_couldnt_create">Poznámku ve složce Obsidian se nepodařilo vytvořit.</string>
+    <string name="snips_obsidian_couldnt_write">Poznámku se nepodařilo zapsat.</string>
+
+    <string name="snips_connected">Připojeno</string>
+    <string name="snips_send_automatically">Odesílat úryvky automaticky</string>
+
+    <string name="snips_paste_notion_secret">Vložte tajný klíč (ntn_…)</string>
+    <string name="snips_paste_token">Vložte přístupový token</string>
+    <string name="snips_connect">Připojit</string>
+    <string name="snips_choose_folder">Vybrat složku</string>
+    <string name="snips_choose_other_folder">Vybrat jinou složku</string>
+    <string name="snips_disconnect">Odpojit</string>
+    <string name="snips_connecting">Připojuje se…</string>
+    <string name="snips_connected_to">Připojeno: %1$s.</string>
+    <string name="snips_connected_done">Připojeno.</string>
+    <string name="snips_couldnt_connect">Připojení se nezdařilo.</string>
+    <string name="snips_obsidian_saved_in">Úryvky se budou ukládat do složky %1$s.</string>
+    <string name="snips_couldnt_use_folder">Tuto složku nelze použít.</string>
+    <string name="snips_readwise_refused">Readwise tento token nepřijal.</string>
+    <string name="snips_notion_no_pages">S tímto připojením zatím není sdílená žádná stránka. V Notionu otevřete stránku, zvolte ••• › Connections, přidejte ho a zkuste to znovu.</string>
+    <string name="snips_tool_connected">Připojeno: %1$s.</string>
+    <string name="snips_tool_disconnected">Odpojeno: %1$s.</string>
+    <string name="snips_obsidian_folder_chosen">Složka Obsidian vybrána.</string>
+    <string name="snips_notion_database_in_page">%1$s (%2$s)</string>
+    <string name="snips_notion_your_page">vaše stránka</string>
+    <string name="snips_folder">Složka</string>
+
+    <string name="snips_how_to_connect">Jak připojit</string>
+    <string name="snips_notion_step_1">1. Na počítači otevřete notion.so/profile/integrations a vytvořte novou interní integraci s názvem CompactCast. Zkopírujte její tajný klíč.</string>
+    <string name="snips_notion_step_2">2. V Notionu otevřete stránku, kde mají úryvky být, zvolte ••• › Connections a přidejte CompactCast.</string>
+    <string name="snips_notion_step_3">3. Tajný klíč do telefonu dostanete tak, že si ho pošlete zprávou a zkopírujete sem. Vložte ho výše a klepněte na Připojit. CompactCast na té stránce vytvoří databázi „CompactCast Snips“.</string>
+    <string name="snips_readwise_step_1">1. Přihlaste se do Readwise a ve webovém prohlížeči otevřete readwise.io/access_token.</string>
+    <string name="snips_readwise_step_2">2. Zkopírujte přístupový token. Do telefonu ho dostanete tak, že si ho pošlete zprávou a zkopírujete sem.</string>
+    <string name="snips_readwise_step_3">3. Vložte ho výše a klepněte na Připojit. Úryvky dorazí jako zvýraznění, seskupené podle epizod.</string>
+    <string name="snips_obsidian_step_1">1. Klepněte na Vybrat složku a zvolte svůj trezor nebo složku v něm (například „Podcasty“).</string>
+    <string name="snips_obsidian_step_2">2. Každá epizoda dostane jednu poznámku se všemi svými úryvky. Aktualizuje se s každým novým.</string>
+    <string name="snips_obsidian_step_3">Pokud se váš trezor synchronizuje (Obsidian Sync, Syncthing), poznámky se dostanou i do vašich dalších zařízení.</string>
+
+    <string name="snips_edit_title">Úryvek</string>
+    <string name="snips_edit_no_transcript">Tato epizoda nemá přepis, ze kterého by šlo vybírat.</string>
+    <string name="snips_edit_choosing">Vybírá se pasáž…</string>
+    <string name="snips_edit_help">Klepnutím na řádek úryvek prodloužíte nebo zkrátíte.</string>
+    <string name="snips_edit_pressed">PŘI ULOŽENÍ ÚRYVKU</string>
+    <string name="snips_edit_play_chosen">Přehrát vybrané řádky</string>
+    <string name="snips_edit_length">délka %1$s</string>
+    <string name="snips_edit_save">Uložit úryvek</string>
+</resources>

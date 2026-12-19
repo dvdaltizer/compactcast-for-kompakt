@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notification icon: CompactCast's broadcast sign on its own (the status bar uses only its shape). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="1.9" android:scaleY="1.9">
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="4.2" android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M61.28,43.89 A9.5,9.5 0 0 1 61.28,56.11 M46.72,43.89 A9.5,9.5 0 0 0 46.72,56.11 M66.64,39.39 A16.5,16.5 0 0 1 66.64,60.61 M41.36,39.39 A16.5,16.5 0 0 0 41.36,60.61 M54,55.9 V70" />
+        <path android:fillColor="#FFFFFF"
+            android:pathData="M50.6,50 A3.4,3.4 0 1 0 57.4,50 A3.4,3.4 0 1 0 50.6,50 Z" />
+    </group>
+</vector>

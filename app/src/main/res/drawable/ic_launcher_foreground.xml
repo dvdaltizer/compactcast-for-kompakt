@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- CompactCast's mark (the author, Nov 18): the broadcast sign, a dot sending waves out from a stand, in the Kompakt's own
+     icon style: Mudita's tile outline with the glyph in black. It replaced Clearcast's waveform, which looked like
+     Mudita's own Soundscape. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Mudita's tile: 2.3 units (3.4 px) line, radius 16, as checked on the phone. -->
+    <path android:strokeColor="#000000" android:strokeWidth="2.3"
+        android:pathData="M35.6,19.6 H72.4 A16,16 0 0 1 88.4,35.6 V72.4 A16,16 0 0 1 72.4,88.4 H35.6 A16,16 0 0 1 19.6,72.4 V35.6 A16,16 0 0 1 35.6,19.6 Z" />
+    <!-- Two waves each side (radius 9.5 and 16.5, 80 degrees), the stand below the dot. About 35 units across, at the
+         tile's weight, like Mudita's own icons. -->
+    <path android:strokeColor="#000000" android:strokeWidth="2.3" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M61.28,43.89 A9.5,9.5 0 0 1 61.28,56.11 M46.72,43.89 A9.5,9.5 0 0 0 46.72,56.11 M66.64,39.39 A16.5,16.5 0 0 1 66.64,60.61 M41.36,39.39 A16.5,16.5 0 0 0 41.36,60.61 M54,55.9 V70" />
+    <path android:fillColor="#000000"
+        android:pathData="M50.6,50 A3.4,3.4 0 1 0 57.4,50 A3.4,3.4 0 1 0 50.6,50 Z" />
+</vector>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="snips_title">Fragmenten</string>
+    <string name="snips_none">Geen fragmenten. Kies in de speler Meer › Fragment bewaren.</string>
+    <string name="snips_copy">Kopiëren</string>
+    <string name="snips_edit">Bewerken</string>
+    <string name="snips_send">Versturen</string>
+    <string name="snips_clip_label">Fragment</string>
+    <string name="snips_copied">Gekopieerd. Plak het in Notities.</string>
+
+    <string name="snips_changed">Fragment gewijzigd.</string>
+    <string name="snips_snipped_tab">Bewaard. Het staat bij Fragmenten.</string>
+    <string name="snips_snipped_more">Bewaard. Het staat bij Meer › Fragmenten.</string>
+    <string name="snips_deleted">Fragment gewist.</string>
+    <string name="snips_not_downloaded">Die aflevering is niet meer gedownload.</string>
+    <string name="snips_untitled">Fragment</string>
+
+    <string name="snips_sent_to">Verstuurd naar %1$s.</string>
+    <string name="snips_send_failed">Versturen naar %1$s is niet gelukt: %2$s</string>
+    <string name="snips_send_failed_unknown">fout</string>
+    <string name="snips_connect_first">Verbind Notion, Readwise of Obsidian bij Instellingen › Fragmenten.</string>
+    <string name="snips_connect_notion">Verbind Notion bij Instellingen › Fragmenten.</string>
+    <string name="snips_connect_readwise">Verbind Readwise bij Instellingen › Fragmenten.</string>
+    <string name="snips_choose_obsidian_folder">Kies een Obsidian-map bij Instellingen › Fragmenten.</string>
+    <string name="snips_obsidian_couldnt_create">De notitie kon niet worden gemaakt in de Obsidian-map.</string>
+    <string name="snips_obsidian_couldnt_write">De notitie kon niet worden geschreven.</string>
+
+    <string name="snips_connected">Verbonden</string>
+    <string name="snips_send_automatically">Automatisch versturen</string>
+
+    <string name="snips_paste_notion_secret">Geheim plakken (ntn_…)</string>
+    <string name="snips_paste_token">Toegangstoken plakken</string>
+    <string name="snips_connect">Verbinden</string>
+    <string name="snips_choose_folder">Map kiezen</string>
+    <string name="snips_choose_other_folder">Andere map kiezen</string>
+    <string name="snips_disconnect">Loskoppelen</string>
+    <string name="snips_connecting">Bezig met verbinden…</string>
+    <string name="snips_connected_to">Verbonden: %1$s.</string>
+    <string name="snips_connected_done">Verbonden.</string>
+    <string name="snips_couldnt_connect">Verbinden is niet gelukt.</string>
+    <string name="snips_obsidian_saved_in">Fragmenten worden bewaard in %1$s.</string>
+    <string name="snips_couldnt_use_folder">Die map kan niet worden gebruikt.</string>
+    <string name="snips_readwise_refused">Readwise heeft dat token niet geaccepteerd.</string>
+    <string name="snips_notion_no_pages">Er zijn nog geen pagina’s gedeeld met deze verbinding. Open in Notion een pagina, kies ••• › Verbindingen en voeg hem toe. Probeer het daarna opnieuw.</string>
+    <string name="snips_tool_connected">%1$s verbonden.</string>
+    <string name="snips_tool_disconnected">%1$s losgekoppeld.</string>
+    <string name="snips_obsidian_folder_chosen">Obsidian-map gekozen.</string>
+    <string name="snips_notion_database_in_page">%1$s in %2$s</string>
+    <string name="snips_notion_your_page">je pagina</string>
+    <string name="snips_folder">Map</string>
+
+    <string name="snips_how_to_connect">Zo maak je verbinding</string>
+    <string name="snips_notion_step_1">1. Ga op een computer naar notion.so/profile/integrations en maak een nieuwe interne integratie met de naam CompactCast. Kopieer het geheim ervan.</string>
+    <string name="snips_notion_step_2">2. Open in Notion de pagina waar de fragmenten moeten komen, kies ••• › Verbindingen en voeg CompactCast toe.</string>
+    <string name="snips_notion_step_3">3. Stuur het geheim naar jezelf om het op deze telefoon te krijgen en kopieer het hierheen. Plak het hierboven en tik op Verbinden. CompactCast maakt op die pagina een database “CompactCast Snips”.</string>
+    <string name="snips_readwise_step_1">1. Ga in een webbrowser naar readwise.io/access_token terwijl je bij Readwise bent ingelogd.</string>
+    <string name="snips_readwise_step_2">2. Kopieer het toegangstoken. Stuur het naar jezelf om het op deze telefoon te krijgen en kopieer het hierheen.</string>
+    <string name="snips_readwise_step_3">3. Plak het hierboven en tik op Verbinden. Fragmenten komen binnen als markeringen, gegroepeerd per aflevering.</string>
+    <string name="snips_obsidian_step_1">1. Tik op Map kiezen en kies je kluis, of een map daarin (bijvoorbeeld “Podcasts”).</string>
+    <string name="snips_obsidian_step_2">2. Elke aflevering krijgt één notitie met al haar fragmenten, die wordt bijgewerkt zodra je er een toevoegt.</string>
+    <string name="snips_obsidian_step_3">Synchroniseert je kluis (Obsidian Sync, Syncthing), dan komen de notities ook op je andere apparaten.</string>
+
+    <string name="snips_edit_title">Fragment</string>
+    <string name="snips_edit_no_transcript">Deze aflevering heeft geen transcript om uit te kiezen.</string>
+    <string name="snips_edit_choosing">De passage wordt gekozen…</string>
+    <string name="snips_edit_help">Tik op een regel om het fragment langer of korter te maken.</string>
+    <string name="snips_edit_pressed">MOMENT VAN BEWAREN</string>
+    <string name="snips_edit_play_chosen">De gekozen regels afspelen</string>
+    <string name="snips_edit_length">%1$s lang</string>
+    <string name="snips_edit_save">Fragment opslaan</string>
+</resources>

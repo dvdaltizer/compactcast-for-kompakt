@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="work_step_downloading">Download in corso</string>
+    <string name="work_step_preparing_audio">Preparazione dell’audio</string>
+    <string name="work_step_transcribing_groq">Trascrizione con Groq</string>
+    <string name="work_step_waiting_groq">In attesa per il limite di Groq</string>
+    <string name="work_step_loading_model">Caricamento del modello vocale</string>
+    <string name="work_step_transcribing_phone">Trascrizione sul telefono</string>
+    <string name="work_step_editing_gemini">Modifica con Gemini</string>
+    <string name="work_step_editing_chatgpt">Modifica con ChatGPT</string>
+    <string name="work_step_percent">%1$s %2$s%%</string>
+
+    <string name="work_channel_editing">Modifiche in corso</string>
+    <string name="work_channel_ready">Episodi pronti</string>
+    <string name="work_note_editing_title">Modifica</string>
+    <string name="work_note_getting_ready">Preparazione</string>
+    <string name="work_note_ready_one">Pronto da ascoltare</string>
+    <plurals name="work_note_episodes_ready">
+        <item quantity="one">%1$s episodio pronto</item>
+        <item quantity="many">%1$s episodi pronti</item>
+        <item quantity="other">%1$s episodi pronti</item>
+    </plurals>
+    <string name="work_note_saved">Risparmi %1$s</string>
+
+    <plurals name="work_minutes">
+        <item quantity="one">%1$s min</item>
+        <item quantity="many">%1$s min</item>
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="work_hours_minutes">
+        <item quantity="one">%1$s h %2$s min</item>
+        <item quantity="many">%1$s h %2$s min</item>
+        <item quantity="other">%1$s h %2$s min</item>
+    </plurals>
+
+    <string name="work_error_add_gemini_key">Aggiungi una chiave Gemini in Impostazioni per completare la modifica.</string>
+    <string name="work_error_sign_in_chatgpt">Accedi con ChatGPT in Impostazioni per completare la modifica.</string>
+    <string name="work_error_chatgpt_no_model">Impossibile raggiungere ChatGPT per scegliere un modello. Controlla la connessione e riprova.</string>
+    <string name="work_error_editing_failed">Modifica non riuscita.</string>
+    <string name="work_error_something_wrong">Qualcosa è andato storto.</string>
+    <string name="work_error_no_audio">Nessun audio in questo file.</string>
+    <string name="work_error_speech_model">Impossibile caricare il modello vocale: %1$s</string>
+    <string name="work_ai_unreadable">Impossibile leggere la risposta dell’editor IA. Tocca Modifica di nuovo.</string>
+
+    <string name="work_groq_answered">Groq ha risposto %1$s.</string>
+    <string name="work_groq_unreachable">Impossibile raggiungere Groq: %1$s</string>
+    <string name="work_groq_limit">Il limite gratuito di Groq per ora è esaurito. Riprova più tardi.</string>
+    <string name="work_groq_bad_key">Groq non ha accettato la chiave API. Controllala in Impostazioni.</string>
+    <string name="work_groq_too_big">Questa parte era troppo grande per il piano gratuito di Groq.</string>
+    <string name="work_groq_error">Errore Groq %1$s: %2$s</string>
+    <string name="work_groq_timeout">Groq ci ha messo troppo a rispondere (errore 524). Riprova.</string>
+    <string name="work_groq_trouble">Groq ha qualche problema in questo momento (errore %1$s). Riprova tra qualche minuto.</string>
+
+    <string name="work_gemini_daily_limit">Limite gratuito giornaliero raggiunto. Riparte a mezzanotte, ora del Pacifico.</string>
+    <string name="work_gemini_model_gone">Il modello Gemini %1$s non è disponibile.</string>
+    <string name="work_gemini_no_model">Nessun modello Gemini è disponibile per questa chiave.</string>
+    <string name="work_gemini_declined">Gemini ha rifiutato questo episodio (%1$s).</string>
+    <string name="work_gemini_no_answer">Gemini non ha dato risposta.</string>
+    <string name="work_gemini_cut_off">La risposta di Gemini si è interrotta.</string>
+    <string name="work_gemini_bad_key">Google non ha accettato la chiave Gemini. Controllala in Impostazioni.</string>
+    <string name="work_gemini_not_allowed">Questa chiave Gemini non ha il permesso di farlo: %1$s</string>
+    <string name="work_gemini_busy">Il livello gratuito di Gemini è occupato. CompactCast riproverà.</string>
+    <string name="work_gemini_error_model">Errore Gemini %1$s (%2$s): %3$s</string>
+    <string name="work_gemini_error">Errore Gemini %1$s: %2$s</string>
+
+    <string name="work_chatgpt_plan_not_allowed">Il tuo piano ChatGPT non si può usare qui. OpenAI lo consente solo con i piani Go, Plus, Pro e Business. Gemini funziona con una chiave gratuita.</string>
+    <string name="work_signin_interrupted">L’accesso si è interrotto. Riprova.</string>
+    <string name="work_signin_cancelled">Accesso annullato.</string>
+    <string name="work_signin_failed">Accesso non riuscito: %1$s</string>
+    <string name="work_signin_no_code">L’accesso non ha restituito un codice.</string>
+    <string name="work_signin_not_registered">OpenAI non ha completato la registrazione di CompactCast. Riprova.</string>
+    <string name="work_chatgpt_sign_in">Accedi con ChatGPT in Impostazioni.</string>
+    <string name="work_chatgpt_expired">L’accesso a ChatGPT è scaduto. Accedi di nuovo in Impostazioni.</string>
+    <string name="work_signin_error">Errore di accesso a ChatGPT: %1$s %2$s</string>
+    <string name="work_signin_no_access_token">L’accesso non ha restituito un token di accesso.</string>
+    <string name="work_signin_no_id_token">L’accesso non ha restituito un token ID.</string>
+    <string name="work_signin_wrong_token">Il token di accesso non è stato emesso per CompactCast.</string>
+    <string name="work_signin_check_failed">Verifica dell’accesso non riuscita.</string>
+    <string name="work_chatgpt_no_answer">ChatGPT non ha risposto in tempo. Riprova.</string>
+    <string name="work_chatgpt_cut_off">La risposta di ChatGPT si è interrotta.</string>
+    <string name="work_chatgpt_stopped">ChatGPT si è fermato prima di finire. Riprova.</string>
+    <string name="work_chatgpt_usage_limit">Hai raggiunto il limite di utilizzo di ChatGPT per CompactCast. Si azzera da solo (chatgpt.com/settings/usage).</string>
+    <string name="work_chatgpt_unavailable">L’utilizzo del piano ChatGPT al momento non è disponibile. Riprova a breve.</string>
+    <string name="work_chatgpt_sign_in_again">Accedi di nuovo con ChatGPT in Impostazioni.</string>
+    <string name="work_chatgpt_not_accepted">ChatGPT non ha accettato l’accesso. Accedi di nuovo in Impostazioni.</string>
+    <string name="work_chatgpt_error_status">Errore ChatGPT %1$s: %2$s</string>
+    <string name="work_chatgpt_error">Errore ChatGPT: %1$s</string>
+
+    <string name="work_not_a_feed">Quell’indirizzo non è il feed di un podcast.</string>
+    <string name="work_net_not_web_address">Non è un indirizzo web.</string>
+    <string name="work_net_redirect_no_location">Reindirizzamento senza destinazione</string>
+    <string name="work_net_http">Il server ha risposto HTTP %1$s.</string>
+    <string name="work_net_too_many_redirects">Troppi reindirizzamenti.</string>
+    <string name="work_net_too_big">La risposta era troppo grande.</string>
+    <string name="work_net_cut_short">Il download si è interrotto. Ripartirà da solo.</string>
+    <string name="work_net_couldnt_save">Impossibile salvare il download.</string>
+
+    <string name="work_untitled">Senza titolo</string>
+    <string name="work_chapter_untitled">Capitolo</string>
+    <string name="work_chapter_numbered">Capitolo %1$s</string>
+    <string name="work_playlist_numbered">Playlist %1$s</string>
+    <string name="work_playlist_deleted">Playlist eliminata.</string>
+
+    <string name="work_speaker_numbered">Voce %1$s</string>
+
+    <string name="work_kind_ad">Sponsor</string>
+    <string name="work_kind_self_promotion">Autopromozioni</string>
+    <string name="work_kind_theme_song">Sigla</string>
+    <string name="work_kind_intro">Intro e anteprime</string>
+    <string name="work_kind_outro">Chiusure e crediti</string>
+    <string name="work_kind_housekeeping">Comunicazioni di servizio</string>
+    <string name="work_kind_custom">Le tue istruzioni</string>
+
+    <string name="work_tag_ad">Sponsor</string>
+    <string name="work_tag_self_promotion">Promo</string>
+    <string name="work_tag_theme_song">Sigla</string>
+    <string name="work_tag_intro">Intro</string>
+    <string name="work_tag_outro">Chiusura</string>
+    <string name="work_tag_housekeeping">Avvisi</string>
+    <string name="work_tag_custom">Su richiesta</string>
+
+    <string name="work_lesson_kept_cut_text">Tenuto %1$s: «%2$s»</string>
+    <string name="work_lesson_kept_cut">Tenuto %1$s</string>
+    <string name="work_lesson_kept_a_cut_text">Taglio tenuto: «%1$s»</string>
+    <string name="work_lesson_kept_a_cut">Taglio tenuto</string>
+    <string name="work_lesson_switched_off">Disattivato «%1$s»</string>
+    <string name="work_lesson_skipped">Saltato a mano: «%1$s»</string>
+
+    <string name="work_opml_title">Programmi di CompactCast</string>
+</resources>

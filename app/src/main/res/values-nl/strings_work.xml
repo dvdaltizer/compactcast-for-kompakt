@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="work_step_downloading">Downloaden</string>
+    <string name="work_step_preparing_audio">Audio voorbereiden</string>
+    <string name="work_step_transcribing_groq">Transcriberen met Groq</string>
+    <string name="work_step_waiting_groq">Wacht op Groq-limiet</string>
+    <string name="work_step_loading_model">Spraakmodel laden</string>
+    <string name="work_step_transcribing_phone">Transcriberen op telefoon</string>
+    <string name="work_step_editing_gemini">Bewerken met Gemini</string>
+    <string name="work_step_editing_chatgpt">Bewerken met ChatGPT</string>
+    <string name="work_step_percent">%1$s %2$s%%</string>
+
+    <string name="work_channel_editing">Bewerking bezig</string>
+    <string name="work_channel_ready">Afleveringen klaar</string>
+    <string name="work_note_editing_title">Bewerken</string>
+    <string name="work_note_getting_ready">Klaarzetten</string>
+    <string name="work_note_ready_one">Klaar om te luisteren</string>
+    <plurals name="work_note_episodes_ready">
+        <item quantity="one">%1$s aflevering klaar</item>
+        <item quantity="other">%1$s afleveringen klaar</item>
+    </plurals>
+    <string name="work_note_saved">%1$s bespaard</string>
+
+    <plurals name="work_minutes">
+        <item quantity="one">%1$s min</item>
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="work_hours_minutes">
+        <item quantity="one">%1$s u %2$s min</item>
+        <item quantity="other">%1$s u %2$s min</item>
+    </plurals>
+
+    <string name="work_error_add_gemini_key">Voeg bij Instellingen een Gemini-sleutel toe om het bewerken af te maken.</string>
+    <string name="work_error_sign_in_chatgpt">Log bij Instellingen in met ChatGPT om het bewerken af te maken.</string>
+    <string name="work_error_chatgpt_no_model">ChatGPT was niet bereikbaar om een model te kiezen. Controleer de verbinding en probeer het opnieuw.</string>
+    <string name="work_error_editing_failed">Bewerken is niet gelukt.</string>
+    <string name="work_error_something_wrong">Er ging iets mis.</string>
+    <string name="work_error_no_audio">Geen audio in dit bestand.</string>
+    <string name="work_error_speech_model">Het spraakmodel kon niet worden geladen: %1$s</string>
+    <string name="work_ai_unreadable">Het antwoord van de AI kon niet worden gelezen. Tik op Opnieuw bewerken.</string>
+
+    <string name="work_groq_answered">Groq antwoordde met %1$s.</string>
+    <string name="work_groq_unreachable">Groq was niet bereikbaar: %1$s</string>
+    <string name="work_groq_limit">De gratis limiet van Groq is voorlopig op. Probeer het later opnieuw.</string>
+    <string name="work_groq_bad_key">Groq heeft de API-sleutel niet geaccepteerd. Controleer hem bij Instellingen.</string>
+    <string name="work_groq_too_big">Dit stuk was te groot voor het gratis abonnement van Groq.</string>
+    <string name="work_groq_error">Groq-fout %1$s: %2$s</string>
+    <string name="work_groq_timeout">Groq deed er te lang over (fout 524). Probeer het opnieuw.</string>
+    <string name="work_groq_trouble">Groq heeft nu problemen (fout %1$s). Probeer het over een paar minuten opnieuw.</string>
+
+    <string name="work_gemini_daily_limit">Gratis daglimiet bereikt. Die begint opnieuw om middernacht Pacific-tijd.</string>
+    <string name="work_gemini_model_gone">Gemini-model %1$s is niet beschikbaar.</string>
+    <string name="work_gemini_no_model">Er is geen Gemini-model beschikbaar voor deze sleutel.</string>
+    <string name="work_gemini_declined">Gemini heeft deze aflevering geweigerd (%1$s).</string>
+    <string name="work_gemini_no_answer">Gemini gaf geen antwoord.</string>
+    <string name="work_gemini_cut_off">Het antwoord van Gemini werd afgebroken.</string>
+    <string name="work_gemini_bad_key">Google heeft de Gemini-sleutel niet geaccepteerd. Controleer hem bij Instellingen.</string>
+    <string name="work_gemini_not_allowed">Deze Gemini-sleutel mag dat niet: %1$s</string>
+    <string name="work_gemini_busy">De gratis versie van Gemini is druk. CompactCast probeert het opnieuw.</string>
+    <string name="work_gemini_error_model">Gemini-fout %1$s (%2$s): %3$s</string>
+    <string name="work_gemini_error">Gemini-fout %1$s: %2$s</string>
+
+    <string name="work_chatgpt_plan_not_allowed">Je ChatGPT-abonnement kan hier niet worden gebruikt. OpenAI staat het toe bij Go, Plus, Pro en Business. Gemini werkt met een gratis sleutel.</string>
+    <string name="work_signin_interrupted">Het inloggen werd onderbroken. Probeer het opnieuw.</string>
+    <string name="work_signin_cancelled">Het inloggen is geannuleerd.</string>
+    <string name="work_signin_failed">Inloggen is niet gelukt: %1$s</string>
+    <string name="work_signin_no_code">Het inloggen gaf geen code terug.</string>
+    <string name="work_signin_not_registered">OpenAI heeft de registratie van CompactCast niet afgerond. Probeer het opnieuw.</string>
+    <string name="work_chatgpt_sign_in">Log bij Instellingen in met ChatGPT.</string>
+    <string name="work_chatgpt_expired">Je ChatGPT-login is verlopen. Log opnieuw in bij Instellingen.</string>
+    <string name="work_signin_error">Fout bij inloggen met ChatGPT: %1$s %2$s</string>
+    <string name="work_signin_no_access_token">Het inloggen gaf geen toegangstoken terug.</string>
+    <string name="work_signin_no_id_token">Het inloggen gaf geen ID-token terug.</string>
+    <string name="work_signin_wrong_token">Het inlogtoken is niet voor CompactCast uitgegeven.</string>
+    <string name="work_signin_check_failed">Controle van het inloggen is mislukt.</string>
+    <string name="work_chatgpt_no_answer">ChatGPT antwoordde niet op tijd. Probeer het opnieuw.</string>
+    <string name="work_chatgpt_cut_off">Het antwoord van ChatGPT werd afgebroken.</string>
+    <string name="work_chatgpt_stopped">ChatGPT stopte voordat het klaar was. Probeer het opnieuw.</string>
+    <string name="work_chatgpt_usage_limit">Je hebt de gebruikslimiet van ChatGPT voor CompactCast bereikt. Die herstelt zich vanzelf (chatgpt.com/settings/usage).</string>
+    <string name="work_chatgpt_unavailable">Gebruik via je ChatGPT-abonnement is nu niet beschikbaar. Probeer het straks opnieuw.</string>
+    <string name="work_chatgpt_sign_in_again">Log bij Instellingen opnieuw in met ChatGPT.</string>
+    <string name="work_chatgpt_not_accepted">ChatGPT heeft het inloggen niet geaccepteerd. Log opnieuw in bij Instellingen.</string>
+    <string name="work_chatgpt_error_status">ChatGPT-fout %1$s: %2$s</string>
+    <string name="work_chatgpt_error">ChatGPT-fout: %1$s</string>
+
+    <string name="work_not_a_feed">Dat adres is geen podcastfeed.</string>
+    <string name="work_net_not_web_address">Geen webadres.</string>
+    <string name="work_net_redirect_no_location">Doorverwijzing zonder adres</string>
+    <string name="work_net_http">De server antwoordde met HTTP %1$s.</string>
+    <string name="work_net_too_many_redirects">Te veel doorverwijzingen.</string>
+    <string name="work_net_too_big">Het antwoord was te groot.</string>
+    <string name="work_net_cut_short">De download werd afgebroken. Hij wordt opnieuw geprobeerd.</string>
+    <string name="work_net_couldnt_save">De download kon niet worden opgeslagen.</string>
+
+    <string name="work_untitled">Zonder titel</string>
+    <string name="work_chapter_untitled">Hoofdstuk</string>
+    <string name="work_chapter_numbered">Hoofdstuk %1$s</string>
+    <string name="work_playlist_numbered">Playlist %1$s</string>
+    <string name="work_playlist_deleted">Playlist gewist.</string>
+
+    <string name="work_speaker_numbered">Spreker %1$s</string>
+
+    <string name="work_kind_ad">Sponsors</string>
+    <string name="work_kind_self_promotion">Eigen promo</string>
+    <string name="work_kind_theme_song">Themamuziek</string>
+    <string name="work_kind_intro">Intro’s en voorproefjes</string>
+    <string name="work_kind_outro">Outro’s en aftiteling</string>
+    <string name="work_kind_housekeeping">Mededelingen</string>
+    <string name="work_kind_custom">Jouw instructies</string>
+
+    <string name="work_tag_ad">Sponsor</string>
+    <string name="work_tag_self_promotion">Promo</string>
+    <string name="work_tag_theme_song">Tune</string>
+    <string name="work_tag_intro">Intro</string>
+    <string name="work_tag_outro">Outro</string>
+    <string name="work_tag_housekeeping">Mededeling</string>
+    <string name="work_tag_custom">Eigen</string>
+
+    <string name="work_lesson_kept_cut_text">%1$s gehouden: “%2$s”</string>
+    <string name="work_lesson_kept_cut">%1$s gehouden</string>
+    <string name="work_lesson_kept_a_cut_text">Stuk gehouden: “%1$s”</string>
+    <string name="work_lesson_kept_a_cut">Stuk gehouden</string>
+    <string name="work_lesson_switched_off">“%1$s” uitgezet</string>
+    <string name="work_lesson_skipped">Zelf overgeslagen: “%1$s”</string>
+
+    <string name="work_opml_title">CompactCast shows</string>
+</resources>

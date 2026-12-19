@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="snips_title">Recortes</string>
+    <string name="snips_none">Sem recortes. No leitor, escolhe Mais › Recortar este momento.</string>
+    <string name="snips_copy">Copiar</string>
+    <string name="snips_edit">Editar</string>
+    <string name="snips_send">Enviar</string>
+    <string name="snips_clip_label">Recorte</string>
+    <string name="snips_copied">Copiado. Cola-o em Notas.</string>
+
+    <string name="snips_changed">Recorte alterado.</string>
+    <string name="snips_snipped_tab">Recortado. Está no separador Recortes.</string>
+    <string name="snips_snipped_more">Recortado. Está em Mais › Recortes.</string>
+    <string name="snips_deleted">Recorte eliminado.</string>
+    <string name="snips_not_downloaded">Esse episódio já não está descarregado.</string>
+    <string name="snips_untitled">Recorte</string>
+
+    <string name="snips_sent_to">Enviado para %1$s.</string>
+    <string name="snips_send_failed">Não foi possível enviar para %1$s: %2$s</string>
+    <string name="snips_send_failed_unknown">erro</string>
+    <string name="snips_connect_first">Conecta o Notion, o Readwise ou o Obsidian em Definições › Recortes.</string>
+    <string name="snips_connect_notion">Conecta o Notion em Definições › Recortes.</string>
+    <string name="snips_connect_readwise">Conecta o Readwise em Definições › Recortes.</string>
+    <string name="snips_choose_obsidian_folder">Escolhe uma pasta do Obsidian em Definições › Recortes.</string>
+    <string name="snips_obsidian_couldnt_create">Não foi possível criar a nota na pasta do Obsidian.</string>
+    <string name="snips_obsidian_couldnt_write">Não foi possível escrever a nota.</string>
+
+    <string name="snips_connected">Conectado</string>
+    <string name="snips_send_automatically">Enviar automaticamente</string>
+
+    <string name="snips_paste_notion_secret">Colar segredo (ntn_…)</string>
+    <string name="snips_paste_token">Colar token de acesso</string>
+    <string name="snips_connect">Conectar</string>
+    <string name="snips_choose_folder">Escolher pasta</string>
+    <string name="snips_choose_other_folder">Escolher outra pasta</string>
+    <string name="snips_disconnect">Desconectar</string>
+    <string name="snips_connecting">A conectar…</string>
+    <string name="snips_connected_to">Conectado: %1$s.</string>
+    <string name="snips_connected_done">Conectado.</string>
+    <string name="snips_couldnt_connect">Não foi possível conectar.</string>
+    <string name="snips_obsidian_saved_in">Os recortes vão ser guardados em %1$s.</string>
+    <string name="snips_couldnt_use_folder">Não foi possível usar essa pasta.</string>
+    <string name="snips_readwise_refused">O Readwise não aceitou esse token.</string>
+    <string name="snips_notion_no_pages">Ainda não há páginas partilhadas com esta conexão. No Notion, abre uma página, escolhe ••• › Conexões e adiciona-a, depois tenta de novo.</string>
+    <string name="snips_tool_connected">%1$s conectado.</string>
+    <string name="snips_tool_disconnected">%1$s desconectado.</string>
+    <string name="snips_obsidian_folder_chosen">Pasta do Obsidian escolhida.</string>
+    <string name="snips_notion_database_in_page">%1$s em %2$s</string>
+    <string name="snips_notion_your_page">a tua página</string>
+    <string name="snips_folder">Pasta</string>
+
+    <string name="snips_how_to_connect">Como conectar</string>
+    <string name="snips_notion_step_1">1. Num computador, vai a notion.so/profile/integrations e cria uma nova integração interna com o nome CompactCast. Copia o segredo.</string>
+    <string name="snips_notion_step_2">2. No Notion, abre a página onde os recortes devem ficar, escolhe ••• › Conexões e adiciona o CompactCast.</string>
+    <string name="snips_notion_step_3">3. Para passar o segredo para este telemóvel, envia-te uma mensagem com ele e copia-o aqui. Cola-o acima e toca em Conectar. O CompactCast cria uma base de dados “CompactCast Snips” nessa página.</string>
+    <string name="snips_readwise_step_1">1. Num navegador, vai a readwise.io/access_token com sessão iniciada no Readwise.</string>
+    <string name="snips_readwise_step_2">2. Copia o token de acesso. Para o passar para este telemóvel, envia-te uma mensagem com ele e copia-o aqui.</string>
+    <string name="snips_readwise_step_3">3. Cola-o acima e toca em Conectar. Os recortes chegam como destaques, agrupados por episódio.</string>
+    <string name="snips_obsidian_step_1">1. Toca em Escolher pasta e escolhe o teu cofre, ou uma pasta dentro dele (por exemplo “Podcasts”).</string>
+    <string name="snips_obsidian_step_2">2. Cada episódio tem uma nota com todos os seus recortes, atualizada sempre que adicionas um.</string>
+    <string name="snips_obsidian_step_3">Se o teu cofre sincronizar (Obsidian Sync, Syncthing), as notas também chegam aos teus outros dispositivos.</string>
+
+    <string name="snips_edit_title">Recorte</string>
+    <string name="snips_edit_no_transcript">Este episódio não tem transcrição para escolher.</string>
+    <string name="snips_edit_choosing">A escolher a passagem…</string>
+    <string name="snips_edit_help">Toca numa linha para alargar ou encurtar o recorte.</string>
+    <string name="snips_edit_pressed">QUANDO RECORTASTE</string>
+    <string name="snips_edit_play_chosen">Reproduzir as linhas escolhidas</string>
+    <string name="snips_edit_length">%1$s de duração</string>
+    <string name="snips_edit_save">Guardar recorte</string>
+</resources>

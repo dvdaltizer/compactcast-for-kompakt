@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="home_add_podcast">Přidat podcast</string>
+    <string name="home_empty_add">Podcast přidáte tlačítkem +.</string>
+    <string name="home_feed_caught_up">Máte vše poslechnuté.</string>
+    <string name="home_feed_nothing_edited">Zatím nic není upravené.</string>
+    <string name="home_group_ready">Připravené</string>
+    <string name="home_group_editing">V úpravách</string>
+    <string name="home_group_in_progress">Rozposlouchané</string>
+    <string name="home_group_not_edited">Neupravené</string>
+    <string name="home_new_empty">Za poslední 2 týdny nic nového.</string>
+    <string name="home_downloads_empty">Žádné stažené epizody.</string>
+    <string name="home_check_new">Zkontrolovat nové epizody</string>
+    <string name="home_checking_new">Kontrolují se nové epizody</string>
+    <string name="home_limit_all">Vše</string>
+    <string name="home_policy_automatic">Automaticky</string>
+    <string name="home_policy_ask">Zeptat se</string>
+    <string name="home_policy_ignore">Ignorovat</string>
+    <plurals name="home_show_new_count">
+        <item quantity="one">%1$s nová</item>
+        <item quantity="few">%1$s nové</item>
+        <item quantity="many">%1$s nové</item>
+        <item quantity="other">%1$s nových</item>
+    </plurals>
+    <plurals name="home_episodes">
+        <item quantity="one">%1$s epizoda</item>
+        <item quantity="few">%1$s epizody</item>
+        <item quantity="many">%1$s epizody</item>
+        <item quantity="other">%1$s epizod</item>
+    </plurals>
+
+    <string name="home_show_title">Pořad</string>
+    <string name="home_show_settings">Nastavení pořadu</string>
+    <string name="home_loading">Načítá se…</string>
+    <string name="home_feed_load_failed">Kanál se nepodařilo načíst.</string>
+    <string name="home_latest_episodes">Nejnovější epizody</string>
+    <plurals name="home_explicit_hidden">
+        <item quantity="one">%1$s explicitní epizoda skryta</item>
+        <item quantity="few">%1$s explicitní epizody skryty</item>
+        <item quantity="many">%1$s explicitní epizody skryto</item>
+        <item quantity="other">%1$s explicitních epizod skryto</item>
+    </plurals>
+    <string name="home_feed_no_limit">bez omezení v Mém kanálu</string>
+    <string name="home_feed_all">vše v Mém kanálu</string>
+    <plurals name="home_feed_up_to">
+        <item quantity="one">nejvýš %1$s v Mém kanálu</item>
+        <item quantity="few">nejvýš %1$s v Mém kanálu</item>
+        <item quantity="many">nejvýš %1$s v Mém kanálu</item>
+        <item quantity="other">nejvýš %1$s v Mém kanálu</item>
+    </plurals>
+
+    <string name="home_mode_ai">Úpravy AI</string>
+    <string name="home_mode_chapters">Jen kapitoly</string>
+    <string name="home_mode_transcript">Jen přepis</string>
+    <string name="home_mode_as_is">Beze změn</string>
+    <string name="home_mode_ai_detail">Stříhá sponzory apod., přidává kapitoly</string>
+    <string name="home_mode_chapters_detail">Přidává kapitoly, nic nestříhá</string>
+    <string name="home_mode_transcript_detail">Přidává přepis, nic nestříhá</string>
+    <string name="home_mode_as_is_detail">Hraje tak, jak vyšlo</string>
+
+    <string name="home_show_editing">Úpravy</string>
+    <string name="home_show_new_episodes">Nové epizody</string>
+    <string name="home_show_what_to_cut">Co vystřihnout</string>
+    <string name="home_show_listening">Poslech</string>
+    <plurals name="home_cut_kinds">
+        <item quantity="one">%1$s z %2$s druhu</item>
+        <item quantity="few">%1$s z %2$s druhů</item>
+        <item quantity="many">%1$s z %2$s druhu</item>
+        <item quantity="other">%1$s z %2$s druhů</item>
+    </plurals>
+    <string name="home_your_instructions">vaše pokyny</string>
+    <string name="home_speed_normal">Normální</string>
+    <string name="home_speed_usual">Obvyklá rychlost</string>
+    <string name="home_clean">Čistý</string>
+    <string name="home_not_clean">Bez čištění</string>
+    <string name="home_unsubscribe">Přestat sledovat</string>
+    <string name="home_unsubscribe_confirm">Potvrďte dalším klepnutím</string>
+    <string name="home_editing_this_show">Tento pořad</string>
+    <string name="home_chapters_title">Kapitoly</string>
+    <string name="home_chapters_when_missing">Z pořadu, jinak od AI</string>
+    <string name="home_chapters_always">Vždy od AI</string>
+    <string name="home_chapters_never">Jen z pořadu</string>
+    <string name="home_when_one_comes_out">Když vyjde nová epizoda</string>
+    <string name="home_new_auto_as_is">Stáhne se do Mého kanálu</string>
+    <string name="home_new_auto_chapters">Stáhne se, přidají se kapitoly</string>
+    <string name="home_new_auto_transcript">Stáhne se, přidá se přepis</string>
+    <string name="home_new_auto_edit">Stáhne se a upraví</string>
+    <string name="home_new_ask_detail">Počká v Mém kanálu, až se rozhodnete</string>
+    <string name="home_new_ignore_detail">Jen na stránce pořadu</string>
+    <string name="home_most_in_feed">Nejvíc v Mém kanálu</string>
+    <string name="home_usual_value">Obvyklé (%1$s)</string>
+    <string name="home_also_playlist">Přidávat i do playlistu</string>
+    <string name="home_also_playlist_none">Nejdřív nějaký vytvořte: vyberte epizody a klepněte na Playlist.</string>
+    <string name="home_playlist_none">Žádný</string>
+    <string name="home_add_existing">Přidat epizody z Mého kanálu</string>
+    <string name="home_added_to">Přidáno do playlistu %1$s.</string>
+    <string name="home_added_to_new">Přidáno do nového playlistu.</string>
+    <string name="home_show_instructions">Pokyny pro tento pořad</string>
+    <string name="home_none_yet">Zatím žádné</string>
+    <plurals name="home_characters">
+        <item quantity="one">%1$s znak</item>
+        <item quantity="few">%1$s znaky</item>
+        <item quantity="many">%1$s znaku</item>
+        <item quantity="other">%1$s znaků</item>
+    </plurals>
+    <string name="home_learned">Naučeno od vás</string>
+    <string name="home_forget">Zapomenout naučené</string>
+    <string name="home_forgotten">Zapomenuto.</string>
+    <string name="home_speed">Rychlost</string>
+    <string name="home_always_skip">Vždy přeskočit</string>
+    <string name="home_skip_first">Začátek</string>
+    <string name="home_skip_last">Konec</string>
+    <plurals name="home_seconds_short">
+        <item quantity="one">%1$s s</item>
+        <item quantity="few">%1$s s</item>
+        <item quantity="many">%1$s s</item>
+        <item quantity="other">%1$s s</item>
+    </plurals>
+    <string name="home_five_seconds_less">O 5 sekund méně</string>
+    <string name="home_five_seconds_more">O 5 sekund více</string>
+    <string name="home_clean_listening">Čistý poslech</string>
+    <string name="home_clean_listening_detail">Ztlumí sprostá slova v tomto pořadu</string>
+    <string name="home_christian">Křesťanský podcast</string>
+    <string name="home_christian_detail">Čtení z Bible nahradí obrázek</string>
+    <string name="home_scripture_mode">Režim Písma</string>
+    <string name="home_scripture_mode_detail">Při čtení se přehrávač promění ve stránku Bible</string>
+
+    <string name="home_episode_title">Epizoda</string>
+    <string name="home_time_saved">Ušetřeno %1$s</string>
+    <plurals name="home_sec_saved">
+        <item quantity="one">Ušetřeno %1$s s</item>
+        <item quantity="few">Ušetřeno %1$s s</item>
+        <item quantity="many">Ušetřeno %1$s s</item>
+        <item quantity="other">Ušetřeno %1$s s</item>
+    </plurals>
+    <plurals name="home_swear_words_muted">
+        <item quantity="one">%1$s sprosté slovo ztlumeno</item>
+        <item quantity="few">%1$s sprostá slova ztlumena</item>
+        <item quantity="many">%1$s sprostého slova ztlumeno</item>
+        <item quantity="other">%1$s sprostých slov ztlumeno</item>
+    </plurals>
+    <string name="home_no_swear_words">Žádná sprostá slova</string>
+    <string name="home_stop_transcribing">Zastavit přepis</string>
+    <string name="home_stop_download">Zastavit stahování</string>
+    <string name="home_stop_editing">Zastavit úpravu</string>
+    <string name="home_redo_chapters">Vytvořit kapitoly znovu</string>
+    <string name="home_edit_again">Upravit znovu</string>
+    <string name="home_edit_with_ai">Upravit pomocí AI</string>
+    <string name="home_download">Stáhnout</string>
+    <string name="home_remove_download">Odebrat stažený soubor</string>
+    <string name="home_mark_played">Označit jako přehranou</string>
+    <string name="home_mark_unplayed">Označit jako nepřehranou</string>
+    <string name="home_in_this_episode">V této epizodě</string>
+    <string name="home_cuts">Střihy</string>
+    <string name="home_cuts_note">Zapnuto = vystřihnout, vypnuto = ponechat.</string>
+    <string name="home_scripture_title">Písmo</string>
+    <string name="home_show_notes">Poznámky k epizodě</string>
+    <string name="home_link_clip">Odkaz</string>
+    <string name="home_no_app_links">Odkazy neotevře žádná aplikace. Zkopírováno.</string>
+
+    <string name="home_back_to_player">Zpět na přehrávač</string>
+    <string name="home_more_tabs">Další karty</string>
+    <string name="home_previous_tabs">Předchozí karty</string>
+    <string name="home_gone">Už není ve vaší knihovně.</string>
+    <string name="home_today">Dnes</string>
+    <string name="home_yesterday">Včera</string>
+
+    <string name="home_wait_daily_limit">Denní limit · obnova o půlnoci v Kalifornii</string>
+    <string name="home_trying_again_soon">Brzy se zkusí znovu</string>
+    <string name="home_time_left">Zbývá %1$s</string>
+    <string name="home_waiting_wifi">Čeká na Wi-Fi</string>
+    <string name="home_waiting_next">Čeká na úpravu (na řadě)</string>
+    <string name="home_waiting_in_line">Čeká · %1$s v pořadí</string>
+    <string name="home_up_next">Na řadě</string>
+    <string name="home_in_line">%1$s v pořadí</string>
+    <string name="home_ordinal_st">%1$d.</string>
+    <string name="home_ordinal_nd">%1$d.</string>
+    <string name="home_ordinal_rd">%1$d.</string>
+    <string name="home_ordinal_th">%1$d.</string>
+    <string name="home_step_percent">%1$s %2$d %%</string>
+    <string name="home_about_left">zbývá asi %1$s</string>
+    <plurals name="home_cuts_count">
+        <item quantity="one">%1$s střih</item>
+        <item quantity="few">%1$s střihy</item>
+        <item quantity="many">%1$s střihu</item>
+        <item quantity="other">%1$s střihů</item>
+    </plurals>
+    <plurals name="home_chapters_count">
+        <item quantity="one">%1$s kapitola</item>
+        <item quantity="few">%1$s kapitoly</item>
+        <item quantity="many">%1$s kapitoly</item>
+        <item quantity="other">%1$s kapitol</item>
+    </plurals>
+    <string name="home_no_cuts">Bez střihů</string>
+    <string name="home_downloaded">staženo</string>
+    <string name="home_downloading_percent">Stahování %1$d %%</string>
+    <string name="home_getting_percent">Stahování %1$d %%</string>
+    <string name="home_adding_chapters_percent">Přidávání kapitol %1$d %%</string>
+    <string name="home_transcribing_percent">Přepis %1$d %%</string>
+    <string name="home_editing_percent">Úprava %1$d %%</string>
+    <string name="home_couldnt_finish">Nepodařilo se dokončit</string>
+    <string name="home_saves">Ušetří %1$s</string>
+    <plurals name="home_saves_seconds">
+        <item quantity="one">Ušetří %1$s s</item>
+        <item quantity="few">Ušetří %1$s s</item>
+        <item quantity="many">Ušetří %1$s s</item>
+        <item quantity="other">Ušetří %1$s s</item>
+    </plurals>
+
+    <string name="home_release_to_delete">Pusťte a smaže se</string>
+    <string name="home_played">Přehráno</string>
+    <string name="home_row_get">Stáhnout</string>
+    <string name="home_row_add_chapters">Přidat kapitoly</string>
+    <string name="home_row_edit">Upravit</string>
+    <string name="home_row_stop">Zastavit</string>
+    <string name="home_explicit">Explicitní</string>
+    <string name="home_title_explicit">%1$s, explicitní</string>
+
+    <string name="home_processing">Zpracovává se…</string>
+    <string name="home_step_dot_percent">%1$s · %2$d %%</string>
+    <string name="home_downloading">Stahování</string>
+    <string name="home_waiting_to_start">Čeká na spuštění</string>
+    <string name="home_processing_chapters">Poslouchejte dál. Kapitoly se tu objeví, až bude hotovo.</string>
+    <string name="home_processing_transcript">Poslouchejte dál. Přepis se tu objeví, až bude hotovo.</string>
+    <string name="home_couldnt_process">Tuto epizodu se nepodařilo zpracovat.</string>
+    <string name="home_no_chapters">Tato epizoda nemá kapitoly.</string>
+    <string name="home_no_transcript">K této epizodě není přepis.</string>
+    <string name="home_not_processed">Zatím nezpracováno.</string>
+    <string name="home_not_processed_chapters">Kapitoly se objeví po zpracování epizody.</string>
+    <string name="home_not_processed_transcript">Přepis se objeví po zpracování epizody.</string>
+    <string name="home_process_episode">Zpracovat epizodu</string>
+
+    <string name="home_pick_title">Upravit</string>
+    <string name="home_pick_action_count">%1$s %2$s</string>
+    <string name="home_pick_all">Vše</string>
+    <string name="home_pick_none">Nic</string>
+    <string name="home_pick_playlist">Playlist</string>
+    <plurals name="home_delete_question">
+        <item quantity="one">Smazat tuto epizodu?</item>
+        <item quantity="few">Smazat %1$s epizody?</item>
+        <item quantity="many">Smazat %1$s epizody?</item>
+        <item quantity="other">Smazat %1$s epizod?</item>
+    </plurals>
+    <plurals name="home_delete_sheet_detail">
+        <item quantity="one">Odebere se její stažený soubor i úprava</item>
+        <item quantity="few">Odeberou se jejich stažené soubory i úpravy</item>
+        <item quantity="many">Odeberou se jejich stažené soubory i úpravy</item>
+        <item quantity="other">Odeberou se jejich stažené soubory i úpravy</item>
+    </plurals>
+
+    <string name="home_dismiss">Zavřít</string>
+    <plurals name="home_episodes_deleted">
+        <item quantity="one">Epizoda smazána</item>
+        <item quantity="few">%1$s epizody smazány</item>
+        <item quantity="many">%1$s epizody smazáno</item>
+        <item quantity="other">%1$s epizod smazáno</item>
+    </plurals>
+    <string name="home_no_new_episodes">Žádné nové epizody</string>
+    <plurals name="home_new_episodes">
+        <item quantity="one">%1$s nová epizoda</item>
+        <item quantity="few">%1$s nové epizody</item>
+        <item quantity="many">%1$s nové epizody</item>
+        <item quantity="other">%1$s nových epizod</item>
+    </plurals>
+    <string name="home_check_failed">Nové epizody se nepodařilo zkontrolovat</string>
+    <string name="home_no_connection">Chybí připojení</string>
+    <plurals name="home_shows">
+        <item quantity="one">%1$s pořad</item>
+        <item quantity="few">%1$s pořady</item>
+        <item quantity="many">%1$s pořadu</item>
+        <item quantity="other">%1$s pořadů</item>
+    </plurals>
+
+    <string name="home_removed_from">Odebráno z playlistu %1$s.</string>
+    <string name="home_playlist_empty">Prázdný. Podržte epizody na kartě Můj kanál nebo Stažené a klepněte na Playlist.</string>
+    <string name="home_to_top">Nahoru</string>
+    <plurals name="home_add_to_playlist">
+        <item quantity="one">Přidat %1$s do playlistu</item>
+        <item quantity="few">Přidat %1$s do playlistu</item>
+        <item quantity="many">Přidat %1$s do playlistu</item>
+        <item quantity="other">Přidat %1$s do playlistu</item>
+    </plurals>
+    <string name="home_new_playlist">Nový playlist</string>
+    <string name="home_playlist_name">Název</string>
+    <string name="home_create_playlist">Vytvořit playlist</string>
+
+    <string name="home_welcome_title">Klidný přehrávač podcastů</string>
+    <string name="home_welcome_intro">Sledujte své pořady. Nové epizody se stáhnou a počkají v Mém kanálu, i s kapitolami a přepisem od pořadu.</string>
+    <string name="home_welcome_ai_title">Úpravy AI, pokud chcete</string>
+    <string name="home_welcome_ai_ready">Nastaveno: nové epizody vynechají to, co byste stejně přeskočili, a dostanou kapitoly.</string>
+    <string name="home_welcome_ai_needs">Vynechá to, co byste stejně přeskočili, a přidá kapitoly. Potřebuje bezplatný klíč Groq a k tomu bezplatný klíč Gemini, nebo placený plán ChatGPT.</string>
+    <string name="home_welcome_set_up_ai">Nastavit úpravy AI</string>
+
+    <string name="home_paused">Pozastaveno</string>
+
+    <string name="home_move_title">Přesouvá se knihovna</string>
+    <string name="home_move_intro">Ze staré aplikace CompactCast: vaše pořady, stažené epizody, úpravy a nastavení. Nechte aplikaci otevřenou, proběhne to jen jednou.</string>
+    <string name="home_move_progress">%1$s z %2$s</string>
+    <string name="home_move_getting_ready">Připravuje se</string>
+    <string name="home_move_failed_title">Knihovnu se nepodařilo přesunout</string>
+    <string name="home_move_start_without">Začít bez ní</string>
+    <string name="home_move_err_no_answer">Stará aplikace CompactCast neodpověděla.</string>
+    <string name="home_move_err_couldnt_stop">Starou aplikaci CompactCast se nepodařilo zastavit.</string>
+    <string name="home_move_err_settings">Nastavení se nepodařilo uložit.</string>
+    <string name="home_move_err_stopped">Stará aplikace CompactCast přestala odpovídat.</string>
+    <string name="home_move_err_no_room">V telefonu není dost místa. Uvolněte místo a zkuste to znovu.</string>
+    <string name="home_move_err_copy">Ze staré aplikace CompactCast se nepodařilo zkopírovat %1$s. Zkuste to znovu.</string>
+    <string name="home_move_something_wrong">Něco se pokazilo.</string>
+    <string name="home_moved_title">CompactCast se přestěhoval</string>
+    <string name="home_moved_text">Vaše knihovna je teď v nové aplikaci Podcasty. Tuto starou kopii můžete odebrat.</string>
+    <string name="home_moved_open">Otevřít novou</string>
+    <string name="home_moved_remove">Odebrat tuto kopii</string>
+    <string name="home_search_hint">Hledat v pořadech</string>
+    <string name="home_search_reading">Poznámky k epizodám se načítají poprvé. Trvá to několik sekund.</string>
+    <string name="home_search_none">Žádné epizody nenalezeny</string>
+</resources>

@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="player_chapters">Capítulos</string>
+    <string name="player_transcript">Transcrição</string>
+    <string name="player_next_chapter">Capítulo seguinte</string>
+
+    <string name="player_show_scripture">Ver Escritura</string>
+    <string name="player_skip_theme">Saltar genérico</string>
+    <string name="player_skip_intro">Saltar intro</string>
+    <string name="player_skip_outro">Saltar final</string>
+
+    <string name="player_scripture_mode_on">Modo Escritura ligado neste programa.</string>
+    <string name="player_scripture_mode_off">Modo Escritura desligado neste programa.</string>
+
+    <plurals name="player_back_seconds">
+        <item quantity="one">Recuar %1$s segundo</item>
+        <item quantity="many">Recuar %1$s segundos</item>
+        <item quantity="other">Recuar %1$s segundos</item>
+    </plurals>
+    <plurals name="player_forward_seconds">
+        <item quantity="one">Avançar %1$s segundo</item>
+        <item quantity="many">Avançar %1$s segundos</item>
+        <item quantity="other">Avançar %1$s segundos</item>
+    </plurals>
+
+    <string name="player_audio_settings">Definições de áudio</string>
+    <string name="player_speed_value">Velocidade %1$s</string>
+    <string name="player_sleep_timer">Temporizador de sono</string>
+    <string name="player_more_options">Mais opções</string>
+
+    <plurals name="player_sleep_short_minutes">
+        <item quantity="one">%1$sm</item>
+        <item quantity="many">%1$sm</item>
+        <item quantity="other">%1$sm</item>
+    </plurals>
+    <string name="player_sleep_short_chapter">cap.</string>
+    <string name="player_sleep_short_episode">ep.</string>
+
+    <string name="player_skipped_line">Saltado: %1$s · %2$s</string>
+    <string name="player_play_anyway">Ouvir mesmo assim</string>
+    <string name="player_skipped">Saltado: %1$s.</string>
+
+    <string name="player_cut_intro">intro</string>
+    <string name="player_cut_outro">final</string>
+    <string name="player_cut_sexual">conteúdo sexual</string>
+    <string name="player_cut_chapter">capítulo “%1$s”</string>
+
+    <string name="player_chapter_current">Capítulo atual</string>
+    <string name="player_already_heard">Já ouvido</string>
+    <string name="player_chapter_upcoming">Capítulo por ouvir</string>
+    <string name="player_play_chapter">Reproduzir capítulo</string>
+    <string name="player_include_chapter">Incluir capítulo</string>
+    <string name="player_reads">Leitura: %1$s</string>
+
+    <string name="player_scripture_in_episode">Escritura neste episódio</string>
+    <plurals name="player_verses">
+        <item quantity="one">%1$s versículo</item>
+        <item quantity="many">%1$s versículos</item>
+        <item quantity="other">%1$s versículos</item>
+    </plurals>
+    <string name="player_scripture_mode">Modo Escritura</string>
+    <string name="player_close_scripture">Fechar Escritura</string>
+    <string name="player_page_of">%1$s de %2$s</string>
+    <string name="player_hold_page">Fixar página</string>
+    <string name="player_follow">Seguir</string>
+
+    <string name="player_read_freely">Ler à vontade</string>
+    <string name="player_resume_follow">Voltar a seguir</string>
+    <string name="player_following_playback">A seguir a reprodução</string>
+    <string name="player_reading">A ler</string>
+    <string name="player_reading_mode">Modo de leitura</string>
+    <string name="player_leave_reading_mode">Sair do modo de leitura</string>
+    <string name="player_reading_mode_hint">Desliza para virar a página. Toca para voltar. Mantém o dedo numa frase para a guardar.</string>
+    <string name="player_highlight">Destacar</string>
+    <string name="player_passage_current">Passagem atual</string>
+    <string name="player_passage_upcoming">Passagem por ouvir</string>
+    <string name="player_play_from">Reproduzir a partir de %1$s</string>
+    <string name="player_rename_speaker">Mudar o nome do orador</string>
+    <string name="player_keep_section">Manter esta parte</string>
+
+    <string name="player_speaker">Orador</string>
+    <string name="player_speaker_number">Orador %1$s</string>
+    <string name="player_speaker_quote">“%1$s”</string>
+
+    <string name="player_audio">Áudio</string>
+    <string name="player_speed_normal">Normal</string>
+    <string name="player_speed">Velocidade</string>
+    <string name="player_slower">Mais lento</string>
+    <string name="player_faster">Mais rápido</string>
+    <string name="player_smart_speed">Velocidade inteligente</string>
+    <string name="player_smart_speed_detail">Silêncios mais curtos</string>
+    <string name="player_voice_boost">Voice Boost</string>
+    <string name="player_voice_boost_detail">Vozes mais fortes e uniformes</string>
+    <string name="player_skip_cuts">Saltar cortes</string>
+    <string name="player_skip_cuts_detail">Salta as partes marcadas</string>
+    <string name="player_cut_key_sponsors">Patrocínios</string>
+    <string name="player_cut_key_music">Música</string>
+    <string name="player_cut_key_other">Outros</string>
+    <string name="player_custom_speed">Só para este podcast</string>
+    <string name="player_custom_speed_detail">Velocidade própria</string>
+    <string name="player_custom_speed_on">%1$s tem a sua própria velocidade.</string>
+    <string name="player_custom_speed_off">%1$s usa a tua velocidade habitual.</string>
+
+    <string name="player_headphones">Auscultadores</string>
+    <string name="player_headphones_connected">Conectados</string>
+    <string name="player_headphones_not_connected">Não conectados</string>
+    <string name="player_headphones_none_paired">Nenhum emparelhado</string>
+    <plurals name="player_headphones_paired">
+        <item quantity="one">%1$s emparelhado</item>
+        <item quantity="many">%1$s emparelhados</item>
+        <item quantity="other">%1$s emparelhados</item>
+    </plurals>
+    <string name="player_headphones_manage">Gerir</string>
+    <string name="player_headphones_pair">Emparelhar</string>
+    <string name="player_headphones_connect">Conectar</string>
+    <string name="player_headphones_manage_description">Gerir auscultadores</string>
+    <string name="player_headphones_pair_description">Emparelhar auscultadores</string>
+    <string name="player_headphones_connect_description">Conectar auscultadores</string>
+
+    <string name="player_sleep_stopping_in">Termina daqui a %1$s</string>
+    <plurals name="player_sleep_in_minutes">
+        <item quantity="one">Daqui a %1$s minuto</item>
+        <item quantity="many">Daqui a %1$s minutos</item>
+        <item quantity="other">Daqui a %1$s minutos</item>
+    </plurals>
+    <string name="player_sleep_in_hour">Daqui a 1 hora</string>
+    <string name="player_sleep_after_chapter">Parar no fim deste capítulo</string>
+    <string name="player_sleep_after_episode">Parar no fim deste episódio</string>
+    <string name="player_sleep_turn_off">Desligar temporizador</string>
+    <plurals name="player_sleep_stopping_minutes">
+        <item quantity="one">Termina daqui a %1$s minuto.</item>
+        <item quantity="many">Termina daqui a %1$s minutos.</item>
+        <item quantity="other">Termina daqui a %1$s minutos.</item>
+    </plurals>
+    <string name="player_sleep_chapter_set">Termina no fim deste capítulo.</string>
+    <string name="player_sleep_episode_set">Termina no fim deste episódio.</string>
+    <string name="player_sleep_off">Temporizador de sono desligado.</string>
+
+    <string name="player_snip_moment">Recortar este momento</string>
+    <string name="player_scripture_count">Escritura (%1$s)</string>
+    <string name="player_snips_count">Recortes (%1$s)</string>
+    <string name="player_clean_listening">Escuta limpa</string>
+    <string name="player_this_episode">Este episódio</string>
+    <string name="player_all_chapters_on_action">Ligar todos os capítulos</string>
+    <string name="player_all_chapters_on">Todos os capítulos ligados.</string>
+    <string name="player_episode_details">Notas, cortes e detalhes</string>
+    <string name="player_go_to_show">Ir para o programa</string>
+    <string name="player_show_settings">Definições do programa</string>
+    <string name="player_mark_played">Marcar como reproduzido</string>
+    <string name="player_stop_playing">Parar a reprodução</string>
+
+    <string name="player_in_this_episode">Neste episódio</string>
+    <string name="player_muting_less_exact">O silenciamento pode ser menos exato neste episódio.</string>
+    <plurals name="player_playing_in_seconds">
+        <item quantity="one">Começa daqui a %1$s segundo</item>
+        <item quantity="many">Começa daqui a %1$s segundos</item>
+        <item quantity="other">Começa daqui a %1$s segundos</item>
+    </plurals>
+    <string name="player_play_now">Reproduzir já</string>
+
+    <string name="player_content_language">Linguagem</string>
+    <string name="player_content_gods_name">Nome de Deus em vão</string>
+    <string name="player_content_sexual">Conteúdo sexual</string>
+    <string name="player_content_none">Nada encontrado</string>
+    <plurals name="player_content_swear_words">
+        <item quantity="one">%1$s palavrão: %2$s</item>
+        <item quantity="many">%1$s palavrões: %2$s</item>
+        <item quantity="other">%1$s palavrões: %2$s</item>
+    </plurals>
+    <string name="player_content_once">Uma vez</string>
+    <plurals name="player_content_times">
+        <item quantity="one">%1$s vez</item>
+        <item quantity="many">%1$s vezes</item>
+        <item quantity="other">%1$s vezes</item>
+    </plurals>
+    <string name="player_content_not_checked_no_ai">Não verificado: sem edição com IA</string>
+    <string name="player_content_not_checked_old">Não verificado: editado antes de o CompactCast o procurar</string>
+    <plurals name="player_content_moments">
+        <item quantity="one">%1$s momento</item>
+        <item quantity="many">%1$s momentos</item>
+        <item quantity="other">%1$s momentos</item>
+    </plurals>
+
+    <string name="player_clean_mutes_swearing">Silencia palavrões</string>
+    <string name="player_clean_mutes_swearing_gods_name">Silencia palavrões e o nome de Deus em vão</string>
+    <string name="player_clean_skips_sexual">salta conteúdo sexual</string>
+
+    <string name="player_error_stream">Não foi possível reproduzir este episódio a partir da internet. Volta a reproduzi-lo quando estiver descarregado.</string>
+    <string name="player_error_play">Não foi possível reproduzir este episódio.</string>
+    <string name="player_playing_next">A reproduzir o seguinte: %1$s</string>
+    <string name="player_up_next">A seguir: %1$s</string>
+    <string name="player_finished">Terminado.</string>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Words shared by many screens. Every sentence the listener sees is in a strings_*.xml file here (English) and in each
+  values-xx folder (the Kompakt's other languages); see Words.kt and docs/translating.md.
+  In the words: %1$s, %2$s are filled in by the app, in that order in English; another language may put them in
+  another order but must keep them all.
+-->
+<resources>
+    <!-- Under the app's icon on the phone's list of apps, and the title of its home screen. One short word: the phone
+         cuts the name under an icon at about 9 letters. -->
+    <string name="app_label">Podcasts</string>
+    <!-- Under the icon of the old copy of the app (the one from before it moved to a new app ID), only while both
+         are on the phone. About 12 letters at most. -->
+    <string name="app_label_old">Old Podcasts</string>
+    <!-- The app's own name. Never translated. -->
+    <string name="app_name" translatable="false">CompactCast</string>
+
+    <!-- Buttons and header actions used on many screens. Each one short word. -->
+    <string name="common_cancel">Cancel</string>
+    <string name="common_done">Done</string>
+    <string name="common_save">Save</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_remove">Remove</string>
+    <!-- On the white banner after deleting or marking something: puts it back. -->
+    <string name="common_undo">Undo</string>
+    <string name="common_add">Add</string>
+    <string name="common_open">Open</string>
+    <!-- A button after something failed: do it again. -->
+    <string name="common_try_again">Try again</string>
+    <!-- Read aloud by a screen reader for the ← arrow at the top left. Never drawn. -->
+    <string name="common_back">Back</string>
+    <!-- Read aloud by a screen reader for the ✕ that closes a banner or a selection. Never drawn. -->
+    <string name="common_close">Close</string>
+    <!-- The Settings screen's title, and what a screen reader says for the sliders icon that opens it. -->
+    <string name="common_settings">Settings</string>
+    <!-- Read aloud by a screen reader for the magnifier icon; also the search screens' box. -->
+    <string name="common_search">Search</string>
+    <!-- Playing controls, on buttons and read aloud by a screen reader. -->
+    <string name="common_play">Play</string>
+    <string name="common_pause">Pause</string>
+    <!-- Carries on an episode from where it was left. -->
+    <string name="common_resume">Resume</string>
+    <!-- Read aloud by a screen reader for the ▲ and ▼ arrows of the scroll bar: they turn a list one page. Never drawn. -->
+    <string name="common_previous_page">Previous page</string>
+    <string name="common_next_page">Next page</string>
+    <!-- A switch's value on a Settings row. -->
+    <string name="common_on">On</string>
+    <string name="common_off">Off</string>
+</resources>

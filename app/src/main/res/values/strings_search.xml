@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Settings' search: other words someone might type to find each setting, beside its name and where it is (the names
+  themselves are in strings_settings.xml, the same words as on the Settings screens). These are never shown, only
+  searched.
+
+  For translators: each string is a list of words separated by spaces, the words someone might type for that setting
+  in your language. They needn't be a translation word for word, and there can be more or fewer of them: synonyms,
+  everyday words, the forms people would type first. Each typed word is matched against the start of these words, so
+  "swear" finds "swearing"; apostrophes and hyphens are ignored ("Wi-Fi" is found as "wifi"). English terms people commonly use in
+  your language too ("wifi", "AI", "opml", "playlist") may stay alongside your own words, and names (Gemini, ChatGPT,
+  OpenAI, Google, Groq, Ko-fi, slowpixels, CompactCast) stay as they are. Some words are only here to be searched
+  and never appear on screen, like "ads" and "sponsors" for Skip cuts: keep words like those in your language too.
+-->
+<resources>
+    <!-- Playback -->
+    <string name="search_words_playback">play</string>
+    <string name="search_words_speed">normal faster slower 1.2 1.5 2x</string>
+    <string name="search_words_skip_back">rewind seconds jump</string>
+    <string name="search_words_skip_ahead">forward seconds jump</string>
+    <string name="search_words_smart_speed">shorten silences pauses</string>
+    <string name="search_words_play_next">autoplay continuous up next queue</string>
+    <string name="search_words_full_time">chapter bar remaining length clock</string>
+    <string name="search_words_background_play">battery optimization stops locked screen off</string>
+
+    <!-- My Feed -->
+    <string name="search_words_my_feed">feed</string>
+    <string name="search_words_order">sort newest oldest shortest by show</string>
+    <string name="search_words_per_show">limit how many</string>
+    <string name="search_words_group_feed">ready in progress groups</string>
+    <string name="search_words_check_new">refresh update every hour hours</string>
+    <string name="search_words_wifi_only">wifi mobile data cellular downloads</string>
+
+    <!-- Display -->
+    <string name="search_words_display">look appearance</string>
+    <string name="search_words_tabs">tab bar order hide show new shows downloads playlists snips</string>
+    <string name="search_words_look_feed">artwork pictures list look</string>
+    <string name="search_words_look_shows">artwork pictures grid list look</string>
+    <string name="search_words_player_art">artwork picture cover now playing calm</string>
+    <string name="search_words_notes_links">links web browser show notes hyperlinks urls</string>
+    <string name="search_words_new_episodes">automatic download auto ask ignore all shows</string>
+
+    <!-- Clean listening -->
+    <string name="search_words_clean_listening">mute swearing swear words profanity curse language</string>
+    <!-- "e" is the E mark on explicit episodes. -->
+    <string name="search_words_hide_explicit">explicit e filter</string>
+    <string name="search_words_gods_name">oh my god mute</string>
+    <string name="search_words_skip_sexual">sex</string>
+    <!-- "What's in it" is the name of the card this switch turns on. -->
+    <string name="search_words_content_summary">what\'s in it notice warning first play</string>
+    <string name="search_words_notice_autoplay">countdown autoplay five</string>
+
+    <!-- AI editing -->
+    <string name="search_words_ai_editing">ai artificial intelligence edits</string>
+    <string name="search_words_scan_setup">camera code keys setup slowpixels</string>
+    <string name="search_words_ai_editor">gemini chatgpt openai google sign in plan model</string>
+    <string name="search_words_gemini_key">google api</string>
+    <string name="search_words_transcription">groq on this phone offline speech transcript</string>
+    <string name="search_words_groq_key">api</string>
+    <string name="search_words_turbo">faster</string>
+    <!-- Skip cuts skips what the AI marked: sponsor reads (ads), plugs, intros and theme music. "ads" and "sponsors"
+         are only searched, never shown: keep your language's words for them. -->
+    <string name="search_words_skip_cuts">marked sections sponsors plugs ads intro theme</string>
+    <string name="search_words_new_shows">start as ai edits chapters only transcript only as is</string>
+    <string name="search_words_your_instructions">prompt rules custom</string>
+
+    <!-- Snips -->
+    <string name="search_words_snips">snip save moment quotes highlights</string>
+    <!-- For each place snips can be sent (Notion, Readwise, Obsidian). -->
+    <string name="search_words_snip_tool">connect send export</string>
+    <string name="search_words_snips_auto_send">auto</string>
+
+    <!-- Hidden tabs and About -->
+    <string name="search_words_hidden_tabs">tabs off</string>
+    <string name="search_words_about">info</string>
+    <string name="search_words_version">update compactcast</string>
+    <string name="search_words_buy_coffee">tip donate donation support kofi ko-fi thanks</string>
+    <string name="search_words_export_shows">opml backup save subscriptions</string>
+    <string name="search_words_time_saved">minutes swears muted</string>
+    <string name="search_words_report_problem">bug feedback help support crash</string>
+    <string name="search_words_welcome">intro start tour</string>
+    <!-- For Privacy and terms, and for each document in it. -->
+    <string name="search_words_legal">legal policy license licence gdpr data contact email author developer maker who made</string>
+    <string name="search_words_legal_doc">legal document read</string>
+</resources>

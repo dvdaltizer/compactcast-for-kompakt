@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Forme d’adresse : « vous ». Les boutons sont à l’infinitif. -->
+<resources>
+    <string name="app_label">Podcasts</string>
+    <string name="app_label_old">Ex-Podcasts</string>
+
+    <string name="common_cancel">Annuler</string>
+    <string name="common_done">Terminé</string>
+    <string name="common_save">Valider</string>
+    <string name="common_delete">Supprimer</string>
+    <string name="common_remove">Retirer</string>
+    <string name="common_undo">Annuler</string>
+    <string name="common_add">Ajouter</string>
+    <string name="common_open">Ouvrir</string>
+    <string name="common_try_again">Réessayer</string>
+    <string name="common_back">Retour</string>
+    <string name="common_close">Fermer</string>
+    <string name="common_settings">Paramètres</string>
+    <string name="common_search">Recherche</string>
+    <string name="common_play">Lecture</string>
+    <string name="common_pause">Pause</string>
+    <string name="common_resume">Reprendre</string>
+    <string name="common_previous_page">Page précédente</string>
+    <string name="common_next_page">Page suivante</string>
+    <string name="common_on">Activé</string>
+    <string name="common_off">Désactivé</string>
+</resources>

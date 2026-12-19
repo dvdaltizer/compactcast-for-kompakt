@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="player_chapters">Kapitoly</string>
+    <string name="player_transcript">Přepis</string>
+    <string name="player_next_chapter">Další kapitola</string>
+
+    <string name="player_show_scripture">Zobrazit Písmo</string>
+    <string name="player_skip_theme">Přeskočit znělku</string>
+    <string name="player_skip_intro">Přeskočit úvod</string>
+    <string name="player_skip_outro">Přeskočit závěr</string>
+
+    <string name="player_scripture_mode_on">Režim Písma je u tohoto pořadu zapnutý.</string>
+    <string name="player_scripture_mode_off">Režim Písma je u tohoto pořadu vypnutý.</string>
+
+    <plurals name="player_back_seconds">
+        <item quantity="one">Zpět o %1$s sekundu</item>
+        <item quantity="few">Zpět o %1$s sekundy</item>
+        <item quantity="many">Zpět o %1$s sekundy</item>
+        <item quantity="other">Zpět o %1$s sekund</item>
+    </plurals>
+    <plurals name="player_forward_seconds">
+        <item quantity="one">Vpřed o %1$s sekundu</item>
+        <item quantity="few">Vpřed o %1$s sekundy</item>
+        <item quantity="many">Vpřed o %1$s sekundy</item>
+        <item quantity="other">Vpřed o %1$s sekund</item>
+    </plurals>
+
+    <string name="player_audio_settings">Nastavení zvuku</string>
+    <string name="player_speed_value">Rychlost %1$s</string>
+    <string name="player_sleep_timer">Časovač vypnutí</string>
+    <string name="player_more_options">Další možnosti</string>
+
+    <plurals name="player_sleep_short_minutes">
+        <item quantity="one">%1$s min</item>
+        <item quantity="few">%1$s min</item>
+        <item quantity="many">%1$s min</item>
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <string name="player_sleep_short_chapter">kap.</string>
+    <string name="player_sleep_short_episode">ep.</string>
+
+    <string name="player_skipped_line">Přeskočeno: %1$s · %2$s</string>
+    <string name="player_play_anyway">Přesto přehrát</string>
+    <string name="player_skipped">Přeskočeno: %1$s.</string>
+
+    <string name="player_cut_intro">úvod</string>
+    <string name="player_cut_outro">závěr</string>
+    <string name="player_cut_sexual">sexuální obsah</string>
+    <string name="player_cut_chapter">kapitola „%1$s“</string>
+
+    <string name="player_chapter_current">Aktuální kapitola</string>
+    <string name="player_already_heard">Už slyšeno</string>
+    <string name="player_chapter_upcoming">Nadcházející kapitola</string>
+    <string name="player_play_chapter">Přehrát kapitolu</string>
+    <string name="player_include_chapter">Zahrnout kapitolu</string>
+    <string name="player_reads">Čte se %1$s</string>
+
+    <string name="player_scripture_in_episode">Písmo v této epizodě</string>
+    <plurals name="player_verses">
+        <item quantity="one">%1$s verš</item>
+        <item quantity="few">%1$s verše</item>
+        <item quantity="many">%1$s verše</item>
+        <item quantity="other">%1$s veršů</item>
+    </plurals>
+    <string name="player_scripture_mode">Režim Písma</string>
+    <string name="player_close_scripture">Zavřít Písmo</string>
+    <string name="player_page_of">%1$s z %2$s</string>
+    <string name="player_hold_page">Ponechat stránku</string>
+    <string name="player_follow">Sledovat</string>
+
+    <string name="player_read_freely">Číst volně</string>
+    <string name="player_resume_follow">Znovu sledovat</string>
+    <string name="player_following_playback">Sleduje přehrávání</string>
+    <string name="player_reading">Volné čtení</string>
+    <string name="player_reading_mode">Režim čtení</string>
+    <string name="player_leave_reading_mode">Ukončit režim čtení</string>
+    <string name="player_reading_mode_hint">Přejetím otočíte stránku. Klepnutím se vrátíte. Podržením věty ji uložíte.</string>
+    <string name="player_highlight">Zvýraznit</string>
+    <string name="player_passage_current">Aktuální pasáž</string>
+    <string name="player_passage_upcoming">Nadcházející pasáž</string>
+    <string name="player_play_from">Přehrát od %1$s</string>
+    <string name="player_rename_speaker">Přejmenovat mluvčího</string>
+    <string name="player_keep_section">Ponechat tento úsek</string>
+
+    <string name="player_speaker">Mluvčí</string>
+    <string name="player_speaker_number">Mluvčí %1$s</string>
+    <string name="player_speaker_quote">„%1$s“</string>
+
+    <string name="player_audio">Zvuk</string>
+    <string name="player_speed_normal">Normální</string>
+    <string name="player_speed">Rychlost</string>
+    <string name="player_slower">Pomaleji</string>
+    <string name="player_faster">Rychleji</string>
+    <string name="player_smart_speed">Chytrá rychlost</string>
+    <string name="player_smart_speed_detail">Kratší pauzy</string>
+    <string name="player_voice_boost">Voice Boost</string>
+    <string name="player_voice_boost_detail">Hlasitější a vyrovnanější hlasy</string>
+    <string name="player_skip_cuts">Přeskakovat střihy</string>
+    <string name="player_skip_cuts_detail">Přeskakuje označené úseky</string>
+    <string name="player_cut_key_sponsors">Sponzoři</string>
+    <string name="player_cut_key_music">Hudba</string>
+    <string name="player_cut_key_other">Ostatní</string>
+    <string name="player_custom_speed">Vlastní pro tento podcast</string>
+    <string name="player_custom_speed_detail">Rychlost jen pro tento pořad</string>
+    <string name="player_custom_speed_on">%1$s má vlastní rychlost.</string>
+    <string name="player_custom_speed_off">%1$s používá vaši obvyklou rychlost.</string>
+
+    <string name="player_headphones">Sluchátka</string>
+    <string name="player_headphones_connected">Připojeno</string>
+    <string name="player_headphones_not_connected">Nepřipojeno</string>
+    <string name="player_headphones_none_paired">Žádná spárovaná</string>
+    <plurals name="player_headphones_paired">
+        <item quantity="one">Spárováno: %1$s</item>
+        <item quantity="few">Spárováno: %1$s</item>
+        <item quantity="many">Spárováno: %1$s</item>
+        <item quantity="other">Spárováno: %1$s</item>
+    </plurals>
+    <string name="player_headphones_manage">Spravovat</string>
+    <string name="player_headphones_pair">Spárovat</string>
+    <string name="player_headphones_connect">Připojit</string>
+    <string name="player_headphones_manage_description">Spravovat sluchátka</string>
+    <string name="player_headphones_pair_description">Spárovat sluchátka</string>
+    <string name="player_headphones_connect_description">Připojit sluchátka</string>
+
+    <string name="player_sleep_stopping_in">Zastaví se za %1$s</string>
+    <plurals name="player_sleep_in_minutes">
+        <item quantity="one">Za %1$s minutu</item>
+        <item quantity="few">Za %1$s minuty</item>
+        <item quantity="many">Za %1$s minuty</item>
+        <item quantity="other">Za %1$s minut</item>
+    </plurals>
+    <string name="player_sleep_in_hour">Za 1 hodinu</string>
+    <string name="player_sleep_after_chapter">Zastavit po této kapitole</string>
+    <string name="player_sleep_after_episode">Zastavit po této epizodě</string>
+    <string name="player_sleep_turn_off">Vypnout časovač</string>
+    <plurals name="player_sleep_stopping_minutes">
+        <item quantity="one">Zastaví se za %1$s minutu.</item>
+        <item quantity="few">Zastaví se za %1$s minuty.</item>
+        <item quantity="many">Zastaví se za %1$s minuty.</item>
+        <item quantity="other">Zastaví se za %1$s minut.</item>
+    </plurals>
+    <string name="player_sleep_chapter_set">Zastaví se na konci této kapitoly.</string>
+    <string name="player_sleep_episode_set">Zastaví se na konci této epizody.</string>
+    <string name="player_sleep_off">Časovač vypnut.</string>
+
+    <string name="player_snip_moment">Uložit úryvek</string>
+    <string name="player_scripture_count">Písmo (%1$s)</string>
+    <string name="player_snips_count">Úryvky (%1$s)</string>
+    <string name="player_clean_listening">Čistý poslech</string>
+    <string name="player_this_episode">Tato epizoda</string>
+    <string name="player_all_chapters_on_action">Zapnout všechny kapitoly</string>
+    <string name="player_all_chapters_on">Všechny kapitoly zapnuty.</string>
+    <string name="player_episode_details">Poznámky, střihy a další</string>
+    <string name="player_go_to_show">Přejít na pořad</string>
+    <string name="player_show_settings">Nastavení pořadu</string>
+    <string name="player_mark_played">Označit jako přehranou</string>
+    <string name="player_stop_playing">Zastavit přehrávání</string>
+
+    <string name="player_in_this_episode">V této epizodě</string>
+    <string name="player_muting_less_exact">U této epizody může být ztlumení méně přesné.</string>
+    <plurals name="player_playing_in_seconds">
+        <item quantity="one">Přehraje se za %1$s sekundu</item>
+        <item quantity="few">Přehraje se za %1$s sekundy</item>
+        <item quantity="many">Přehraje se za %1$s sekundy</item>
+        <item quantity="other">Přehraje se za %1$s sekund</item>
+    </plurals>
+    <string name="player_play_now">Přehrát hned</string>
+
+    <string name="player_content_language">Sprostá slova</string>
+    <string name="player_content_gods_name">Boží jméno nadarmo</string>
+    <string name="player_content_sexual">Sexuální obsah</string>
+    <string name="player_content_none">Nic nenalezeno</string>
+    <plurals name="player_content_swear_words">
+        <item quantity="one">%1$s sprosté slovo: %2$s</item>
+        <item quantity="few">%1$s sprostá slova: %2$s</item>
+        <item quantity="many">%1$s sprostého slova: %2$s</item>
+        <item quantity="other">%1$s sprostých slov: %2$s</item>
+    </plurals>
+    <string name="player_content_once">Jednou</string>
+    <plurals name="player_content_times">
+        <item quantity="one">%1$skrát</item>
+        <item quantity="few">%1$skrát</item>
+        <item quantity="many">%1$skrát</item>
+        <item quantity="other">%1$skrát</item>
+    </plurals>
+    <string name="player_content_not_checked_no_ai">Nezkontrolováno: bez úpravy AI</string>
+    <string name="player_content_not_checked_old">Nezkontrolováno: upraveno dřív, než to CompactCast uměl</string>
+    <plurals name="player_content_moments">
+        <item quantity="one">%1$s okamžik</item>
+        <item quantity="few">%1$s okamžiky</item>
+        <item quantity="many">%1$s okamžiku</item>
+        <item quantity="other">%1$s okamžiků</item>
+    </plurals>
+
+    <string name="player_clean_mutes_swearing">Ztlumí sprostá slova</string>
+    <string name="player_clean_mutes_swearing_gods_name">Ztlumí sprostá slova a Boží jméno nadarmo</string>
+    <string name="player_clean_skips_sexual">přeskočí sexuální obsah</string>
+
+    <string name="player_error_stream">Epizodu se nepodařilo streamovat. Přehrajte ji znovu, až se stáhne.</string>
+    <string name="player_error_play">Tuto epizodu se nepodařilo přehrát.</string>
+    <string name="player_playing_next">Přehrává se další: %1$s</string>
+    <string name="player_up_next">Na řadě: %1$s</string>
+    <string name="player_finished">Dohráno.</string>
+</resources>

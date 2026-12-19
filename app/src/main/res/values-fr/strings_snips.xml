@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="snips_title">Extraits</string>
+    <string name="snips_none">Aucun extrait. Dans le lecteur, choisissez Plus › Garder ce moment.</string>
+    <string name="snips_copy">Copier</string>
+    <string name="snips_edit">Modifier</string>
+    <string name="snips_send">Envoyer</string>
+    <string name="snips_clip_label">Extrait</string>
+    <string name="snips_copied">Copié. Collez-le dans Notes.</string>
+
+    <string name="snips_changed">Extrait modifié.</string>
+    <string name="snips_snipped_tab">Extrait gardé. Il est dans l’onglet Extraits.</string>
+    <string name="snips_snipped_more">Extrait gardé. Il est dans Plus › Extraits.</string>
+    <string name="snips_deleted">Extrait supprimé.</string>
+    <string name="snips_not_downloaded">Cet épisode n’est plus téléchargé.</string>
+    <string name="snips_untitled">Extrait</string>
+
+    <string name="snips_sent_to">Envoyé à %1$s.</string>
+    <string name="snips_send_failed">Impossible d’envoyer à %1$s : %2$s</string>
+    <string name="snips_send_failed_unknown">erreur</string>
+    <string name="snips_connect_first">Connectez Notion, Readwise ou Obsidian dans Paramètres › Extraits.</string>
+    <string name="snips_connect_notion">Connectez Notion dans Paramètres › Extraits.</string>
+    <string name="snips_connect_readwise">Connectez Readwise dans Paramètres › Extraits.</string>
+    <string name="snips_choose_obsidian_folder">Choisissez un dossier Obsidian dans Paramètres › Extraits.</string>
+    <string name="snips_obsidian_couldnt_create">Impossible de créer la note dans le dossier Obsidian.</string>
+    <string name="snips_obsidian_couldnt_write">Impossible d’écrire la note.</string>
+
+    <string name="snips_connected">Connecté</string>
+    <string name="snips_send_automatically">Envoi automatique des extraits</string>
+
+    <string name="snips_paste_notion_secret">Coller le secret (ntn_…)</string>
+    <string name="snips_paste_token">Coller le jeton d’accès</string>
+    <string name="snips_connect">Connecter</string>
+    <string name="snips_choose_folder">Choisir un dossier</string>
+    <string name="snips_choose_other_folder">Choisir un autre dossier</string>
+    <string name="snips_disconnect">Déconnecter</string>
+    <string name="snips_connecting">Connexion…</string>
+    <string name="snips_connected_to">Connecté : %1$s.</string>
+    <string name="snips_connected_done">Connecté.</string>
+    <string name="snips_couldnt_connect">Connexion impossible.</string>
+    <string name="snips_obsidian_saved_in">Les extraits seront enregistrés dans %1$s.</string>
+    <string name="snips_couldnt_use_folder">Impossible d’utiliser ce dossier.</string>
+    <string name="snips_readwise_refused">Readwise n’a pas accepté ce jeton.</string>
+    <string name="snips_notion_no_pages">Aucune page n’est encore partagée avec cette connexion. Dans Notion, ouvrez une page, choisissez ••• › Connexions et ajoutez-la, puis réessayez.</string>
+    <string name="snips_tool_connected">%1$s connecté.</string>
+    <string name="snips_tool_disconnected">%1$s déconnecté.</string>
+    <string name="snips_obsidian_folder_chosen">Dossier Obsidian choisi.</string>
+    <string name="snips_notion_database_in_page">%1$s dans %2$s</string>
+    <string name="snips_notion_your_page">votre page</string>
+    <string name="snips_folder">Dossier</string>
+
+    <string name="snips_how_to_connect">Comment le connecter</string>
+    <string name="snips_notion_step_1">1. Sur un ordinateur, allez sur notion.so/profile/integrations et créez une intégration interne nommée CompactCast. Copiez son secret.</string>
+    <string name="snips_notion_step_2">2. Dans Notion, ouvrez la page où ranger les extraits, choisissez ••• › Connexions et ajoutez CompactCast.</string>
+    <string name="snips_notion_step_3">3. Pour mettre le secret sur ce téléphone, envoyez-le à vous-même par message et copiez-le ici. Collez-le ci-dessus et touchez Connecter. CompactCast crée une base de données « CompactCast Snips » sur cette page.</string>
+    <string name="snips_readwise_step_1">1. Dans un navigateur, allez sur readwise.io/access_token en étant connecté à Readwise.</string>
+    <string name="snips_readwise_step_2">2. Copiez le jeton d’accès. Pour le mettre sur ce téléphone, envoyez-le à vous-même par message et copiez-le ici.</string>
+    <string name="snips_readwise_step_3">3. Collez-le ci-dessus et touchez Connecter. Les extraits arrivent comme surlignages, groupés par épisode.</string>
+    <string name="snips_obsidian_step_1">1. Touchez Choisir un dossier et sélectionnez votre coffre, ou un dossier à l’intérieur (par exemple « Podcasts »).</string>
+    <string name="snips_obsidian_step_2">2. Chaque épisode a une note avec tous ses extraits, mise à jour à chaque ajout.</string>
+    <string name="snips_obsidian_step_3">Si votre coffre est synchronisé (Obsidian Sync, Syncthing), les notes arrivent aussi sur vos autres appareils.</string>
+
+    <string name="snips_edit_title">Extrait</string>
+    <string name="snips_edit_no_transcript">Cet épisode n’a pas de transcription où choisir des lignes.</string>
+    <string name="snips_edit_choosing">Choix du passage…</string>
+    <string name="snips_edit_help">Touchez une ligne pour allonger ou raccourcir l’extrait.</string>
+    <string name="snips_edit_pressed">QUAND VOUS AVEZ APPUYÉ</string>
+    <string name="snips_edit_play_chosen">Lire les lignes choisies</string>
+    <string name="snips_edit_length">%1$s de long</string>
+    <string name="snips_edit_save">Garder l’extrait</string>
+</resources>

@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="home_add_podcast">Podcast toevoegen</string>
+    <string name="home_empty_add">Voeg een podcast toe met +.</string>
+    <string name="home_feed_caught_up">Je bent helemaal bij.</string>
+    <string name="home_feed_nothing_edited">Nog niets bewerkt.</string>
+    <string name="home_group_ready">Klaar</string>
+    <string name="home_group_editing">In bewerking</string>
+    <string name="home_group_in_progress">Begonnen</string>
+    <string name="home_group_not_edited">Niet bewerkt</string>
+    <string name="home_new_empty">Niets nieuws in 2 weken.</string>
+    <string name="home_downloads_empty">Niets gedownload.</string>
+    <string name="home_check_new">Nieuwe afleveringen zoeken</string>
+    <string name="home_checking_new">Bezig met zoeken naar nieuwe afleveringen</string>
+    <string name="home_limit_all">Alle</string>
+    <string name="home_policy_automatic">Automatisch</string>
+    <string name="home_policy_ask">Eerst vragen</string>
+    <string name="home_policy_ignore">Negeren</string>
+    <plurals name="home_show_new_count">
+        <item quantity="one">%1$s nieuw</item>
+        <item quantity="other">%1$s nieuw</item>
+    </plurals>
+    <plurals name="home_episodes">
+        <item quantity="one">%1$s aflevering</item>
+        <item quantity="other">%1$s afleveringen</item>
+    </plurals>
+
+    <string name="home_show_title">Show</string>
+    <string name="home_show_settings">Showinstellingen</string>
+    <string name="home_loading">Laden…</string>
+    <string name="home_feed_load_failed">De feed kon niet worden geladen.</string>
+    <string name="home_latest_episodes">Nieuwste afleveringen</string>
+    <plurals name="home_explicit_hidden">
+        <item quantity="one">%1$s expliciete aflevering verborgen</item>
+        <item quantity="other">%1$s expliciete afleveringen verborgen</item>
+    </plurals>
+    <string name="home_feed_no_limit">geen limiet in Mijn feed</string>
+    <string name="home_feed_all">alle in Mijn feed</string>
+    <plurals name="home_feed_up_to">
+        <item quantity="one">tot %1$s in Mijn feed</item>
+        <item quantity="other">tot %1$s in Mijn feed</item>
+    </plurals>
+
+    <string name="home_mode_ai">AI-bewerkt</string>
+    <string name="home_mode_chapters">Alleen hoofdstukken</string>
+    <string name="home_mode_transcript">Alleen transcript</string>
+    <string name="home_mode_as_is">Origineel</string>
+    <string name="home_mode_ai_detail">Knipt sponsors en meer, voegt hoofdstukken toe</string>
+    <string name="home_mode_chapters_detail">Voegt hoofdstukken toe, knipt niets</string>
+    <string name="home_mode_transcript_detail">Voegt een transcript toe, knipt niets</string>
+    <string name="home_mode_as_is_detail">Speelt af zoals gepubliceerd</string>
+
+    <string name="home_show_editing">Bewerking</string>
+    <string name="home_show_new_episodes">Nieuwe afleveringen</string>
+    <string name="home_show_what_to_cut">Wat eruit mag</string>
+    <string name="home_show_listening">Luisteren</string>
+    <plurals name="home_cut_kinds">
+        <item quantity="one">%1$s van %2$s soort</item>
+        <item quantity="other">%1$s van %2$s soorten</item>
+    </plurals>
+    <string name="home_your_instructions">jouw instructies</string>
+    <string name="home_speed_normal">Normaal</string>
+    <string name="home_speed_usual">Standaardsnelheid</string>
+    <string name="home_clean">Nette taal</string>
+    <string name="home_not_clean">Ongefilterd</string>
+    <string name="home_unsubscribe">Niet meer volgen</string>
+    <string name="home_unsubscribe_confirm">Tik nog eens om te bevestigen</string>
+    <string name="home_editing_this_show">Deze show</string>
+    <string name="home_chapters_title">Hoofdstukken</string>
+    <string name="home_chapters_when_missing">Van de show, anders van AI</string>
+    <string name="home_chapters_always">Altijd van AI</string>
+    <string name="home_chapters_never">Alleen van de show</string>
+    <string name="home_when_one_comes_out">Als er een uitkomt</string>
+    <string name="home_new_auto_as_is">Gedownload naar Mijn feed</string>
+    <string name="home_new_auto_chapters">Gedownload, met hoofdstukken</string>
+    <string name="home_new_auto_transcript">Gedownload, met transcript</string>
+    <string name="home_new_auto_edit">Gedownload en bewerkt</string>
+    <string name="home_new_ask_detail">Wacht in Mijn feed tot je kiest</string>
+    <string name="home_new_ignore_detail">Alleen op de showpagina</string>
+    <string name="home_most_in_feed">Maximaal in Mijn feed</string>
+    <string name="home_usual_value">Standaard (%1$s)</string>
+    <string name="home_also_playlist">Ook in een playlist</string>
+    <string name="home_also_playlist_none">Maak er eerst een: kies afleveringen, dan Playlist.</string>
+    <string name="home_playlist_none">Geen</string>
+    <string name="home_add_existing">Afleveringen uit Mijn feed toevoegen</string>
+    <string name="home_added_to">Toegevoegd aan %1$s.</string>
+    <string name="home_added_to_new">Toegevoegd aan een nieuwe playlist.</string>
+    <string name="home_show_instructions">Instructies voor deze show</string>
+    <string name="home_none_yet">Nog geen</string>
+    <plurals name="home_characters">
+        <item quantity="one">%1$s teken</item>
+        <item quantity="other">%1$s tekens</item>
+    </plurals>
+    <string name="home_learned">Van jou geleerd</string>
+    <string name="home_forget">Het geleerde vergeten</string>
+    <string name="home_forgotten">Vergeten.</string>
+    <string name="home_speed">Snelheid</string>
+    <string name="home_always_skip">Altijd overslaan</string>
+    <string name="home_skip_first">De eerste</string>
+    <string name="home_skip_last">De laatste</string>
+    <plurals name="home_seconds_short">
+        <item quantity="one">%1$s s</item>
+        <item quantity="other">%1$s s</item>
+    </plurals>
+    <string name="home_five_seconds_less">5 seconden minder</string>
+    <string name="home_five_seconds_more">5 seconden meer</string>
+    <string name="home_clean_listening">Nette taal</string>
+    <string name="home_clean_listening_detail">Dempt grove taal in deze show</string>
+    <string name="home_christian">Christelijke podcast</string>
+    <string name="home_christian_detail">Bijbellezingen vervangen de afbeelding</string>
+    <string name="home_scripture_mode">Bijbelmodus</string>
+    <string name="home_scripture_mode_detail">De speler wordt een Bijbelpagina tijdens de lezing</string>
+
+    <string name="home_episode_title">Aflevering</string>
+    <string name="home_time_saved">%1$s bespaard</string>
+    <plurals name="home_sec_saved">
+        <item quantity="one">%1$s sec bespaard</item>
+        <item quantity="other">%1$s sec bespaard</item>
+    </plurals>
+    <plurals name="home_swear_words_muted">
+        <item quantity="one">%1$s scheldwoord gedempt</item>
+        <item quantity="other">%1$s scheldwoorden gedempt</item>
+    </plurals>
+    <string name="home_no_swear_words">Geen scheldwoorden</string>
+    <string name="home_stop_transcribing">Transcriberen stoppen</string>
+    <string name="home_stop_download">Download stoppen</string>
+    <string name="home_stop_editing">Bewerken stoppen</string>
+    <string name="home_redo_chapters">Hoofdstukken opnieuw maken</string>
+    <string name="home_edit_again">Opnieuw bewerken</string>
+    <string name="home_edit_with_ai">Bewerken met AI</string>
+    <string name="home_download">Downloaden</string>
+    <string name="home_remove_download">Download verwijderen</string>
+    <string name="home_mark_played">Markeren als afgespeeld</string>
+    <string name="home_mark_unplayed">Markeren als niet afgespeeld</string>
+    <string name="home_in_this_episode">In deze aflevering</string>
+    <string name="home_cuts">Weggeknipt</string>
+    <string name="home_cuts_note">Aan = knippen, uit = houden.</string>
+    <string name="home_scripture_title">Bijbelteksten</string>
+    <string name="home_show_notes">Shownotes</string>
+    <string name="home_link_clip">Link</string>
+    <string name="home_no_app_links">Geen app opent links. Gekopieerd.</string>
+
+    <string name="home_back_to_player">Terug naar de speler</string>
+    <string name="home_more_tabs">Meer tabbladen</string>
+    <string name="home_previous_tabs">Vorige tabbladen</string>
+    <string name="home_gone">Niet meer in je bibliotheek.</string>
+    <string name="home_today">Vandaag</string>
+    <string name="home_yesterday">Gisteren</string>
+
+    <string name="home_wait_daily_limit">Gratis daglimiet · reset 0:00 Pacific</string>
+    <string name="home_trying_again_soon">Zo meteen opnieuw</string>
+    <string name="home_time_left">Nog %1$s</string>
+    <string name="home_waiting_wifi">Wacht op Wi-Fi</string>
+    <string name="home_waiting_next">Wordt hierna bewerkt</string>
+    <string name="home_waiting_in_line">Wacht · %1$s in de rij</string>
+    <string name="home_up_next">Hierna</string>
+    <string name="home_in_line">%1$s in de rij</string>
+    <string name="home_ordinal_st">%1$de</string>
+    <string name="home_ordinal_nd">%1$de</string>
+    <string name="home_ordinal_rd">%1$de</string>
+    <string name="home_ordinal_th">%1$de</string>
+    <string name="home_step_percent">%1$s %2$d%%</string>
+    <string name="home_about_left">nog ongeveer %1$s</string>
+    <plurals name="home_cuts_count">
+        <item quantity="one">%1$s knip</item>
+        <item quantity="other">%1$s knippen</item>
+    </plurals>
+    <plurals name="home_chapters_count">
+        <item quantity="one">%1$s hoofdstuk</item>
+        <item quantity="other">%1$s hoofdstukken</item>
+    </plurals>
+    <string name="home_no_cuts">Niets weggeknipt</string>
+    <string name="home_downloaded">gedownload</string>
+    <string name="home_downloading_percent">Downloaden %1$d%%</string>
+    <string name="home_getting_percent">Ophalen %1$d%%</string>
+    <string name="home_adding_chapters_percent">Hoofdstukken toevoegen %1$d%%</string>
+    <string name="home_transcribing_percent">Transcriberen %1$d%%</string>
+    <string name="home_editing_percent">Bewerken %1$d%%</string>
+    <string name="home_couldnt_finish">Niet gelukt</string>
+    <string name="home_saves">Bespaart %1$s</string>
+    <plurals name="home_saves_seconds">
+        <item quantity="one">Bespaart %1$s s</item>
+        <item quantity="other">Bespaart %1$s s</item>
+    </plurals>
+
+    <string name="home_release_to_delete">Loslaten om te wissen</string>
+    <string name="home_played">Afgespeeld</string>
+    <string name="home_row_get">Ophalen</string>
+    <string name="home_row_add_chapters">Hoofdstukken toevoegen</string>
+    <string name="home_row_edit">Bewerken</string>
+    <string name="home_row_stop">Stoppen</string>
+    <string name="home_explicit">Expliciet</string>
+    <string name="home_title_explicit">%1$s, expliciet</string>
+
+    <string name="home_processing">Wordt verwerkt…</string>
+    <string name="home_step_dot_percent">%1$s · %2$d%%</string>
+    <string name="home_downloading">Downloaden</string>
+    <string name="home_waiting_to_start">Wacht op start</string>
+    <string name="home_processing_chapters">Luister maar verder. De hoofdstukken verschijnen hier als het klaar is.</string>
+    <string name="home_processing_transcript">Luister maar verder. Het transcript verschijnt hier als het klaar is.</string>
+    <string name="home_couldnt_process">Deze aflevering kon niet worden verwerkt.</string>
+    <string name="home_no_chapters">Deze aflevering heeft geen hoofdstukken.</string>
+    <string name="home_no_transcript">Er is geen transcript voor deze aflevering.</string>
+    <string name="home_not_processed">Nog niet verwerkt.</string>
+    <string name="home_not_processed_chapters">Hoofdstukken verschijnen als de aflevering is verwerkt.</string>
+    <string name="home_not_processed_transcript">Het transcript verschijnt als de aflevering is verwerkt.</string>
+    <string name="home_process_episode">Deze aflevering verwerken</string>
+
+    <string name="home_pick_title">Bewerken</string>
+    <string name="home_pick_action_count">%1$s %2$s</string>
+    <string name="home_pick_all">Alle</string>
+    <string name="home_pick_none">Geen</string>
+    <string name="home_pick_playlist">Playlist</string>
+    <plurals name="home_delete_question">
+        <item quantity="one">Deze aflevering wissen?</item>
+        <item quantity="other">%1$s afleveringen wissen?</item>
+    </plurals>
+    <plurals name="home_delete_sheet_detail">
+        <item quantity="one">De download en bewerking worden verwijderd</item>
+        <item quantity="other">De downloads en bewerkingen worden verwijderd</item>
+    </plurals>
+
+    <string name="home_dismiss">Sluiten</string>
+    <plurals name="home_episodes_deleted">
+        <item quantity="one">Aflevering gewist</item>
+        <item quantity="other">%1$s afleveringen gewist</item>
+    </plurals>
+    <string name="home_no_new_episodes">Geen nieuwe afleveringen</string>
+    <plurals name="home_new_episodes">
+        <item quantity="one">%1$s nieuwe aflevering</item>
+        <item quantity="other">%1$s nieuwe afleveringen</item>
+    </plurals>
+    <string name="home_check_failed">Nieuwe afleveringen zoeken is niet gelukt</string>
+    <string name="home_no_connection">Geen verbinding</string>
+    <plurals name="home_shows">
+        <item quantity="one">%1$s show</item>
+        <item quantity="other">%1$s shows</item>
+    </plurals>
+
+    <string name="home_removed_from">Verwijderd uit %1$s.</string>
+    <string name="home_playlist_empty">Leeg. Houd afleveringen in Mijn feed of Downloads ingedrukt en tik op Playlist.</string>
+    <string name="home_to_top">Bovenaan</string>
+    <plurals name="home_add_to_playlist">
+        <item quantity="one">%1$s aan playlist toevoegen</item>
+        <item quantity="other">%1$s aan playlist toevoegen</item>
+    </plurals>
+    <string name="home_new_playlist">Nieuwe playlist</string>
+    <string name="home_playlist_name">Naam</string>
+    <string name="home_create_playlist">Playlist maken</string>
+
+    <string name="home_welcome_title">Een rustige podcastspeler</string>
+    <string name="home_welcome_intro">Volg je shows. Nieuwe afleveringen worden gedownload en wachten in Mijn feed, met de eigen hoofdstukken en het transcript van elke show.</string>
+    <string name="home_welcome_ai_title">AI-bewerking, als je wilt</string>
+    <string name="home_welcome_ai_ready">Ingesteld: nieuwe afleveringen slaan de stukken over die jij toch zou overslaan, met hoofdstukken erbij.</string>
+    <string name="home_welcome_ai_needs">Slaat de stukken over die jij toch zou overslaan en voegt hoofdstukken toe. Daarvoor heb je een gratis Groq-sleutel nodig, en een gratis Gemini-sleutel of een betaald ChatGPT-abonnement.</string>
+    <string name="home_welcome_set_up_ai">AI-bewerking instellen</string>
+
+    <string name="home_paused">Gepauzeerd</string>
+
+    <string name="home_move_title">Je bibliotheek verhuist</string>
+    <string name="home_move_intro">Van de oude CompactCast: je shows, downloads, bewerkingen en instellingen. Houd dit scherm open. Het gebeurt maar één keer.</string>
+    <string name="home_move_progress">%1$s van %2$s</string>
+    <string name="home_move_getting_ready">Klaarzetten</string>
+    <string name="home_move_failed_title">Je bibliotheek kon niet verhuizen</string>
+    <string name="home_move_start_without">Zonder beginnen</string>
+    <string name="home_move_err_no_answer">De oude CompactCast gaf geen antwoord.</string>
+    <string name="home_move_err_couldnt_stop">De oude CompactCast kon niet stoppen.</string>
+    <string name="home_move_err_settings">De instellingen konden niet worden opgeslagen.</string>
+    <string name="home_move_err_stopped">De oude CompactCast reageert niet meer.</string>
+    <string name="home_move_err_no_room">Er is niet genoeg ruimte op de telefoon. Maak wat ruimte vrij en probeer het opnieuw.</string>
+    <string name="home_move_err_copy">%1$s kon niet worden gekopieerd uit de oude CompactCast. Probeer het opnieuw.</string>
+    <string name="home_move_something_wrong">Er ging iets mis.</string>
+    <string name="home_moved_title">CompactCast is verhuisd</string>
+    <string name="home_moved_text">Je bibliotheek staat nu in de nieuwe app Podcasts. Deze oude kopie kun je verwijderen.</string>
+    <string name="home_moved_open">De nieuwe openen</string>
+    <string name="home_moved_remove">Deze verwijderen</string>
+    <string name="home_search_hint">Je shows doorzoeken</string>
+    <string name="home_search_reading">De shownotes worden voor het eerst ingelezen. Dat duurt een paar seconden.</string>
+    <string name="home_search_none">Geen afleveringen gevonden</string>
+</resources>

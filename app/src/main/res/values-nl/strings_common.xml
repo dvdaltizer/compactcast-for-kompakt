@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dutch: informal "je" in sentences, buttons as infinitives ("Verwijderen"). -->
+<resources>
+    <string name="app_label">Podcasts</string>
+    <string name="app_label_old">Oude Podcasts</string>
+
+    <string name="common_cancel">Annuleren</string>
+    <string name="common_done">Klaar</string>
+    <string name="common_save">Opslaan</string>
+    <string name="common_delete">Wissen</string>
+    <string name="common_remove">Verwijderen</string>
+    <string name="common_undo">Herstellen</string>
+    <string name="common_add">Toevoegen</string>
+    <string name="common_open">Openen</string>
+    <string name="common_try_again">Opnieuw</string>
+    <string name="common_back">Terug</string>
+    <string name="common_close">Sluiten</string>
+    <string name="common_settings">Instellingen</string>
+    <string name="common_search">Zoeken</string>
+    <string name="common_play">Afspelen</string>
+    <string name="common_pause">Pauzeren</string>
+    <string name="common_resume">Hervatten</string>
+    <string name="common_previous_page">Vorige pagina</string>
+    <string name="common_next_page">Volgende pagina</string>
+    <string name="common_on">Aan</string>
+    <string name="common_off">Uit</string>
+</resources>

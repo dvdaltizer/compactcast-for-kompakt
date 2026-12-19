@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_downloading">Stahuje se.</string>
+    <string name="app_adding_chapters">Přidávají se kapitoly.</string>
+    <string name="app_transcribing">Přepisuje se.</string>
+    <string name="app_editing">Upravuje se.</string>
+    <string name="app_queued_place">Ve frontě · %1$s v pořadí.</string>
+    <string name="app_stopped">Zastaveno.</string>
+    <string name="app_download_removed">Stažený soubor odebrán.</string>
+    <string name="app_restored">Obnoveno.</string>
+    <string name="app_unsubscribed">Sledování zrušeno.</string>
+    <string name="app_kept">Ponecháno.</string>
+
+    <string name="app_marked_played">Označeno jako přehrané.</string>
+    <string name="app_marked_unplayed">Označeno jako nepřehrané.</string>
+    <plurals name="app_marked_n_played">
+        <item quantity="one">%1$s epizoda označena jako přehraná.</item>
+        <item quantity="few">%1$s epizody označeny jako přehrané.</item>
+        <item quantity="many">%1$s epizody označeno jako přehrané.</item>
+        <item quantity="other">%1$s epizod označeno jako přehrané.</item>
+    </plurals>
+    <plurals name="app_marked_n_unplayed">
+        <item quantity="one">%1$s epizoda označena jako nepřehraná.</item>
+        <item quantity="few">%1$s epizody označeny jako nepřehrané.</item>
+        <item quantity="many">%1$s epizody označeno jako nepřehrané.</item>
+        <item quantity="other">%1$s epizod označeno jako nepřehrané.</item>
+    </plurals>
+
+    <string name="app_opening">Otevírá se…</string>
+    <string name="app_couldnt_open_feed">Kanál se nepodařilo otevřít.</string>
+    <string name="app_couldnt_load_feed">Kanál se nepodařilo načíst.</string>
+    <string name="app_couldnt_get_episode">Epizodu se nepodařilo načíst.</string>
+    <string name="app_one_downloading">Stahuje se pro Můj kanál.</string>
+    <string name="app_one_adding_chapters">Přidávají se kapitoly pro Můj kanál.</string>
+    <string name="app_one_editing">Upravuje se pro Můj kanál.</string>
+
+    <string name="app_adding">Přidává se…</string>
+    <string name="app_couldnt_subscribe">Sledování se nezdařilo: %1$s</string>
+    <string name="app_following_downloading">Sledujete %1$s. Nejnovější epizoda se stahuje.</string>
+    <string name="app_following_adding_chapters">Sledujete %1$s. K nejnovější epizodě se přidávají kapitoly.</string>
+    <string name="app_following_transcribing">Sledujete %1$s. Nejnovější epizoda se přepisuje.</string>
+    <string name="app_following_editing">Sledujete %1$s. Nejnovější epizoda se upravuje.</string>
+
+    <string name="app_importing">Importuje se %1$s z %2$s…</string>
+    <plurals name="app_imported">
+        <item quantity="one">Importováno %1$s z %2$s pořadu.</item>
+        <item quantity="few">Importováno %1$s z %2$s pořadů.</item>
+        <item quantity="many">Importováno %1$s z %2$s pořadu.</item>
+        <item quantity="other">Importováno %1$s z %2$s pořadů.</item>
+    </plurals>
+
+    <string name="app_clean_episode">Čistá epizoda: bez sprostých slov a sexuálního obsahu.</string>
+    <string name="app_no_swearing">Sprostá slova nenalezena.</string>
+    <string name="app_clean_listening_on">Čistý poslech zapnut.</string>
+    <string name="app_clean_listening_off">Čistý poslech vypnut.</string>
+
+    <string name="app_cut_cant_remove">Tento střih nejde vypnout samostatně.</string>
+    <string name="app_wont_cut">„%1$s“ se nevystřihne.</string>
+    <string name="app_cut_again">Znovu se vystřihne.</string>
+
+    <string name="app_report_title">Nahlásit problém</string>
+    <string name="app_report_placeholder">Co se stalo?</string>
+    <string name="app_report_send">Odeslat</string>
+    <string name="app_report_sent_with_it">Odešle se také</string>
+    <string name="app_report_cant_send">Tato verze zatím neumí posílat hlášení.</string>
+    <string name="app_report_sending">Odesílá se…</string>
+    <string name="app_report_failed">Odeslání se nezdařilo. Zkontrolujte připojení a zkuste to znovu.</string>
+    <string name="app_report_sent">Hlášení odesláno. Děkuji.</string>
+</resources>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="work_step_downloading">Stahování</string>
+    <string name="work_step_preparing_audio">Příprava zvuku</string>
+    <string name="work_step_transcribing_groq">Přepis přes Groq</string>
+    <string name="work_step_waiting_groq">Čekání na bezplatný limit Groq</string>
+    <string name="work_step_loading_model">Načítání modelu řeči</string>
+    <string name="work_step_transcribing_phone">Přepis v tomto telefonu</string>
+    <string name="work_step_editing_gemini">Úprava přes Gemini</string>
+    <string name="work_step_editing_chatgpt">Úprava přes ChatGPT</string>
+    <string name="work_step_percent">%1$s %2$s %%</string>
+
+    <string name="work_channel_editing">Probíhající úpravy</string>
+    <string name="work_channel_ready">Připravené epizody</string>
+    <string name="work_note_editing_title">Úpravy</string>
+    <string name="work_note_getting_ready">Připravuje se</string>
+    <string name="work_note_ready_one">Připraveno k poslechu</string>
+    <plurals name="work_note_episodes_ready">
+        <item quantity="one">%1$s epizoda připravena</item>
+        <item quantity="few">%1$s epizody připraveny</item>
+        <item quantity="many">%1$s epizody připraveno</item>
+        <item quantity="other">%1$s epizod připraveno</item>
+    </plurals>
+    <string name="work_note_saved">Ušetřeno %1$s</string>
+
+    <plurals name="work_minutes">
+        <item quantity="one">%1$s min</item>
+        <item quantity="few">%1$s min</item>
+        <item quantity="many">%1$s min</item>
+        <item quantity="other">%1$s min</item>
+    </plurals>
+    <plurals name="work_hours_minutes">
+        <item quantity="one">%1$s h %2$s min</item>
+        <item quantity="few">%1$s h %2$s min</item>
+        <item quantity="many">%1$s h %2$s min</item>
+        <item quantity="other">%1$s h %2$s min</item>
+    </plurals>
+
+    <string name="work_error_add_gemini_key">Přidejte v Nastavení klíč Gemini, aby se úprava dokončila.</string>
+    <string name="work_error_sign_in_chatgpt">Přihlaste se v Nastavení přes ChatGPT, aby se úprava dokončila.</string>
+    <string name="work_error_chatgpt_no_model">S ChatGPT se nepodařilo spojit a vybrat model. Zkontrolujte připojení a zkuste to znovu.</string>
+    <string name="work_error_editing_failed">Úprava se nezdařila.</string>
+    <string name="work_error_something_wrong">Něco se pokazilo.</string>
+    <string name="work_error_no_audio">V tomto souboru není zvuk.</string>
+    <string name="work_error_speech_model">Model řeči se nepodařilo načíst: %1$s</string>
+    <string name="work_ai_unreadable">Odpověď editoru AI nejde přečíst. Klepněte na Upravit znovu.</string>
+
+    <string name="work_groq_answered">Odpověď Groq: %1$s.</string>
+    <string name="work_groq_unreachable">Se službou Groq se nepodařilo spojit: %1$s</string>
+    <string name="work_groq_limit">Bezplatný limit Groq je zatím vyčerpaný. Zkuste to později.</string>
+    <string name="work_groq_bad_key">Groq nepřijal klíč API. Zkontrolujte ho v Nastavení.</string>
+    <string name="work_groq_too_big">Tato část zvuku byla na bezplatný plán Groq příliš velká.</string>
+    <string name="work_groq_error">Chyba Groq %1$s: %2$s</string>
+    <string name="work_groq_timeout">Groq odpovídal příliš dlouho (chyba 524). Zkuste to znovu.</string>
+    <string name="work_groq_trouble">Groq má teď potíže (chyba %1$s). Zkuste to za pár minut.</string>
+
+    <string name="work_gemini_daily_limit">Denní limit zdarma je vyčerpaný. Obnoví se o půlnoci kalifornského času.</string>
+    <string name="work_gemini_model_gone">Model Gemini %1$s není k dispozici.</string>
+    <string name="work_gemini_no_model">Pro tento klíč není k dispozici žádný model Gemini.</string>
+    <string name="work_gemini_declined">Gemini tuto epizodu odmítl (%1$s).</string>
+    <string name="work_gemini_no_answer">Gemini nevrátil žádnou odpověď.</string>
+    <string name="work_gemini_cut_off">Odpověď Gemini byla useknutá.</string>
+    <string name="work_gemini_bad_key">Google nepřijal klíč Gemini. Zkontrolujte ho v Nastavení.</string>
+    <string name="work_gemini_not_allowed">Tento klíč Gemini k tomu nemá oprávnění: %1$s</string>
+    <string name="work_gemini_busy">Bezplatná úroveň Gemini je přetížená. CompactCast to zkusí znovu.</string>
+    <string name="work_gemini_error_model">Chyba Gemini %1$s (%2$s): %3$s</string>
+    <string name="work_gemini_error">Chyba Gemini %1$s: %2$s</string>
+
+    <string name="work_chatgpt_plan_not_allowed">Váš plán ChatGPT tu nelze použít. OpenAI to povoluje u plánů Go, Plus, Pro a Business. Gemini funguje s bezplatným klíčem.</string>
+    <string name="work_signin_interrupted">Přihlášení bylo přerušeno. Zkuste to znovu.</string>
+    <string name="work_signin_cancelled">Přihlášení bylo zrušeno.</string>
+    <string name="work_signin_failed">Přihlášení se nezdařilo: %1$s</string>
+    <string name="work_signin_no_code">Přihlášení nevrátilo kód.</string>
+    <string name="work_signin_not_registered">Registrace aplikace CompactCast u OpenAI se nedokončila. Zkuste to znovu.</string>
+    <string name="work_chatgpt_sign_in">Přihlaste se v Nastavení přes ChatGPT.</string>
+    <string name="work_chatgpt_expired">Přihlášení k ChatGPT vypršelo. Přihlaste se znovu v Nastavení.</string>
+    <string name="work_signin_error">Chyba přihlášení k ChatGPT: %1$s %2$s</string>
+    <string name="work_signin_no_access_token">Přihlášení nevrátilo přístupový token.</string>
+    <string name="work_signin_no_id_token">Přihlášení nevrátilo token ID.</string>
+    <string name="work_signin_wrong_token">Token přihlášení nebyl vydán pro CompactCast.</string>
+    <string name="work_signin_check_failed">Kontrola přihlášení se nezdařila.</string>
+    <string name="work_chatgpt_no_answer">ChatGPT neodpověděl včas. Zkuste to znovu.</string>
+    <string name="work_chatgpt_cut_off">Odpověď ChatGPT byla useknutá.</string>
+    <string name="work_chatgpt_stopped">ChatGPT přestal před dokončením. Zkuste to znovu.</string>
+    <string name="work_chatgpt_usage_limit">Vyčerpali jste limit využití ChatGPT pro CompactCast. Obnoví se sám (chatgpt.com/settings/usage).</string>
+    <string name="work_chatgpt_unavailable">Využití plánu ChatGPT teď není k dispozici. Zkuste to brzy znovu.</string>
+    <string name="work_chatgpt_sign_in_again">Přihlaste se znovu přes ChatGPT v Nastavení.</string>
+    <string name="work_chatgpt_not_accepted">ChatGPT přihlášení nepřijal. Přihlaste se znovu v Nastavení.</string>
+    <string name="work_chatgpt_error_status">Chyba ChatGPT %1$s: %2$s</string>
+    <string name="work_chatgpt_error">Chyba ChatGPT: %1$s</string>
+
+    <string name="work_not_a_feed">Tato adresa není podcastový kanál.</string>
+    <string name="work_net_not_web_address">Toto není webová adresa.</string>
+    <string name="work_net_redirect_no_location">Přesměrování bez cílové adresy</string>
+    <string name="work_net_http">Server odpověděl HTTP %1$s.</string>
+    <string name="work_net_too_many_redirects">Příliš mnoho přesměrování.</string>
+    <string name="work_net_too_big">Odpověď byla příliš velká.</string>
+    <string name="work_net_cut_short">Stahování se přerušilo. Zkusí se znovu.</string>
+    <string name="work_net_couldnt_save">Stažený soubor se nepodařilo uložit.</string>
+
+    <string name="work_untitled">Bez názvu</string>
+    <string name="work_chapter_untitled">Kapitola</string>
+    <string name="work_chapter_numbered">Kapitola %1$s</string>
+    <string name="work_playlist_numbered">Playlist %1$s</string>
+    <string name="work_playlist_deleted">Playlist smazán.</string>
+
+    <string name="work_speaker_numbered">Mluvčí %1$s</string>
+
+    <string name="work_kind_ad">Sponzoři</string>
+    <string name="work_kind_self_promotion">Upoutávky</string>
+    <string name="work_kind_theme_song">Znělky</string>
+    <string name="work_kind_intro">Úvody a úvodní ukázky</string>
+    <string name="work_kind_outro">Závěry a titulky</string>
+    <string name="work_kind_housekeeping">Organizační oznámení</string>
+    <string name="work_kind_custom">Vaše pokyny</string>
+
+    <string name="work_tag_ad">Sponzor</string>
+    <string name="work_tag_self_promotion">Upoutávka</string>
+    <string name="work_tag_theme_song">Znělka</string>
+    <string name="work_tag_intro">Úvod</string>
+    <string name="work_tag_outro">Závěr</string>
+    <string name="work_tag_housekeeping">Oznámení</string>
+    <string name="work_tag_custom">Vlastní</string>
+
+    <string name="work_lesson_kept_cut_text">Ponecháno: %1$s („%2$s“)</string>
+    <string name="work_lesson_kept_cut">Ponecháno: %1$s</string>
+    <string name="work_lesson_kept_a_cut_text">Ponechán střih: „%1$s“</string>
+    <string name="work_lesson_kept_a_cut">Ponechán střih</string>
+    <string name="work_lesson_switched_off">Vypnuta kapitola „%1$s“</string>
+    <string name="work_lesson_skipped">Přeskočeno ručně: „%1$s“</string>
+
+    <string name="work_opml_title">Pořady CompactCast</string>
+</resources>

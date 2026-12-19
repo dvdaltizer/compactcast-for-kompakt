@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Settings and the screens it opens: AI editing, the key screens, ChatGPT's sign-in, Add a podcast, Background play,
+  Scan setup QR, Buy me a coffee and Your instructions. See strings_common.xml for how placeholders work.
+  Settings' search (strings_search.xml) shows these same names, so a row and its search result always match.
+-->
+<resources>
+
+    <!-- ============ The home screen's tabs ============ -->
+    <!-- The home screen's tabs (a tab: one short word, two at most). The same words name them in Settings › Display ›
+         Tabs, in Hidden tabs, and as the titles of the Settings screens named after them (My Feed, Snips) and of
+         Display's "Shows" heading. -->
+    <string name="settings_tab_my_feed">My Feed</string>
+    <string name="settings_tab_shows">Shows</string>
+    <string name="settings_tab_downloads">Downloads</string>
+    <string name="settings_tab_playlists">Playlists</string>
+    <string name="settings_tab_snips">Snips</string>
+    <!-- The tab of the newest episodes of the shows you follow. -->
+    <string name="settings_tab_new">New</string>
+
+    <!-- ============ Settings, the first screen ============ -->
+    <!-- Read aloud by a screen reader for the magnifier in Settings' header; also the grey hint in the search box it
+         opens. -->
+    <string name="settings_search">Search settings</string>
+    <!-- Row titles on Settings' first screen, and the titles of the screens they open (row title). -->
+    <string name="settings_playback">Playback</string>
+    <string name="settings_display">Display</string>
+    <string name="settings_clean_listening">Clean listening</string>
+    <string name="settings_ai_editing">AI editing</string>
+    <string name="settings_hidden_tabs">Hidden tabs</string>
+    <string name="settings_about">About</string>
+    <!-- Under Playback, when Android stops the app playing off screen (row value). -->
+    <string name="settings_playback_blocked">Background play blocked</string>
+    <!-- Under Playback: how far the skip buttons jump, in seconds; %1$s is a number (10, 15, 30…). "s" is short for
+         seconds. Shown as "Back 15 s · Ahead 30 s" (row value, short). -->
+    <string name="settings_playback_back_value">Back %1$s s</string>
+    <string name="settings_playback_ahead_value">Ahead %1$s s</string>
+    <!-- Under Clean listening, when only Hide explicit episodes is on (row value). -->
+    <string name="settings_clean_explicit_hidden">Explicit hidden</string>
+    <!-- Under AI editing: no AI editor or transcription set up yet (row value). -->
+    <string name="settings_ai_not_set_up">Not set up</string>
+    <!-- Under AI editing: set up, but Skip cuts is off, so marked sections play (row value). -->
+    <string name="settings_ai_paused">Paused</string>
+    <!-- Under Snips, and beside each snip tool (Notion, Readwise, Obsidian): none connected (row value). -->
+    <string name="settings_not_connected">Not connected</string>
+    <!-- Beside a snip tool that is set up (row value). -->
+    <string name="settings_connected">Connected</string>
+
+    <!-- ============ AI editing ============ -->
+    <!-- A row that opens the camera to read a code from slowpixels.com/setup holding the AI keys; also that screen's
+         title (row title). "QR" is the kind of code. -->
+    <string name="settings_scan_setup_qr">Scan setup QR</string>
+    <!-- Under Scan setup QR (row value). The address stays as it is. -->
+    <string name="settings_scan_setup_qr_value">From slowpixels.com/setup</string>
+    <!-- The AI service that writes chapters and decides the cuts (Gemini or ChatGPT); row title and screen title. -->
+    <string name="settings_ai_editor">AI editor</string>
+    <!-- Turning speech into text, by Groq online or on the phone; row title and screen title. -->
+    <string name="settings_transcription">Transcription</string>
+    <!-- Shown after a service's name, as in "Gemini · No key yet" (row value). -->
+    <string name="settings_no_key_yet">No key yet</string>
+    <!-- After "ChatGPT · ": the signed-in ChatGPT account's plan can't be used by apps (row value). -->
+    <string name="settings_needs_paid_plan">Needs a paid plan</string>
+    <!-- After "ChatGPT · " (row value). -->
+    <string name="settings_not_signed_in">Not signed in</string>
+    <!-- A switch: playing skips the sections the AI marked (sponsors, plugs, theme music). Row title, then its line
+         under it (sentence, short). -->
+    <string name="settings_skip_cuts">Skip cuts</string>
+    <string name="settings_skip_cuts_detail">Skips marked sections</string>
+    <!-- How a show you start following is handled (row title and screen title). -->
+    <string name="settings_new_shows">New shows</string>
+    <!-- The listener's own instructions to the AI editor (row title and screen title). -->
+    <string name="settings_your_instructions">Your instructions</string>
+    <!-- Under Your instructions when the box is empty (row value). -->
+    <string name="settings_none_yet">None yet</string>
+    <!-- How long the listener's instructions are; %1$s is the number of characters (row value). -->
+    <plurals name="settings_characters">
+        <item quantity="one">%1$s character</item>
+        <item quantity="other">%1$s characters</item>
+    </plurals>
+
+    <!-- The four ways a show can be handled, in New shows (a few words each). -->
+    <string name="settings_mode_ai_edits">AI edits</string>
+    <string name="settings_mode_chapters_only">Chapters only</string>
+    <string name="settings_mode_transcript_only">Transcript only</string>
+    <!-- Played just as the show publishes it, with no AI. -->
+    <string name="settings_mode_as_is">As is</string>
+
+    <!-- What transcription is set to: "On this phone" (offline), or Groq's name. Row value, and a choice on the
+         Transcription screen. -->
+    <string name="settings_transcription_device">On this phone</string>
+
+    <!-- ============ Playback ============ -->
+    <!-- Playing speed (row title and screen title). -->
+    <string name="settings_speed">Speed</string>
+    <!-- Speed 1×, the usual speed (row value and a choice). -->
+    <string name="settings_speed_normal">Normal</string>
+    <!-- How far the skip buttons jump (row title and screen title). -->
+    <string name="settings_skip_back">Skip back</string>
+    <string name="settings_skip_ahead">Skip ahead</string>
+    <!-- A length of time for the skip buttons; %1$s is a number of seconds (row value and a choice). -->
+    <plurals name="settings_seconds">
+        <item quantity="one">%1$s second</item>
+        <item quantity="other">%1$s seconds</item>
+    </plurals>
+    <!-- A switch that shortens silences while playing: its title, then its line under it. -->
+    <string name="settings_smart_speed">Smart speed</string>
+    <string name="settings_smart_speed_detail">Shorten silences</string>
+    <!-- A switch: at the end of an episode, the next one plays (row title). -->
+    <string name="settings_play_next">Play next episode</string>
+    <!-- A switch: the time in the whole episode is shown under the chapter bar. Title, then its line under it. -->
+    <string name="settings_full_time">Full episode time</string>
+    <string name="settings_full_time_detail">Under the chapter bar</string>
+    <!-- Whether Android lets the app keep playing when it's off screen (row title and screen title). -->
+    <string name="settings_background_play">Background play</string>
+    <!-- Background play's value when Android stops it (row value). -->
+    <string name="settings_background_blocked">Blocked by Android</string>
+
+    <!-- ============ Background play ============ -->
+    <!-- A small bold label over "On" or "Blocked by Android" (row title). -->
+    <string name="settings_background_status">Status</string>
+    <!-- Steps for phones other than Mudita's: a heading, then one line. "Unrestricted" must be Android's own word for
+         that choice on an app's battery page, in your language. -->
+    <string name="settings_background_in_battery_settings">In battery settings</string>
+    <string name="settings_background_choose_unrestricted">Choose Unrestricted.</string>
+    <!-- Steps on the Mudita Kompakt (sentences). "Battery optimization", "Not optimized", "All apps", "Optimize",
+         "Don’t optimize" and "Done" must be Android's own words for that screen and its choices, in your language.
+         %1$s is the app's name under its icon (Podcasts), as Android's list shows it. -->
+    <string name="settings_background_in_battery_optimization">In Battery optimization</string>
+    <string name="settings_background_step1">1. Tap Not optimized, then All apps.</string>
+    <string name="settings_background_step2">2. Tap %1$s.</string>
+    <string name="settings_background_step3">3. Choose Don’t optimize, then Done.</string>
+    <!-- The same steps when the app is already on Don't optimize, so it has to be switched off and on again. -->
+    <string name="settings_background_step2_again">2. Tap %1$s, choose Optimize, then Done.</string>
+    <string name="settings_background_step3_again">3. Tap %1$s, choose Don’t optimize, then Done.</string>
+    <!-- A button that opens Android's battery settings (button). -->
+    <string name="settings_background_open_battery">Open battery settings</string>
+    <!-- On the white banner after pressing Play while Android stops background play (sentence, short), with a button
+         that opens the steps (button, one short word). -->
+    <string name="settings_background_offer">Android stops playback in the background.</string>
+    <string name="settings_background_allow">Allow</string>
+    <!-- On the banner when coming back from Android's settings: it didn't work, or it did (sentence, short). -->
+    <string name="settings_background_still_blocked">Still blocked.</string>
+    <string name="settings_background_now_on">Background play on.</string>
+
+    <!-- ============ The picker screens ============ -->
+    <!-- The order of My Feed (row title and screen title), and its choices (row value and a choice). -->
+    <string name="settings_order">Order</string>
+    <string name="settings_order_newest">Newest first</string>
+    <string name="settings_order_oldest">Oldest first</string>
+    <string name="settings_order_shortest">Shortest first</string>
+    <string name="settings_order_show">By show</string>
+    <!-- The most episodes of one show waiting in My Feed (row title and screen title). -->
+    <string name="settings_per_show">Episodes per show</string>
+    <!-- Episodes per show: no limit (row value and a choice). -->
+    <string name="settings_per_show_all">All</string>
+    <!-- How often new episodes are looked for (row title and screen title). -->
+    <!-- Settings › My Feed › New episodes: one short sentence at the top of its choices (Automatic, Ask me, Ignore,
+         the same words as each show's own New episodes). Choosing one changes every show the listener follows. -->
+    <string name="settings_new_episodes_note">Sets every show you follow, and new ones.</string>
+    <!-- Row value when the shows don't all do the same with new episodes (some were set one by one). Short. -->
+    <string name="settings_new_episodes_mixed">Varies by show</string>
+    <string name="settings_check_new">Check for new episodes</string>
+    <!-- How often new episodes are looked for; %1$s is a number of hours (1, 2, 6 or 12). The "one" form may leave out
+         the number where it means just 1. Row value and a choice. -->
+    <plurals name="settings_every_hours">
+        <item quantity="one">Every hour</item>
+        <item quantity="other">Every %1$s hours</item>
+    </plurals>
+
+    <!-- ============ Clean listening ============ -->
+    <!-- Switches: each a title, then its line under it (sentence, short). -->
+    <string name="settings_hide_explicit">Hide explicit episodes</string>
+    <string name="settings_hide_explicit_detail">As each show marks them</string>
+    <!-- Under the Clean listening switch. -->
+    <string name="settings_clean_detail">Mutes swearing</string>
+    <!-- Mutes "oh my God" and the like: using God's name in vain. -->
+    <string name="settings_gods_name">God\'s name in vain</string>
+    <string name="settings_gods_name_detail">Also mutes “oh my God” and similar</string>
+    <string name="settings_skip_sexual">Skip sexual content</string>
+    <string name="settings_skip_sexual_detail">You can still play it anyway</string>
+    <!-- A card before an episode first plays, saying what's in it (swearing, sexual content). -->
+    <string name="settings_content_summary">Content summary</string>
+    <string name="settings_content_summary_detail">Shown before first play</string>
+    <!-- That card plays the episode by itself after a 5-second countdown. -->
+    <string name="settings_notice_autoplay">Play after 5 seconds</string>
+    <string name="settings_notice_autoplay_detail">Starts playing on its own</string>
+
+    <!-- ============ AI editor ============ -->
+    <!-- Under the Gemini choice: Gemini works with a key that costs nothing. -->
+    <string name="settings_editor_gemini_detail">Free key</string>
+    <!-- Under the ChatGPT choice: it needs one of these ChatGPT plans (Go, Plus and Pro are the plans' names). -->
+    <string name="settings_editor_chatgpt_detail">Paid plan: Go, Plus or Pro</string>
+    <!-- Row title for the Gemini key, and its screen's title. -->
+    <string name="settings_gemini_key">Gemini key</string>
+    <!-- The last four characters of a saved key; %1$s is those characters, after the "…" (row value). -->
+    <string name="settings_key_ends">Ends …%1$s</string>
+    <!-- Opens ChatGPT's sign-in page (row title). -->
+    <string name="settings_sign_in">Sign in</string>
+    <!-- A small bold label over the ChatGPT account's email address. -->
+    <string name="settings_signed_in">Signed in</string>
+    <!-- When the signed-in ChatGPT plan can't be used (sentence). Go, Plus and Pro are ChatGPT plans' names. -->
+    <string name="settings_plan_not_allowed">This plan can\'t be used here. Sign in with Go, Plus or Pro, or choose Gemini.</string>
+    <!-- A button (button). -->
+    <string name="settings_sign_out">Sign out</string>
+    <!-- The AI model in use: a small label over its name, and buttons to open and close the list of models. -->
+    <string name="settings_model">Model</string>
+    <string name="settings_model_change">Change</string>
+    <string name="settings_model_close">Close</string>
+
+    <!-- ============ Transcription ============ -->
+    <!-- Under the two choices: Groq (online, free) and On this phone (offline). -->
+    <string name="settings_transcription_groq_detail">Free online, faster</string>
+    <string name="settings_transcription_device_detail">Offline, slower, English only</string>
+    <!-- Row title for the Groq key, and its screen's title. -->
+    <string name="settings_groq_key">Groq key</string>
+    <!-- A switch for transcribing on the phone: title, then its line under it. -->
+    <string name="settings_turbo">Turbo</string>
+    <string name="settings_turbo_detail">Faster, slightly less accurate</string>
+
+    <!-- ============ My Feed ============ -->
+    <!-- A switch: My Feed in groups (Ready, In progress and so on). Title, then its line under it. -->
+    <string name="settings_group_feed">Group by status</string>
+    <string name="settings_group_feed_detail">Ready, in progress, and more</string>
+    <!-- A switch: downloads wait for Wi-Fi. Title, then its line under it. -->
+    <string name="settings_wifi_only">Download on Wi-Fi only</string>
+    <string name="settings_wifi_only_detail">Saves mobile data</string>
+    <!-- Under My Feed on Settings' first screen: "Newest first · 3 per show" or "Newest first · All episodes".
+         %1$s is a number (row value, short). -->
+    <string name="settings_feed_per_show">%1$s per show</string>
+    <string name="settings_feed_all_episodes">All episodes</string>
+
+    <!-- ============ Display ============ -->
+    <!-- Opens the screen where tabs are reordered and switched on and off (row title and screen title). -->
+    <string name="settings_tabs">Tabs</string>
+    <!-- Switches on the Display screen, each a row title (a few words) with a short line under it. Where the shows'
+         and episodes' pictures appear. The tab names (My Feed, New, Shows) are the same words as the tabs. -->
+    <!-- On: each episode's picture beside its row in the My Feed and New tabs. Off: plain rows. -->
+    <string name="settings_art_feed">Artwork in My Feed and New</string>
+    <string name="settings_art_feed_detail">Beside each episode</string>
+    <!-- On: the Shows tab is a grid of the shows' pictures. Off: a plain list of their names. -->
+    <string name="settings_art_shows">Artwork in Shows</string>
+    <string name="settings_art_shows_detail">A grid of pictures</string>
+    <!-- On: the player shows the episode's picture (and the small player bar at the bottom of the screen its small
+         one). Off: the show's name and the episode's title, in large words, and no picture in the small bar. -->
+    <string name="settings_art_player">Artwork in the player</string>
+    <string name="settings_art_player_detail">Off shows the title instead</string>
+    <!-- On: web links in an episode's show notes are underlined and open in a browser. Off: the notes are plain text,
+         nothing can be tapped, and bare web addresses are left out. -->
+    <string name="settings_notes_links">Links in show notes</string>
+    <string name="settings_notes_links_detail">Off keeps notes as plain text</string>
+    <!-- Under Display on Settings' first screen: where the pictures show (row value, short). -->
+    <string name="settings_display_art_everywhere">Artwork everywhere</string>
+    <string name="settings_display_art_feed">Artwork in My Feed</string>
+    <string name="settings_display_art_shows">Artwork in Shows</string>
+    <!-- No pictures anywhere: not in the lists, the Shows tab or the player. -->
+    <string name="settings_display_no_art">No artwork</string>
+    <!-- Pictures in some places and not others. -->
+    <string name="settings_display_some_art">Some artwork</string>
+    <!-- After the above, as in "Lists · 2 tabs off"; %1$s is how many tabs are switched off (row value, short). -->
+    <plurals name="settings_display_tabs_off">
+        <item quantity="one">%1$s tab off</item>
+        <item quantity="other">%1$s tabs off</item>
+    </plurals>
+    <!-- Under Tabs: the first tab on; %1$s is its name, as in "My Feed first" (row value, short). -->
+    <string name="settings_tabs_first">%1$s first</string>
+    <!-- After that, as in "My Feed first · 1 off"; %1$s is how many tabs are switched off (row value, short). -->
+    <plurals name="settings_tabs_off">
+        <item quantity="one">%1$s off</item>
+        <item quantity="other">%1$s off</item>
+    </plurals>
+    <!-- Read aloud by a screen reader for a tab's name and switch, as in "Shows tab"; %1$s is the tab's name. -->
+    <string name="settings_tab_description">%1$s tab</string>
+    <!-- Read aloud by a screen reader for the ▲ and ▼ beside a tab; %1$s is the tab's name. Never drawn. -->
+    <string name="settings_tab_move_up">Move %1$s up</string>
+    <string name="settings_tab_move_down">Move %1$s down</string>
+    <!-- Hidden tabs, with none switched off (sentence). "Display" and "Tabs" are the names of those Settings screens:
+         use the same words as there. -->
+    <string name="settings_hidden_none">None. Switch tabs off in Display › Tabs.</string>
+
+    <!-- ============ Snips ============ -->
+    <!-- One line at the top of Settings › Snips (sentence). "More" and "Snip" are the player's menu and its item: use
+         the same words as there. -->
+    <string name="settings_snips_note">Save a moment from More › Snip in the player.</string>
+    <!-- A switch: new snips go to the connected tools by themselves (row title). -->
+    <string name="settings_snips_auto_send">Send new snips automatically</string>
+
+    <!-- ============ About ============ -->
+    <!-- A small bold label over "CompactCast 1.0.56". -->
+    <string name="settings_version">Version</string>
+    <!-- Saves the followed shows to a file (row title). -->
+    <string name="settings_export_shows">Export shows</string>
+    <!-- Under Export shows when none are followed (row value). -->
+    <string name="settings_no_shows">No shows</string>
+    <!-- The file name offered in Android's save dialog. "CompactCast" and ".opml" stay as they are; translate "shows". -->
+    <string name="settings_export_file">CompactCast shows.opml</string>
+    <!-- On the banner after exporting; %1$s is how many shows (sentence, short). -->
+    <plurals name="settings_shows_saved">
+        <item quantity="one">%1$s show saved</item>
+        <item quantity="other">%1$s shows saved</item>
+    </plurals>
+    <!-- On the banner when the file couldn't be written (sentence, short). -->
+    <string name="settings_export_failed">Couldn\'t save the file</string>
+    <!-- A small bold label over the time AI edits have saved, as in "4 h 12 min · 132 swears muted". -->
+    <string name="settings_time_saved">Time saved</string>
+    <!-- After the time saved; %1$s is how many swear words Clean listening has muted (row value, short). -->
+    <plurals name="settings_swears_muted">
+        <item quantity="one">%1$s swear muted</item>
+        <item quantity="other">%1$s swears muted</item>
+    </plurals>
+    <!-- Opens a screen to send the app's maker a note about a problem (row title). -->
+    <string name="settings_report_problem">Report a problem</string>
+    <!-- Under Report a problem; %1$s is how many problems the app has noted to send with it (row value, short). -->
+    <plurals name="settings_problems_noted">
+        <item quantity="one">%1$s problem noted</item>
+        <item quantity="other">%1$s problems noted</item>
+    </plurals>
+    <!-- The welcome screen shown at first start; Settings' search can open it again (a search result's name). -->
+    <string name="settings_welcome">Welcome</string>
+
+    <!-- ============ Privacy and terms (About) ============ -->
+    <!-- A row in About that opens a short list: the privacy policy, the terms of use, the open-source licences, and
+         who made the app (row title, about 24 characters). Many apps in your language have a usual name for this
+         ("Legal", "Rechtliches", "Mentions légales"): use it if "Privacy and terms" would be long. -->
+    <string name="settings_legal">Privacy and terms</string>
+    <!-- That list's screen title, in the header: about 20 letters at most, so a shorter name if the row's is longer. -->
+    <string name="settings_legal_title">Privacy and terms</string>
+    <!-- Three rows in that list, each opening a document to read in full (row title), and after each its screen's
+         title in the header: about 20 letters at most, so one shorter word where the row's name is long. -->
+    <string name="settings_doc_privacy">Privacy policy</string>
+    <string name="settings_doc_privacy_title">Privacy policy</string>
+    <string name="settings_doc_terms">Terms of use</string>
+    <string name="settings_doc_terms_title">Terms of use</string>
+    <string name="settings_doc_licences">Open-source licences</string>
+    <string name="settings_doc_licences_title">Licences</string>
+    <!-- The first line of each of those documents when the phone isn't in English: they are legal texts, in English
+         only, and this says so in your language (sentence, short). -->
+    <string name="settings_doc_in_english">This document is in English.</string>
+    <!-- Small bold labels in that list, over who made the app and over the address to write to with a question
+         (label, a word or two). The app is the thing made, if your language needs it to agree. -->
+    <string name="settings_made_by">Made by</string>
+    <string name="settings_questions">Questions</string>
+    <string name="settings_made_by_value" translatable="false">Slow Pixels (David Altizer)</string>
+    <string name="settings_questions_value" translatable="false">david@slowpixels.com</string>
+
+    <!-- The credits at the foot of About, centred. A first line, then the maker's name (a name: keep it), and a small
+         button that opens a page for tips (button, a few words; also that page's title). -->
+    <string name="settings_credits_made_with_love">Made with love for the Mudita Kompakt</string>
+    <string name="settings_credits_by">by David Altizer</string>
+    <string name="settings_buy_coffee">Buy me a coffee</string>
+    <!-- Luke 11:9, in the words of a Bible translation in your language, in quotation marks as your language writes
+         them. The \n breaks it into two lines of about the same length; the screen is narrow. -->
+    <string name="settings_credits_verse">“Seek and you will find; knock and the door\nwill be opened to you.”</string>
+    <!-- The verse's reference, as your language's Bibles write it (Luke is the gospel's name). -->
+    <string name="settings_credits_verse_ref">Luke 11:9</string>
+
+    <!-- ============ Buy me a coffee ============ -->
+    <!-- The one line at the top of the tip page (sentence). -->
+    <string name="settings_coffee_note">CompactCast is free, with nothing to buy. If it\'s made your listening better, a tip keeps it going.</string>
+    <!-- Under the QR code: scan it with another phone (sentence, short). -->
+    <string name="settings_coffee_scan">Scan with your phone</string>
+    <!-- Read aloud by a screen reader for a QR code; %1$s is the web address in it. Never drawn. -->
+    <string name="settings_qr_description">QR code for %1$s</string>
+
+    <!-- ============ The key screens (Gemini and Groq) ============ -->
+    <!-- On the screen and the banner while a pasted key is checked with Google (sentence, short). -->
+    <string name="settings_key_checking">Checking the key…</string>
+    <!-- On the banner once a key is saved; %1$s is the service's name (Gemini or Groq). Sentence, short. -->
+    <string name="settings_key_saved">%1$s key saved.</string>
+    <!-- When Google turned the Gemini key down and gave no reason (sentence). -->
+    <string name="settings_gemini_key_refused">Google didn\'t accept that key.</string>
+    <!-- The grey hint in the box a key is pasted into. Groq's keys start with "gsk_": keep that as it is. -->
+    <string name="settings_key_paste">Paste key</string>
+    <string name="settings_groq_key_paste">Paste key (gsk_…)</string>
+    <!-- Under the box when a key is already saved; %1$s is its last four characters (sentence). -->
+    <string name="settings_key_saved_ends">Saved key ends …%1$s. Paste a new one to replace it.</string>
+    <!-- A bold heading over the steps for getting a key that costs nothing. -->
+    <string name="settings_key_getting">Getting a free key</string>
+    <!-- The steps, one line each (sentences). The web addresses stay as they are. Words in the steps that are the
+         names of buttons on Google's and Groq's websites (Get API key, Create API key, API Keys) are best left as
+         those sites show them; "Save" is the Save button beside the box, as on this screen. -->
+    <string name="settings_key_steps_online">These steps are also at slowpixels.com/setup, with a code to scan.</string>
+    <string name="settings_key_message_yourself">Message the key to yourself to copy it onto this phone.</string>
+    <string name="settings_key_paste_step">4. Paste it in the box above and tap Save.</string>
+    <string name="settings_gemini_steps_intro">Gemini writes the chapters and decides the cuts.</string>
+    <string name="settings_gemini_steps_free">A free key from Google AI Studio is enough.</string>
+    <string name="settings_gemini_step1">1. Go to aistudio.google.com and sign in.</string>
+    <string name="settings_gemini_step2">2. Choose Get API key, then Create API key.</string>
+    <string name="settings_gemini_no_card">The free tier needs no card.</string>
+    <string name="settings_gemini_step3">3. Copy the key with the copy button beside it.</string>
+    <string name="settings_gemini_daily_limit">The free tier has a daily limit.</string>
+    <!-- "Midnight Pacific" is midnight in the US Pacific time zone, when Google's free day starts again. -->
+    <string name="settings_gemini_limit_reached">When it\'s reached, editing waits until midnight Pacific. Episodes still play.</string>
+    <string name="settings_gemini_privacy">Google\'s free tier may use what\'s sent to it, like episode transcripts, to improve its services.</string>
+    <string name="settings_gemini_privacy_only">Only what\'s needed to edit an episode is sent, never your library.</string>
+    <string name="settings_groq_steps_intro">Groq turns speech into text.</string>
+    <string name="settings_groq_no_card">The free plan needs no card.</string>
+    <string name="settings_groq_step1">1. Go to console.groq.com and sign up.</string>
+    <string name="settings_groq_step2">2. Open API Keys and create a key named CompactCast.</string>
+    <string name="settings_groq_step3">3. Copy the key. It starts with gsk_ and is shown once.</string>
+    <string name="settings_groq_daily">The free plan is about 8 hours of audio a day.</string>
+    <string name="settings_groq_waits">CompactCast waits if you reach that.</string>
+    <!-- A button that deletes the saved key (button). -->
+    <string name="settings_key_remove">Remove saved key</string>
+
+    <!-- ============ Sign in with ChatGPT ============ -->
+    <!-- The screen's title (header, a few words). -->
+    <string name="settings_signin_title">Sign in with ChatGPT</string>
+    <!-- One line above OpenAI's sign-in page (sentence). -->
+    <string name="settings_signin_intro">Sign in with your email; Google sign-in doesn\'t work here. Then allow CompactCast to use your plan.</string>
+    <string name="settings_signin_finishing">Finishing sign-in…</string>
+    <!-- When the sign-in failed and gave no reason (sentence). -->
+    <string name="settings_signin_failed">Sign-in failed.</string>
+    <!-- When the phone has no room left for the sign-in page (sentence). -->
+    <string name="settings_signin_phone_full">The phone is full. Make some room, then try again.</string>
+
+    <!-- ============ Add a podcast ============ -->
+    <!-- The screen's title (header, a few words). -->
+    <string name="settings_add_title">Add a podcast</string>
+    <!-- The grey hint in the search box; it must fit one line, so keep it short. -->
+    <string name="settings_add_hint">Search podcasts or paste a custom URL</string>
+    <string name="settings_add_searching">Searching…</string>
+    <string name="settings_add_none_found">No podcasts found.</string>
+    <!-- How many shows the search found; %1$s is the number (sentence, short). -->
+    <plurals name="settings_add_results">
+        <item quantity="one">%1$s result</item>
+        <item quantity="other">%1$s results</item>
+    </plurals>
+    <!-- Beside the Import OPML button, before anything is searched (sentence, short). -->
+    <string name="settings_add_import_prompt">Or bring your shows from another app:</string>
+    <!-- A button that reads a list of shows from a file. OPML is the kind of file: keep it. -->
+    <string name="settings_add_import">Import OPML</string>
+    <!-- On the banner when the file picked isn't a list of shows (sentence, short). -->
+    <string name="settings_add_not_opml">That file isn\'t an OPML export.</string>
+
+    <!-- ============ Scan setup QR ============ -->
+    <!-- The first line on the scan screen (sentence). -->
+    <string name="settings_scan_aim">Point the camera at the code on your computer\'s screen.</string>
+    <!-- When the camera isn't allowed (sentence). -->
+    <string name="settings_scan_camera_needed">The camera is needed to read the code. You can paste each key instead.</string>
+    <!-- A QR code that isn't one of slowpixels.com/setup's (sentence). -->
+    <string name="settings_scan_not_ours">That\'s not a CompactCast setup code.</string>
+    <string name="settings_scan_checking">Checking the keys…</string>
+    <!-- Both keys from the code saved (sentence, short). The keys' own names, Groq and Gemini, stay. -->
+    <string name="settings_scan_both_saved">Groq and Gemini keys saved.</string>
+    <string name="settings_scan_keys_saved">Keys saved</string>
+    <!-- Why a key from the code wasn't saved; %1$s is the service's name (Groq or Gemini). Sentences. -->
+    <string name="settings_scan_no_connection">Couldn\'t reach %1$s. Check the connection.</string>
+    <string name="settings_scan_refused">%1$s didn\'t accept its key.</string>
+    <string name="settings_scan_camera_unavailable">The camera isn\'t available.</string>
+    <string name="settings_scan_camera_failed">The camera couldn\'t start.</string>
+    <!-- Read aloud by a screen reader for the camera's picture. Never drawn. -->
+    <string name="settings_scan_camera_description">Camera. Point it at the setup code.</string>
+    <!-- Under the camera's picture (sentence). The address stays as it is. -->
+    <string name="settings_scan_where">Make the code at slowpixels.com/setup on a computer.</string>
+
+    <!-- ============ Your instructions ============ -->
+    <!-- The title when the instructions are one show's and its name isn't known (header). -->
+    <string name="settings_instructions_this_show">This show</string>
+    <!-- Over the box, as in "Saved · 120 characters" (the count is settings_characters), or while it's saving. -->
+    <string name="settings_instructions_saved">Saved</string>
+    <string name="settings_instructions_saving">Saving…</string>
+    <!-- A button that empties the box (button, one short word). -->
+    <string name="settings_instructions_clear">Clear</string>
+    <!-- The grey hint in the empty box: an example of an instruction, in quotation marks as your language writes them. -->
+    <string name="settings_instructions_hint">e.g. “Cut the listener-mail segment”</string>
+    <!-- Under the box: for the instructions to every show, or to one show (sentences). "Cut switches" are the show's
+         What to cut switches. -->
+    <string name="settings_instructions_all_note">Applies to all shows. Say what to skip.</string>
+    <string name="settings_instructions_show_note">Added to the instructions for every show. These win over the show\'s cut switches.</string>
+    <!-- A show's settings with no instructions yet (sentence, short), and the buttons that open the box. -->
+    <string name="settings_instructions_none">None yet.</string>
+    <string name="settings_instructions_add">Add instructions</string>
+    <string name="settings_instructions_edit">Edit instructions</string>
+
+    <!-- ============ Search ============ -->
+    <!-- In Settings' search, when nothing matches the words typed (sentence, short). -->
+    <string name="settings_search_none">No settings found</string>
+</resources>
