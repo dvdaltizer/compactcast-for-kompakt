@@ -22,6 +22,8 @@
     <queries>
         <package android:name="app.clearcast.android" />
         <package android:name="app.kompakt.podcasts" />
+        <!-- Light Car app protocol: lets the exported service check that its caller is Light Car. -->
+        <package android:name="dev.jbrio.lightcar" />
     </queries>
 
     <application
@@ -71,6 +73,17 @@
             android:name=".edit.WorkService"
             android:exported="false"
             android:foregroundServiceType="dataSync" />
+
+        <!-- Light Car app protocol v1 (car/LightCarAppService.kt): shows CompactCast on Light Car's projected car screen. -->
+        <service
+            android:name=".car.LightCarAppService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="dev.jbrio.lightcar.action.APP" />
+            </intent-filter>
+            <meta-data android:name="dev.jbrio.lightcar.protocol" android:value="1" />
+            <meta-data android:name="dev.jbrio.lightcar.kind" android:value="MEDIA" />
+        </service>
 
         <!-- The Kompakt Mac link (docs/kompakt-mac-link.md): answers only the USB cable (adb's shell user). -->
         <provider
